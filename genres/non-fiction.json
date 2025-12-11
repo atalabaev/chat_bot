@@ -1,0 +1,166 @@
+[
+  {
+    "id": "b0152",
+    "title": "Звёздный хроники. Путеводитель по неизведанному",
+    "description": "Книга, затрагивающая важные темы и показывающая глубокие персонажи. Жанры: poetry, non-fiction. Полна неожиданных поворотов и напряжённых сцен.",
+    "tags": [
+      "poetry",
+      "non-fiction"
+    ],
+    "type": "book",
+    "year": 2023,
+    "creator": "David Miller",
+    "rating": 7.0,
+    "cover_url": "https://example.com/covers/b0152.jpg"
+  },
+  {
+    "id": "b0198",
+    "title": "Секретный письмо",
+    "description": "Книга, затрагивающая важные темы и показывающая глубокие персонажи. Жанры: fiction, horror, non-fiction. Полна неожиданных поворотов и напряжённых сцен.",
+    "tags": [
+      "fiction",
+      "horror",
+      "non-fiction",
+      "dystopia"
+    ],
+    "type": "book",
+    "year": 1958,
+    "creator": "Андрей Иванов",
+    "rating": 4.1,
+    "cover_url": "https://example.com/covers/b0198.jpg"
+  },
+  {
+    "id": "b0137",
+    "title": "Синий страж",
+    "description": "Книга, затрагивающая важные темы и показывающая глубокие персонажи. Жанры: popular-science, non-fiction, dystopia. Исследует человеческую природу и моральные дилеммы.",
+    "tags": [
+      "popular-science",
+      "non-fiction",
+      "dystopia"
+    ],
+    "type": "book",
+    "year": 1975,
+    "creator": "Иван Johnson",
+    "rating": 9.1,
+    "cover_url": "https://example.com/covers/b0137.jpg"
+  },
+  {
+    "id": "b0177",
+    "title": "Тёмный судьба",
+    "description": "Книга, затрагивающая важные темы и показывающая глубокие персонажи. Жанры: fantasy, non-fiction, popular-science. Содержит философские размышления о будущем и памяти.",
+    "tags": [
+      "fantasy",
+      "non-fiction",
+      "popular-science"
+    ],
+    "type": "book",
+    "year": 2014,
+    "creator": "Анна Rodriguez",
+    "rating": 3.3,
+    "cover_url": "https://example.com/covers/b0177.jpg"
+  },
+  {
+    "id": "b0192",
+    "title": "Вечный мгновение. Анализ эпохи перемен",
+    "description": "Книга, затрагивающая важные темы и показывающая глубокие персонажи. Жанры: history, non-fiction, dystopia.",
+    "tags": [
+      "history",
+      "non-fiction",
+      "dystopia"
+    ],
+    "type": "book",
+    "year": 2025,
+    "creator": "Olivia Кузнецов",
+    "rating": 5.9,
+    "cover_url": "https://example.com/covers/b0192.jpg"
+  },
+  {
+    "id": "b0126",
+    "title": "Секретный тропа",
+    "description": "Книга, затрагивающая важные темы и показывающая глубокие персонажи. Жанры: non-fiction, popular-science. Полна неожиданных поворотов и напряжённых сцен.",
+    "tags": [
+      "non-fiction",
+      "popular-science"
+    ],
+    "type": "book",
+    "year": 2006,
+    "creator": "Noah Smirnov",
+    "rating": 7.8,
+    "cover_url": "https://example.com/covers/b0126.jpg"
+  },
+  {
+    "id": "b0170",
+    "title": "Безмолвный судьба. Повесть о дружбе и предательстве",
+    "description": "Книга, затрагивающая важные темы и показывающая глубокие персонажи. Жанры: philosophical, horror, non-fiction. Полна неожиданных поворотов и напряжённых сцен.",
+    "tags": [
+      "philosophical",
+      "horror",
+      "non-fiction"
+    ],
+    "type": "book",
+    "year": 1956,
+    "creator": "Сергей Williams",
+    "rating": 4.8,
+    "cover_url": "https://example.com/covers/b0170.jpg"
+  },
+  {
+    "id": "b0181",
+    "title": "Синий мгновение",
+    "description": "Книга, затрагивающая важные темы и показывающая глубокие персонажи. Жанры: poetry, non-fiction, popular-science. Сильная эмоциональная линия и колоритные персонажи.",
+    "tags": [
+      "poetry",
+      "non-fiction",
+      "popular-science"
+    ],
+    "type": "book",
+    "year": 1952,
+    "creator": "John Smirnov",
+    "rating": 8.3,
+    "cover_url": "https://example.com/covers/b0181.jpg"
+  },
+  {
+    "id": "b0141",
+    "title": "Красный прыжок",
+    "description": "Книга, затрагивающая важные темы и показывающая глубокие персонажи. Жанры: young-adult, non-fiction.",
+    "tags": [
+      "young-adult",
+      "non-fiction"
+    ],
+    "type": "book",
+    "year": 2005,
+    "creator": "Наталья Garcia",
+    "rating": 9.5,
+    "cover_url": "https://example.com/covers/b0141.jpg"
+  },
+  {
+    "id": "b0138",
+    "title": "Дикий машина",
+    "description": "Книга, затрагивающая важные темы и показывающая глубокие персонажи. Жанры: history, non-fiction, mystery. Исследует человеческую природу и моральные дилеммы.",
+    "tags": [
+      "history",
+      "non-fiction",
+      "mystery"
+    ],
+    "type": "book",
+    "year": 1992,
+    "creator": "Наталья Петров",
+    "rating": 8.2,
+    "cover_url": "https://example.com/covers/b0138.jpg"
+  },
+  {
+    "id": "b0128",
+    "title": "Дневной легенда",
+    "description": "Книга, затрагивающая важные темы и показывающая глубокие персонажи. Жанры: history, non-fiction, mystery.",
+    "tags": [
+      "history",
+      "non-fiction",
+      "mystery",
+      "sci-fi"
+    ],
+    "type": "book",
+    "year": 1997,
+    "creator": "Olivia Lopez",
+    "rating": 3.2,
+    "cover_url": "https://example.com/covers/b0128.jpg"
+  }
+]

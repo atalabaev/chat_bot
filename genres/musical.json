@@ -1,0 +1,153 @@
+[
+  {
+    "id": "m0033",
+    "title": "Звёздный судьба",
+    "description": "Киноистория, сочетающая сильные эмоции и визуальные решения. Жанры: space, horror, musical. Динамичный сюжет с акцентом на действия и приключения.",
+    "tags": [
+      "space",
+      "horror",
+      "musical",
+      "noir"
+    ],
+    "type": "movie",
+    "year": 1992,
+    "creator": "Алексей Петров",
+    "rating": 9.1,
+    "cover_url": "https://example.com/covers/m0033.jpg"
+  },
+  {
+    "id": "m0043",
+    "title": "Таинственный игра. Путешествие сквозь время",
+    "description": "Киноистория, сочетающая сильные эмоции и визуальные решения. Жанры: family, horror, musical.",
+    "tags": [
+      "family",
+      "horror",
+      "musical"
+    ],
+    "type": "movie",
+    "year": 1985,
+    "creator": "Robert Петров",
+    "rating": 8.1,
+    "cover_url": "https://example.com/covers/m0043.jpg"
+  },
+  {
+    "id": "m0028",
+    "title": "Вечный врата. Борьба за выживание",
+    "description": "Киноистория, сочетающая сильные эмоции и визуальные решения. Жанры: family, horror, musical. Содержит философские размышления о будущем и памяти.",
+    "tags": [
+      "family",
+      "horror",
+      "musical",
+      "thriller"
+    ],
+    "type": "movie",
+    "year": 1985,
+    "creator": "Иван Иванов",
+    "rating": 5.9,
+    "cover_url": "https://example.com/covers/m0028.jpg"
+  },
+  {
+    "id": "m0119",
+    "title": "Ближайший мир",
+    "description": "Киноистория, сочетающая сильные эмоции и визуальные решения. Жанры: historical, drama, psychological. Динамичный сюжет с акцентом на действия и приключения.",
+    "tags": [
+      "historical",
+      "drama",
+      "psychological",
+      "musical"
+    ],
+    "type": "movie",
+    "year": 1955,
+    "creator": "Robert Lopez",
+    "rating": 8.7,
+    "cover_url": "https://example.com/covers/m0119.jpg"
+  },
+  {
+    "id": "m0115",
+    "title": "Секретный мир",
+    "description": "Киноистория, сочетающая сильные эмоции и визуальные решения. Жанры: fantasy, musical.",
+    "tags": [
+      "fantasy",
+      "musical"
+    ],
+    "type": "movie",
+    "year": 1994,
+    "creator": "James Rodriguez",
+    "rating": 9.6,
+    "cover_url": "https://example.com/covers/m0115.jpg"
+  },
+  {
+    "id": "m0041",
+    "title": "Тёмный город",
+    "description": "Киноистория, сочетающая сильные эмоции и визуальные решения. Жанры: animation, musical. Полна неожиданных поворотов и напряжённых сцен.",
+    "tags": [
+      "animation",
+      "musical"
+    ],
+    "type": "movie",
+    "year": 1965,
+    "creator": "Robert Сидоров",
+    "rating": 8.6,
+    "cover_url": "https://example.com/covers/m0041.jpg"
+  },
+  {
+    "id": "m0079",
+    "title": "Звёздный город",
+    "description": "Киноистория, сочетающая сильные эмоции и визуальные решения. Жанры: animation, musical. Полна неожиданных поворотов и напряжённых сцен.",
+    "tags": [
+      "animation",
+      "musical"
+    ],
+    "type": "movie",
+    "year": 2002,
+    "creator": "Андрей Петров",
+    "rating": 6.7,
+    "cover_url": "https://example.com/covers/m0079.jpg"
+  },
+  {
+    "id": "m0036",
+    "title": "Звёздный тропа. Эпическая история о выборе",
+    "description": "Киноистория, сочетающая сильные эмоции и визуальные решения. Жанры: epic, musical, mystery. Содержит философские размышления о будущем и памяти.",
+    "tags": [
+      "epic",
+      "musical",
+      "mystery"
+    ],
+    "type": "movie",
+    "year": 1987,
+    "creator": "Olivia Сидоров",
+    "rating": 5.1,
+    "cover_url": "https://example.com/covers/m0036.jpg"
+  },
+  {
+    "id": "m0042",
+    "title": "Дикий письмо",
+    "description": "Киноистория, сочетающая сильные эмоции и визуальные решения. Жанры: animation, war, psychological.",
+    "tags": [
+      "animation",
+      "war",
+      "psychological",
+      "musical"
+    ],
+    "type": "movie",
+    "year": 2020,
+    "creator": "Robert Lopez",
+    "rating": 4.9,
+    "cover_url": "https://example.com/covers/m0042.jpg"
+  },
+  {
+    "id": "m0024",
+    "title": "Светлый тропа. Борьба за выживание",
+    "description": "Киноистория, сочетающая сильные эмоции и визуальные решения. Жанры: crime, horror, musical. Сильная эмоциональная линия и колоритные персонажи.",
+    "tags": [
+      "crime",
+      "horror",
+      "musical"
+    ],
+    "type": "movie",
+    "year": 1980,
+    "creator": "Наталья Williams",
+    "rating": 4.8,
+    "cover_url": "https://example.com/covers/m0024.jpg"
+  }
+]

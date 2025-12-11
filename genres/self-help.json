@@ -1,0 +1,181 @@
+[
+  {
+    "id": "b0159",
+    "title": "Безмолвный порядок",
+    "description": "Книга, затрагивающая важные темы и показывающая глубокие персонажи. Жанры: horror, self-help. Динамичный сюжет с акцентом на действия и приключения.",
+    "tags": [
+      "horror",
+      "self-help"
+    ],
+    "type": "book",
+    "year": 1985,
+    "creator": "Noah Garcia",
+    "rating": 6.8,
+    "cover_url": "https://example.com/covers/b0159.jpg"
+  },
+  {
+    "id": "b0148",
+    "title": "Первый тропа",
+    "description": "Книга, затрагивающая важные темы и показывающая глубокие персонажи. Жанры: biography, self-help. Содержит философские размышления о будущем и памяти.",
+    "tags": [
+      "biography",
+      "self-help"
+    ],
+    "type": "book",
+    "year": 2023,
+    "creator": "Дмитрий Сидоров",
+    "rating": 9.4,
+    "cover_url": "https://example.com/covers/b0148.jpg"
+  },
+  {
+    "id": "b0194",
+    "title": "Вечный машина",
+    "description": "Книга, затрагивающая важные темы и показывающая глубокие персонажи. Жанры: popular-science, thriller, self-help. Сильная эмоциональная линия и колоритные персонажи.",
+    "tags": [
+      "popular-science",
+      "thriller",
+      "self-help"
+    ],
+    "type": "book",
+    "year": 1989,
+    "creator": "Наталья Johnson",
+    "rating": 6.1,
+    "cover_url": "https://example.com/covers/b0194.jpg"
+  },
+  {
+    "id": "b0143",
+    "title": "Светлый одинокий. Путеводитель по неизведанному",
+    "description": "Книга, затрагивающая важные темы и показывающая глубокие персонажи. Жанры: poetry, young-adult, self-help. Полна неожиданных поворотов и напряжённых сцен.",
+    "tags": [
+      "poetry",
+      "young-adult",
+      "self-help"
+    ],
+    "type": "book",
+    "year": 2007,
+    "creator": "James Johnson",
+    "rating": 5.7,
+    "cover_url": "https://example.com/covers/b0143.jpg"
+  },
+  {
+    "id": "b0123",
+    "title": "Дневной одинокий",
+    "description": "Книга, затрагивающая важные темы и показывающая глубокие персонажи. Жанры: adventure, romance, thriller.",
+    "tags": [
+      "adventure",
+      "romance",
+      "thriller",
+      "self-help"
+    ],
+    "type": "book",
+    "year": 2017,
+    "creator": "Дмитрий Garcia",
+    "rating": 7.3,
+    "cover_url": "https://example.com/covers/b0123.jpg"
+  },
+  {
+    "id": "b0153",
+    "title": "Таинственный письмо. Руководство для начинающих",
+    "description": "Книга, затрагивающая важные темы и показывающая глубокие персонажи. Жанры: thriller, self-help. Исследует человеческую природу и моральные дилеммы.",
+    "tags": [
+      "thriller",
+      "self-help"
+    ],
+    "type": "book",
+    "year": 1970,
+    "creator": "Robert Williams",
+    "rating": 5.9,
+    "cover_url": "https://example.com/covers/b0153.jpg"
+  },
+  {
+    "id": "b0185",
+    "title": "Ближайший игра",
+    "description": "Книга, затрагивающая важные темы и показывающая глубокие персонажи. Жанры: philosophical, adventure, self-help. Сильная эмоциональная линия и колоритные персонажи.",
+    "tags": [
+      "philosophical",
+      "adventure",
+      "self-help"
+    ],
+    "type": "book",
+    "year": 1969,
+    "creator": "Наталья Кузнецов",
+    "rating": 9.2,
+    "cover_url": "https://example.com/covers/b0185.jpg"
+  },
+  {
+    "id": "b0183",
+    "title": "Секретный одинокий",
+    "description": "Книга, затрагивающая важные темы и показывающая глубокие персонажи. Жанры: young-adult, business, popular-science.",
+    "tags": [
+      "young-adult",
+      "business",
+      "popular-science",
+      "self-help"
+    ],
+    "type": "book",
+    "year": 1998,
+    "creator": "John Петров",
+    "rating": 7.3,
+    "cover_url": "https://example.com/covers/b0183.jpg"
+  },
+  {
+    "id": "b0139",
+    "title": "Красный машина",
+    "description": "Книга, затрагивающая важные темы и показывающая глубокие персонажи. Жанры: classic, biography, romance.",
+    "tags": [
+      "classic",
+      "biography",
+      "romance",
+      "self-help"
+    ],
+    "type": "book",
+    "year": 1997,
+    "creator": "Emma Smirnov",
+    "rating": 8.2,
+    "cover_url": "https://example.com/covers/b0139.jpg"
+  },
+  {
+    "id": "b0166",
+    "title": "Вечный письмо. Анализ эпохи перемен",
+    "description": "Книга, затрагивающая важные темы и показывающая глубокие персонажи. Жанры: romance, self-help.",
+    "tags": [
+      "romance",
+      "self-help"
+    ],
+    "type": "book",
+    "year": 2008,
+    "creator": "Olivia Johnson",
+    "rating": 6.4,
+    "cover_url": "https://example.com/covers/b0166.jpg"
+  },
+  {
+    "id": "b0164",
+    "title": "Скрытый мгновение",
+    "description": "Книга, затрагивающая важные темы и показывающая глубокие персонажи. Жанры: sci-fi, self-help.",
+    "tags": [
+      "sci-fi",
+      "self-help"
+    ],
+    "type": "book",
+    "year": 1981,
+    "creator": "Иван Miller",
+    "rating": 9.2,
+    "cover_url": "https://example.com/covers/b0164.jpg"
+  },
+  {
+    "id": "b0135",
+    "title": "Дикий письмо",
+    "description": "Книга, затрагивающая важные темы и показывающая глубокие персонажи. Жанры: fiction, adventure, biography. Содержит философские размышления о будущем и памяти.",
+    "tags": [
+      "fiction",
+      "adventure",
+      "biography",
+      "self-help"
+    ],
+    "type": "book",
+    "year": 1997,
+    "creator": "Наталья Rodriguez",
+    "rating": 2.6,
+    "cover_url": "https://example.com/covers/b0135.jpg"
+  }
+]

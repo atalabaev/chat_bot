@@ -1,0 +1,134 @@
+[
+  {
+    "id": "b0197",
+    "title": "Безмолвный врата. Путеводитель по неизведанному",
+    "description": "Книга, затрагивающая важные темы и показывающая глубокие персонажи. Жанры: popular-science, biography. Сильная эмоциональная линия и колоритные персонажи.",
+    "tags": [
+      "popular-science",
+      "biography"
+    ],
+    "type": "book",
+    "year": 1971,
+    "creator": "Андрей Rodriguez",
+    "rating": 6.4,
+    "cover_url": "https://example.com/covers/b0197.jpg"
+  },
+  {
+    "id": "b0194",
+    "title": "Вечный машина",
+    "description": "Книга, затрагивающая важные темы и показывающая глубокие персонажи. Жанры: popular-science, thriller, self-help. Сильная эмоциональная линия и колоритные персонажи.",
+    "tags": [
+      "popular-science",
+      "thriller",
+      "self-help"
+    ],
+    "type": "book",
+    "year": 1989,
+    "creator": "Наталья Johnson",
+    "rating": 6.1,
+    "cover_url": "https://example.com/covers/b0194.jpg"
+  },
+  {
+    "id": "b0137",
+    "title": "Синий страж",
+    "description": "Книга, затрагивающая важные темы и показывающая глубокие персонажи. Жанры: popular-science, non-fiction, dystopia. Исследует человеческую природу и моральные дилеммы.",
+    "tags": [
+      "popular-science",
+      "non-fiction",
+      "dystopia"
+    ],
+    "type": "book",
+    "year": 1975,
+    "creator": "Иван Johnson",
+    "rating": 9.1,
+    "cover_url": "https://example.com/covers/b0137.jpg"
+  },
+  {
+    "id": "b0177",
+    "title": "Тёмный судьба",
+    "description": "Книга, затрагивающая важные темы и показывающая глубокие персонажи. Жанры: fantasy, non-fiction, popular-science. Содержит философские размышления о будущем и памяти.",
+    "tags": [
+      "fantasy",
+      "non-fiction",
+      "popular-science"
+    ],
+    "type": "book",
+    "year": 2014,
+    "creator": "Анна Rodriguez",
+    "rating": 3.3,
+    "cover_url": "https://example.com/covers/b0177.jpg"
+  },
+  {
+    "id": "b0126",
+    "title": "Секретный тропа",
+    "description": "Книга, затрагивающая важные темы и показывающая глубокие персонажи. Жанры: non-fiction, popular-science. Полна неожиданных поворотов и напряжённых сцен.",
+    "tags": [
+      "non-fiction",
+      "popular-science"
+    ],
+    "type": "book",
+    "year": 2006,
+    "creator": "Noah Smirnov",
+    "rating": 7.8,
+    "cover_url": "https://example.com/covers/b0126.jpg"
+  },
+  {
+    "id": "b0181",
+    "title": "Синий мгновение",
+    "description": "Книга, затрагивающая важные темы и показывающая глубокие персонажи. Жанры: poetry, non-fiction, popular-science. Сильная эмоциональная линия и колоритные персонажи.",
+    "tags": [
+      "poetry",
+      "non-fiction",
+      "popular-science"
+    ],
+    "type": "book",
+    "year": 1952,
+    "creator": "John Smirnov",
+    "rating": 8.3,
+    "cover_url": "https://example.com/covers/b0181.jpg"
+  },
+  {
+    "id": "b0169",
+    "title": "Первый предел. Анализ эпохи перемен",
+    "description": "Книга, затрагивающая важные темы и показывающая глубокие персонажи. Жанры: mystery, popular-science.",
+    "tags": [
+      "mystery",
+      "popular-science"
+    ],
+    "type": "book",
+    "year": 1977,
+    "creator": "Екатерина Hernandez",
+    "rating": 6.3,
+    "cover_url": "https://example.com/covers/b0169.jpg"
+  },
+  {
+    "id": "b0129",
+    "title": "Дикий город. Путеводитель по неизведанному",
+    "description": "Книга, затрагивающая важные темы и показывающая глубокие персонажи. Жанры: horror, popular-science. Содержит философские размышления о будущем и памяти.",
+    "tags": [
+      "horror",
+      "popular-science"
+    ],
+    "type": "book",
+    "year": 1961,
+    "creator": "Мария Hernandez",
+    "rating": 5.7,
+    "cover_url": "https://example.com/covers/b0129.jpg"
+  },
+  {
+    "id": "b0183",
+    "title": "Секретный одинокий",
+    "description": "Книга, затрагивающая важные темы и показывающая глубокие персонажи. Жанры: young-adult, business, popular-science.",
+    "tags": [
+      "young-adult",
+      "business",
+      "popular-science",
+      "self-help"
+    ],
+    "type": "book",
+    "year": 1998,
+    "creator": "John Петров",
+    "rating": 7.3,
+    "cover_url": "https://example.com/covers/b0183.jpg"
+  }
+]

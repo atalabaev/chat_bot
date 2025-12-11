@@ -1,0 +1,92 @@
+[
+  {
+    "id": "b0199",
+    "title": "Синий океан. Анализ эпохи перемен",
+    "description": "Книга, затрагивающая важные темы и показывающая глубокие персонажи. Жанры: fiction, adventure, biography. Исследует человеческую природу и моральные дилеммы.",
+    "tags": [
+      "fiction",
+      "adventure",
+      "biography"
+    ],
+    "type": "book",
+    "year": 1952,
+    "creator": "Emma Rodriguez",
+    "rating": 4.5,
+    "cover_url": "https://example.com/covers/b0199.jpg"
+  },
+  {
+    "id": "b0198",
+    "title": "Секретный письмо",
+    "description": "Книга, затрагивающая важные темы и показывающая глубокие персонажи. Жанры: fiction, horror, non-fiction. Полна неожиданных поворотов и напряжённых сцен.",
+    "tags": [
+      "fiction",
+      "horror",
+      "non-fiction",
+      "dystopia"
+    ],
+    "type": "book",
+    "year": 1958,
+    "creator": "Андрей Иванов",
+    "rating": 4.1,
+    "cover_url": "https://example.com/covers/b0198.jpg"
+  },
+  {
+    "id": "b0147",
+    "title": "Скрытый город",
+    "description": "Книга, затрагивающая важные темы и показывающая глубокие персонажи. Жанры: fiction, philosophical, biography. Динамичный сюжет с акцентом на действия и приключения.",
+    "tags": [
+      "fiction",
+      "philosophical",
+      "biography"
+    ],
+    "type": "book",
+    "year": 1997,
+    "creator": "Robert Martinez",
+    "rating": 9.5,
+    "cover_url": "https://example.com/covers/b0147.jpg"
+  },
+  {
+    "id": "b0186",
+    "title": "Последний мгновение",
+    "description": "Книга, затрагивающая важные темы и показывающая глубокие персонажи. Жанры: fiction, philosophical. Исследует человеческую природу и моральные дилеммы.",
+    "tags": [
+      "fiction",
+      "philosophical"
+    ],
+    "type": "book",
+    "year": 1954,
+    "creator": "Robert Miller",
+    "rating": 7.3,
+    "cover_url": "https://example.com/covers/b0186.jpg"
+  },
+  {
+    "id": "b0176",
+    "title": "Дневной город. Рассказ о любви и потере",
+    "description": "Книга, затрагивающая важные темы и показывающая глубокие персонажи. Жанры: fiction, philosophical. Полна неожиданных поворотов и напряжённых сцен.",
+    "tags": [
+      "fiction",
+      "philosophical"
+    ],
+    "type": "book",
+    "year": 2007,
+    "creator": "Наталья Johnson",
+    "rating": 4.6,
+    "cover_url": "https://example.com/covers/b0176.jpg"
+  },
+  {
+    "id": "b0135",
+    "title": "Дикий письмо",
+    "description": "Книга, затрагивающая важные темы и показывающая глубокие персонажи. Жанры: fiction, adventure, biography. Содержит философские размышления о будущем и памяти.",
+    "tags": [
+      "fiction",
+      "adventure",
+      "biography",
+      "self-help"
+    ],
+    "type": "book",
+    "year": 1997,
+    "creator": "Наталья Rodriguez",
+    "rating": 2.6,
+    "cover_url": "https://example.com/covers/b0135.jpg"
+  }
+]

@@ -1,0 +1,136 @@
+[
+  {
+    "id": "b0132",
+    "title": "Забытый путь. Путеводитель по неизведанному",
+    "description": "Книга, затрагивающая важные темы и показывающая глубокие персонажи. Жанры: horror, business. Сильная эмоциональная линия и колоритные персонажи.",
+    "tags": [
+      "horror",
+      "business"
+    ],
+    "type": "book",
+    "year": 1980,
+    "creator": "Анна Петров",
+    "rating": 2.8,
+    "cover_url": "https://example.com/covers/b0132.jpg"
+  },
+  {
+    "id": "b0158",
+    "title": "Таинственный предел",
+    "description": "Книга, затрагивающая важные темы и показывающая глубокие персонажи. Жанры: business, mystery, sci-fi.",
+    "tags": [
+      "business",
+      "mystery",
+      "sci-fi"
+    ],
+    "type": "book",
+    "year": 2001,
+    "creator": "James Иванов",
+    "rating": 5.3,
+    "cover_url": "https://example.com/covers/b0158.jpg"
+  },
+  {
+    "id": "b0134",
+    "title": "Красный путь",
+    "description": "Книга, затрагивающая важные темы и показывающая глубокие персонажи. Жанры: classic, business.",
+    "tags": [
+      "classic",
+      "business"
+    ],
+    "type": "book",
+    "year": 1960,
+    "creator": "Emma Johnson",
+    "rating": 3.0,
+    "cover_url": "https://example.com/covers/b0134.jpg"
+  },
+  {
+    "id": "b0165",
+    "title": "Последний порядок. Руководство для начинающих",
+    "description": "Книга, затрагивающая важные темы и показывающая глубокие персонажи. Жанры: history, business. Динамичный сюжет с акцентом на действия и приключения.",
+    "tags": [
+      "history",
+      "business"
+    ],
+    "type": "book",
+    "year": 2010,
+    "creator": "Иван Rodriguez",
+    "rating": 3.5,
+    "cover_url": "https://example.com/covers/b0165.jpg"
+  },
+  {
+    "id": "b0189",
+    "title": "Светлый письмо",
+    "description": "Книга, затрагивающая важные темы и показывающая глубокие персонажи. Жанры: adventure, classic, business. Сильная эмоциональная линия и колоритные персонажи.",
+    "tags": [
+      "adventure",
+      "classic",
+      "business",
+      "biography"
+    ],
+    "type": "book",
+    "year": 1998,
+    "creator": "Emma Johnson",
+    "rating": 7.4,
+    "cover_url": "https://example.com/covers/b0189.jpg"
+  },
+  {
+    "id": "b0200",
+    "title": "Ближайший путь",
+    "description": "Книга, затрагивающая важные темы и показывающая глубокие персонажи. Жанры: fantasy, classic, business.",
+    "tags": [
+      "fantasy",
+      "classic",
+      "business"
+    ],
+    "type": "book",
+    "year": 2017,
+    "creator": "Андрей Кузнецов",
+    "rating": 3.9,
+    "cover_url": "https://example.com/covers/b0200.jpg"
+  },
+  {
+    "id": "b0163",
+    "title": "Таинственный путь",
+    "description": "Книга, затрагивающая важные темы и показывающая глубокие персонажи. Жанры: poetry, business, thriller.",
+    "tags": [
+      "poetry",
+      "business",
+      "thriller"
+    ],
+    "type": "book",
+    "year": 1953,
+    "creator": "Noah Brown",
+    "rating": 4.4,
+    "cover_url": "https://example.com/covers/b0163.jpg"
+  },
+  {
+    "id": "b0183",
+    "title": "Секретный одинокий",
+    "description": "Книга, затрагивающая важные темы и показывающая глубокие персонажи. Жанры: young-adult, business, popular-science.",
+    "tags": [
+      "young-adult",
+      "business",
+      "popular-science",
+      "self-help"
+    ],
+    "type": "book",
+    "year": 1998,
+    "creator": "John Петров",
+    "rating": 7.3,
+    "cover_url": "https://example.com/covers/b0183.jpg"
+  },
+  {
+    "id": "b0196",
+    "title": "Первый путь. Повесть о дружбе и предательстве",
+    "description": "Книга, затрагивающая важные темы и показывающая глубокие персонажи. Жанры: business, thriller, sci-fi. Полна неожиданных поворотов и напряжённых сцен.",
+    "tags": [
+      "business",
+      "thriller",
+      "sci-fi"
+    ],
+    "type": "book",
+    "year": 1998,
+    "creator": "Liam Hernandez",
+    "rating": 4.2,
+    "cover_url": "https://example.com/covers/b0196.jpg"
+  }
+]

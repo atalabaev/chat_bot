@@ -1,0 +1,408 @@
+[
+  {
+    "id": "m0048",
+    "title": "Тёмный мир",
+    "description": "Киноистория, сочетающая сильные эмоции и визуальные решения. Жанры: animation, adventure. Содержит философские размышления о будущем и памяти.",
+    "tags": [
+      "animation",
+      "adventure"
+    ],
+    "type": "movie",
+    "year": 1991,
+    "creator": "Екатерина Brown",
+    "rating": 5.9,
+    "cover_url": "https://example.com/covers/m0048.jpg"
+  },
+  {
+    "id": "b0171",
+    "title": "Таинственный город",
+    "description": "Книга, затрагивающая важные темы и показывающая глубокие персонажи. Жанры: adventure, classic. Содержит философские размышления о будущем и памяти.",
+    "tags": [
+      "adventure",
+      "classic"
+    ],
+    "type": "book",
+    "year": 2011,
+    "creator": "Екатерина Martinez",
+    "rating": 9.3,
+    "cover_url": "https://example.com/covers/b0171.jpg"
+  },
+  {
+    "id": "b0199",
+    "title": "Синий океан. Анализ эпохи перемен",
+    "description": "Книга, затрагивающая важные темы и показывающая глубокие персонажи. Жанры: fiction, adventure, biography. Исследует человеческую природу и моральные дилеммы.",
+    "tags": [
+      "fiction",
+      "adventure",
+      "biography"
+    ],
+    "type": "book",
+    "year": 1952,
+    "creator": "Emma Rodriguez",
+    "rating": 4.5,
+    "cover_url": "https://example.com/covers/b0199.jpg"
+  },
+  {
+    "id": "m0031",
+    "title": "Безмолвный эксперимент",
+    "description": "Киноистория, сочетающая сильные эмоции и визуальные решения. Жанры: adventure, war, romance. Сильная эмоциональная линия и колоритные персонажи.",
+    "tags": [
+      "adventure",
+      "war",
+      "romance"
+    ],
+    "type": "movie",
+    "year": 2002,
+    "creator": "Мария Smirnov",
+    "rating": 4.9,
+    "cover_url": "https://example.com/covers/m0031.jpg"
+  },
+  {
+    "id": "b0149",
+    "title": "Забытый игра",
+    "description": "Книга, затрагивающая важные темы и показывающая глубокие персонажи. Жанры: poetry, adventure, sci-fi. Полна неожиданных поворотов и напряжённых сцен.",
+    "tags": [
+      "poetry",
+      "adventure",
+      "sci-fi"
+    ],
+    "type": "book",
+    "year": 2005,
+    "creator": "Emma Lopez",
+    "rating": 8.7,
+    "cover_url": "https://example.com/covers/b0149.jpg"
+  },
+  {
+    "id": "b0160",
+    "title": "Первый город",
+    "description": "Книга, затрагивающая важные темы и показывающая глубокие персонажи. Жанры: adventure, young-adult, romance.",
+    "tags": [
+      "adventure",
+      "young-adult",
+      "romance"
+    ],
+    "type": "book",
+    "year": 1975,
+    "creator": "Noah Jones",
+    "rating": 5.3,
+    "cover_url": "https://example.com/covers/b0160.jpg"
+  },
+  {
+    "id": "b0172",
+    "title": "Звёздный предел",
+    "description": "Книга, затрагивающая важные темы и показывающая глубокие персонажи. Жанры: poetry, philosophical, adventure.",
+    "tags": [
+      "poetry",
+      "philosophical",
+      "adventure",
+      "dystopia"
+    ],
+    "type": "book",
+    "year": 1954,
+    "creator": "Ольга Williams",
+    "rating": 8.8,
+    "cover_url": "https://example.com/covers/b0172.jpg"
+  },
+  {
+    "id": "m0019",
+    "title": "Звёздный город. Путешествие сквозь время",
+    "description": "Киноистория, сочетающая сильные эмоции и визуальные решения. Жанры: war, adventure, action. Полна неожиданных поворотов и напряжённых сцен.",
+    "tags": [
+      "war",
+      "adventure",
+      "action"
+    ],
+    "type": "movie",
+    "year": 1959,
+    "creator": "Robert Martinez",
+    "rating": 9.0,
+    "cover_url": "https://example.com/covers/m0019.jpg"
+  },
+  {
+    "id": "b0125",
+    "title": "Первый мир. Путеводитель по неизведанному",
+    "description": "Книга, затрагивающая важные темы и показывающая глубокие персонажи. Жанры: adventure, horror. Сильная эмоциональная линия и колоритные персонажи.",
+    "tags": [
+      "adventure",
+      "horror"
+    ],
+    "type": "book",
+    "year": 1966,
+    "creator": "Noah Williams",
+    "rating": 3.6,
+    "cover_url": "https://example.com/covers/b0125.jpg"
+  },
+  {
+    "id": "b0133",
+    "title": "Красный тропа",
+    "description": "Книга, затрагивающая важные темы и показывающая глубокие персонажи. Жанры: adventure, biography. Динамичный сюжет с акцентом на действия и приключения.",
+    "tags": [
+      "adventure",
+      "biography"
+    ],
+    "type": "book",
+    "year": 2023,
+    "creator": "Мария Rodriguez",
+    "rating": 3.5,
+    "cover_url": "https://example.com/covers/b0133.jpg"
+  },
+  {
+    "id": "m0047",
+    "title": "Таинственный путь",
+    "description": "Киноистория, сочетающая сильные эмоции и визуальные решения. Жанры: historical, animation, adventure.",
+    "tags": [
+      "historical",
+      "animation",
+      "adventure"
+    ],
+    "type": "movie",
+    "year": 2018,
+    "creator": "Алексей Lopez",
+    "rating": 6.3,
+    "cover_url": "https://example.com/covers/m0047.jpg"
+  },
+  {
+    "id": "b0189",
+    "title": "Светлый письмо",
+    "description": "Книга, затрагивающая важные темы и показывающая глубокие персонажи. Жанры: adventure, classic, business. Сильная эмоциональная линия и колоритные персонажи.",
+    "tags": [
+      "adventure",
+      "classic",
+      "business",
+      "biography"
+    ],
+    "type": "book",
+    "year": 1998,
+    "creator": "Emma Johnson",
+    "rating": 7.4,
+    "cover_url": "https://example.com/covers/b0189.jpg"
+  },
+  {
+    "id": "m0038",
+    "title": "Синий игра",
+    "description": "Киноистория, сочетающая сильные эмоции и визуальные решения. Жанры: adventure, family.",
+    "tags": [
+      "adventure",
+      "family"
+    ],
+    "type": "movie",
+    "year": 1986,
+    "creator": "Emma Garcia",
+    "rating": 7.7,
+    "cover_url": "https://example.com/covers/m0038.jpg"
+  },
+  {
+    "id": "b0151",
+    "title": "Вечный письмо. Анализ эпохи перемен",
+    "description": "Книга, затрагивающая важные темы и показывающая глубокие персонажи. Жанры: adventure, dystopia. Полна неожиданных поворотов и напряжённых сцен.",
+    "tags": [
+      "adventure",
+      "dystopia"
+    ],
+    "type": "book",
+    "year": 2025,
+    "creator": "Liam Сидоров",
+    "rating": 3.7,
+    "cover_url": "https://example.com/covers/b0151.jpg"
+  },
+  {
+    "id": "b0123",
+    "title": "Дневной одинокий",
+    "description": "Книга, затрагивающая важные темы и показывающая глубокие персонажи. Жанры: adventure, romance, thriller.",
+    "tags": [
+      "adventure",
+      "romance",
+      "thriller",
+      "self-help"
+    ],
+    "type": "book",
+    "year": 2017,
+    "creator": "Дмитрий Garcia",
+    "rating": 7.3,
+    "cover_url": "https://example.com/covers/b0123.jpg"
+  },
+  {
+    "id": "m0060",
+    "title": "Вечный врата. В поисках смысла",
+    "description": "Киноистория, сочетающая сильные эмоции и визуальные решения. Жанры: adventure, horror, family.",
+    "tags": [
+      "adventure",
+      "horror",
+      "family",
+      "fantasy"
+    ],
+    "type": "movie",
+    "year": 2017,
+    "creator": "Noah Smirnov",
+    "rating": 9.7,
+    "cover_url": "https://example.com/covers/m0060.jpg"
+  },
+  {
+    "id": "m0026",
+    "title": "Первый океан",
+    "description": "Киноистория, сочетающая сильные эмоции и визуальные решения. Жанры: animation, mystery, noir.",
+    "tags": [
+      "animation",
+      "mystery",
+      "noir",
+      "adventure"
+    ],
+    "type": "movie",
+    "year": 1988,
+    "creator": "Noah Martinez",
+    "rating": 7.8,
+    "cover_url": "https://example.com/covers/m0026.jpg"
+  },
+  {
+    "id": "m0089",
+    "title": "Безмолвный океан",
+    "description": "Киноистория, сочетающая сильные эмоции и визуальные решения. Жанры: adventure, horror, family.",
+    "tags": [
+      "adventure",
+      "horror",
+      "family",
+      "mystery"
+    ],
+    "type": "movie",
+    "year": 1993,
+    "creator": "Сергей Brown",
+    "rating": 9.6,
+    "cover_url": "https://example.com/covers/m0089.jpg"
+  },
+  {
+    "id": "b0185",
+    "title": "Ближайший игра",
+    "description": "Книга, затрагивающая важные темы и показывающая глубокие персонажи. Жанры: philosophical, adventure, self-help. Сильная эмоциональная линия и колоритные персонажи.",
+    "tags": [
+      "philosophical",
+      "adventure",
+      "self-help"
+    ],
+    "type": "book",
+    "year": 1969,
+    "creator": "Наталья Кузнецов",
+    "rating": 9.2,
+    "cover_url": "https://example.com/covers/b0185.jpg"
+  },
+  {
+    "id": "b0187",
+    "title": "Светлый память",
+    "description": "Книга, затрагивающая важные темы и показывающая глубокие персонажи. Жанры: philosophical, adventure. Исследует человеческую природу и моральные дилеммы.",
+    "tags": [
+      "philosophical",
+      "adventure"
+    ],
+    "type": "book",
+    "year": 1967,
+    "creator": "Emma Smirnov",
+    "rating": 4.2,
+    "cover_url": "https://example.com/covers/b0187.jpg"
+  },
+  {
+    "id": "b0182",
+    "title": "Вечный хроники. Очерк о будущем человечества",
+    "description": "Книга, затрагивающая важные темы и показывающая глубокие персонажи. Жанры: adventure, dystopia.",
+    "tags": [
+      "adventure",
+      "dystopia"
+    ],
+    "type": "book",
+    "year": 1958,
+    "creator": "Emily Иванов",
+    "rating": 4.5,
+    "cover_url": "https://example.com/covers/b0182.jpg"
+  },
+  {
+    "id": "b0184",
+    "title": "Безмолвный одинокий",
+    "description": "Книга, затрагивающая важные темы и показывающая глубокие персонажи. Жанры: adventure, classic. Полна неожиданных поворотов и напряжённых сцен.",
+    "tags": [
+      "adventure",
+      "classic"
+    ],
+    "type": "book",
+    "year": 1978,
+    "creator": "Алексей Martinez",
+    "rating": 2.7,
+    "cover_url": "https://example.com/covers/b0184.jpg"
+  },
+  {
+    "id": "b0140",
+    "title": "Красный мир",
+    "description": "Книга, затрагивающая важные темы и показывающая глубокие персонажи. Жанры: adventure, classic, thriller. Сильная эмоциональная линия и колоритные персонажи.",
+    "tags": [
+      "adventure",
+      "classic",
+      "thriller",
+      "romance"
+    ],
+    "type": "book",
+    "year": 1987,
+    "creator": "Анна Brown",
+    "rating": 6.8,
+    "cover_url": "https://example.com/covers/b0140.jpg"
+  },
+  {
+    "id": "m0020",
+    "title": "Безмолвный город. В поисках смысла",
+    "description": "Киноистория, сочетающая сильные эмоции и визуальные решения. Жанры: drama, adventure, romance. Содержит философские размышления о будущем и памяти.",
+    "tags": [
+      "drama",
+      "adventure",
+      "romance"
+    ],
+    "type": "movie",
+    "year": 1977,
+    "creator": "John Lopez",
+    "rating": 4.3,
+    "cover_url": "https://example.com/covers/m0020.jpg"
+  },
+  {
+    "id": "b0146",
+    "title": "Синий мир",
+    "description": "Книга, затрагивающая важные темы и показывающая глубокие персонажи. Жанры: adventure, young-adult, dystopia. Сильная эмоциональная линия и колоритные персонажи.",
+    "tags": [
+      "adventure",
+      "young-adult",
+      "dystopia",
+      "romance"
+    ],
+    "type": "book",
+    "year": 1970,
+    "creator": "Ольга Martinez",
+    "rating": 5.1,
+    "cover_url": "https://example.com/covers/b0146.jpg"
+  },
+  {
+    "id": "b0167",
+    "title": "Далекий тропа",
+    "description": "Книга, затрагивающая важные темы и показывающая глубокие персонажи. Жанры: philosophical, adventure, mystery.",
+    "tags": [
+      "philosophical",
+      "adventure",
+      "mystery",
+      "thriller"
+    ],
+    "type": "book",
+    "year": 1988,
+    "creator": "Анна Rodriguez",
+    "rating": 4.0,
+    "cover_url": "https://example.com/covers/b0167.jpg"
+  },
+  {
+    "id": "b0135",
+    "title": "Дикий письмо",
+    "description": "Книга, затрагивающая важные темы и показывающая глубокие персонажи. Жанры: fiction, adventure, biography. Содержит философские размышления о будущем и памяти.",
+    "tags": [
+      "fiction",
+      "adventure",
+      "biography",
+      "self-help"
+    ],
+    "type": "book",
+    "year": 1997,
+    "creator": "Наталья Rodriguez",
+    "rating": 2.6,
+    "cover_url": "https://example.com/covers/b0135.jpg"
+  }
+]

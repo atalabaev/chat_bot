@@ -1,0 +1,265 @@
+[
+  {
+    "id": "m0029",
+    "title": "Первый судьба. Тайна, которую никто не ожидал",
+    "description": "Киноистория, сочетающая сильные эмоции и визуальные решения. Жанры: war, biopic, sci-fi. Полна неожиданных поворотов и напряжённых сцен.",
+    "tags": [
+      "war",
+      "biopic",
+      "sci-fi"
+    ],
+    "type": "movie",
+    "year": 2019,
+    "creator": "Иван Hernandez",
+    "rating": 6.1,
+    "cover_url": "https://example.com/covers/m0029.jpg"
+  },
+  {
+    "id": "m0113",
+    "title": "Забытый врата",
+    "description": "Киноистория, сочетающая сильные эмоции и визуальные решения. Жанры: space, war, mystery. Исследует человеческую природу и моральные дилеммы.",
+    "tags": [
+      "space",
+      "war",
+      "mystery"
+    ],
+    "type": "movie",
+    "year": 1991,
+    "creator": "Ольга Martinez",
+    "rating": 9.5,
+    "cover_url": "https://example.com/covers/m0113.jpg"
+  },
+  {
+    "id": "m0064",
+    "title": "Скрытый легенда",
+    "description": "Киноистория, сочетающая сильные эмоции и визуальные решения. Жанры: documentary, war, psychological. Исследует человеческую природу и моральные дилеммы.",
+    "tags": [
+      "documentary",
+      "war",
+      "psychological",
+      "mystery"
+    ],
+    "type": "movie",
+    "year": 1976,
+    "creator": "Екатерина Smirnov",
+    "rating": 7.8,
+    "cover_url": "https://example.com/covers/m0064.jpg"
+  },
+  {
+    "id": "m0031",
+    "title": "Безмолвный эксперимент",
+    "description": "Киноистория, сочетающая сильные эмоции и визуальные решения. Жанры: adventure, war, romance. Сильная эмоциональная линия и колоритные персонажи.",
+    "tags": [
+      "adventure",
+      "war",
+      "romance"
+    ],
+    "type": "movie",
+    "year": 2002,
+    "creator": "Мария Smirnov",
+    "rating": 4.9,
+    "cover_url": "https://example.com/covers/m0031.jpg"
+  },
+  {
+    "id": "m0093",
+    "title": "Безмолвный одинокий",
+    "description": "Киноистория, сочетающая сильные эмоции и визуальные решения. Жанры: war, biopic. Полна неожиданных поворотов и напряжённых сцен.",
+    "tags": [
+      "war",
+      "biopic"
+    ],
+    "type": "movie",
+    "year": 2003,
+    "creator": "Сергей Hernandez",
+    "rating": 6.8,
+    "cover_url": "https://example.com/covers/m0093.jpg"
+  },
+  {
+    "id": "m0045",
+    "title": "Безмолвный игра",
+    "description": "Киноистория, сочетающая сильные эмоции и визуальные решения. Жанры: historical, war.",
+    "tags": [
+      "historical",
+      "war"
+    ],
+    "type": "movie",
+    "year": 2024,
+    "creator": "Алексей Hernandez",
+    "rating": 9.1,
+    "cover_url": "https://example.com/covers/m0045.jpg"
+  },
+  {
+    "id": "m0018",
+    "title": "Красный порядок. Борьба за выживание",
+    "description": "Киноистория, сочетающая сильные эмоции и визуальные решения. Жанры: animation, war.",
+    "tags": [
+      "animation",
+      "war"
+    ],
+    "type": "movie",
+    "year": 1956,
+    "creator": "Сергей Иванов",
+    "rating": 6.3,
+    "cover_url": "https://example.com/covers/m0018.jpg"
+  },
+  {
+    "id": "m0034",
+    "title": "Далекий прыжок",
+    "description": "Киноистория, сочетающая сильные эмоции и визуальные решения. Жанры: comedy, war, psychological. Сильная эмоциональная линия и колоритные персонажи.",
+    "tags": [
+      "comedy",
+      "war",
+      "psychological",
+      "thriller"
+    ],
+    "type": "movie",
+    "year": 2005,
+    "creator": "Noah Jones",
+    "rating": 4.7,
+    "cover_url": "https://example.com/covers/m0034.jpg"
+  },
+  {
+    "id": "m0019",
+    "title": "Звёздный город. Путешествие сквозь время",
+    "description": "Киноистория, сочетающая сильные эмоции и визуальные решения. Жанры: war, adventure, action. Полна неожиданных поворотов и напряжённых сцен.",
+    "tags": [
+      "war",
+      "adventure",
+      "action"
+    ],
+    "type": "movie",
+    "year": 1959,
+    "creator": "Robert Martinez",
+    "rating": 9.0,
+    "cover_url": "https://example.com/covers/m0019.jpg"
+  },
+  {
+    "id": "m0053",
+    "title": "Последний хроники",
+    "description": "Киноистория, сочетающая сильные эмоции и визуальные решения. Жанры: epic, war. Динамичный сюжет с акцентом на действия и приключения.",
+    "tags": [
+      "epic",
+      "war"
+    ],
+    "type": "movie",
+    "year": 1993,
+    "creator": "Алексей Hernandez",
+    "rating": 6.4,
+    "cover_url": "https://example.com/covers/m0053.jpg"
+  },
+  {
+    "id": "m0108",
+    "title": "Тёмный мир",
+    "description": "Киноистория, сочетающая сильные эмоции и визуальные решения. Жанры: animation, war. Сильная эмоциональная линия и колоритные персонажи.",
+    "tags": [
+      "animation",
+      "war"
+    ],
+    "type": "movie",
+    "year": 1989,
+    "creator": "Michael Martinez",
+    "rating": 9.5,
+    "cover_url": "https://example.com/covers/m0108.jpg"
+  },
+  {
+    "id": "m0040",
+    "title": "Таинственный тропа",
+    "description": "Киноистория, сочетающая сильные эмоции и визуальные решения. Жанры: space, war. Содержит философские размышления о будущем и памяти.",
+    "tags": [
+      "space",
+      "war"
+    ],
+    "type": "movie",
+    "year": 2013,
+    "creator": "John Кузнецов",
+    "rating": 4.9,
+    "cover_url": "https://example.com/covers/m0040.jpg"
+  },
+  {
+    "id": "m0010",
+    "title": "Последний одинокий",
+    "description": "Киноистория, сочетающая сильные эмоции и визуальные решения. Жанры: drama, war, psychological. Динамичный сюжет с акцентом на действия и приключения.",
+    "tags": [
+      "drama",
+      "war",
+      "psychological"
+    ],
+    "type": "movie",
+    "year": 2009,
+    "creator": "Emma Smirnov",
+    "rating": 9.6,
+    "cover_url": "https://example.com/covers/m0010.jpg"
+  },
+  {
+    "id": "m0092",
+    "title": "Забытый игра",
+    "description": "Киноистория, сочетающая сильные эмоции и визуальные решения. Жанры: war, comedy. Исследует человеческую природу и моральные дилеммы.",
+    "tags": [
+      "war",
+      "comedy"
+    ],
+    "type": "movie",
+    "year": 1988,
+    "creator": "Emily Петров",
+    "rating": 4.6,
+    "cover_url": "https://example.com/covers/m0092.jpg"
+  },
+  {
+    "id": "m0042",
+    "title": "Дикий письмо",
+    "description": "Киноистория, сочетающая сильные эмоции и визуальные решения. Жанры: animation, war, psychological.",
+    "tags": [
+      "animation",
+      "war",
+      "psychological",
+      "musical"
+    ],
+    "type": "movie",
+    "year": 2020,
+    "creator": "Robert Lopez",
+    "rating": 4.9,
+    "cover_url": "https://example.com/covers/m0042.jpg"
+  },
+  {
+    "id": "m0046",
+    "title": "Дневной страж. Битва за правду",
+    "description": "Киноистория, сочетающая сильные эмоции и визуальные решения. Жанры: historical, war. Динамичный сюжет с акцентом на действия и приключения.",
+    "tags": [
+      "historical",
+      "war"
+    ],
+    "type": "movie",
+    "year": 1978,
+    "creator": "Emily Кузнецов",
+    "rating": 5.6,
+    "cover_url": "https://example.com/covers/m0046.jpg"
+  },
+  {
+    "id": "m0104",
+    "title": "Безмолвный врата",
+    "description": "Киноистория, сочетающая сильные эмоции и визуальные решения. Жанры: epic, war.",
+    "tags": [
+      "epic",
+      "war"
+    ],
+    "type": "movie",
+    "year": 1956,
+    "creator": "Анна Miller",
+    "rating": 5.8,
+    "cover_url": "https://example.com/covers/m0104.jpg"
+  },
+  {
+    "id": "m0065",
+    "title": "Секретный память. Эпическая история о выборе",
+    "description": "Киноистория, сочетающая сильные эмоции и визуальные решения. Жанры: animation, war.",
+    "tags": [
+      "animation",
+      "war"
+    ],
+    "type": "movie",
+    "year": 2010,
+    "creator": "Анна Иванов",
+    "rating": 5.3,
+    "cover_url": "https://example.com/covers/m0065.jpg"
+  }
+]

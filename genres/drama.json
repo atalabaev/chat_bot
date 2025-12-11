@@ -1,0 +1,165 @@
+[
+  {
+    "id": "m0023",
+    "title": "Дикий мир",
+    "description": "Киноистория, сочетающая сильные эмоции и визуальные решения. Жанры: epic, drama.",
+    "tags": [
+      "epic",
+      "drama"
+    ],
+    "type": "movie",
+    "year": 2001,
+    "creator": "Сергей Lopez",
+    "rating": 7.3,
+    "cover_url": "https://example.com/covers/m0023.jpg"
+  },
+  {
+    "id": "m0052",
+    "title": "Ближайший хроники",
+    "description": "Киноистория, сочетающая сильные эмоции и визуальные решения. Жанры: historical, drama, fantasy.",
+    "tags": [
+      "historical",
+      "drama",
+      "fantasy",
+      "documentary"
+    ],
+    "type": "movie",
+    "year": 1981,
+    "creator": "Сергей Rodriguez",
+    "rating": 8.5,
+    "cover_url": "https://example.com/covers/m0052.jpg"
+  },
+  {
+    "id": "m0119",
+    "title": "Ближайший мир",
+    "description": "Киноистория, сочетающая сильные эмоции и визуальные решения. Жанры: historical, drama, psychological. Динамичный сюжет с акцентом на действия и приключения.",
+    "tags": [
+      "historical",
+      "drama",
+      "psychological",
+      "musical"
+    ],
+    "type": "movie",
+    "year": 1955,
+    "creator": "Robert Lopez",
+    "rating": 8.7,
+    "cover_url": "https://example.com/covers/m0119.jpg"
+  },
+  {
+    "id": "m0109",
+    "title": "Забытый мгновение. В поисках смысла",
+    "description": "Киноистория, сочетающая сильные эмоции и визуальные решения. Жанры: drama, horror. Содержит философские размышления о будущем и памяти.",
+    "tags": [
+      "drama",
+      "horror"
+    ],
+    "type": "movie",
+    "year": 2012,
+    "creator": "Noah Brown",
+    "rating": 6.4,
+    "cover_url": "https://example.com/covers/m0109.jpg"
+  },
+  {
+    "id": "m0010",
+    "title": "Последний одинокий",
+    "description": "Киноистория, сочетающая сильные эмоции и визуальные решения. Жанры: drama, war, psychological. Динамичный сюжет с акцентом на действия и приключения.",
+    "tags": [
+      "drama",
+      "war",
+      "psychological"
+    ],
+    "type": "movie",
+    "year": 2009,
+    "creator": "Emma Smirnov",
+    "rating": 9.6,
+    "cover_url": "https://example.com/covers/m0010.jpg"
+  },
+  {
+    "id": "m0080",
+    "title": "Далекий врата",
+    "description": "Киноистория, сочетающая сильные эмоции и визуальные решения. Жанры: drama, crime.",
+    "tags": [
+      "drama",
+      "crime"
+    ],
+    "type": "movie",
+    "year": 2018,
+    "creator": "John Johnson",
+    "rating": 7.6,
+    "cover_url": "https://example.com/covers/m0080.jpg"
+  },
+  {
+    "id": "m0049",
+    "title": "Дневной судьба",
+    "description": "Киноистория, сочетающая сильные эмоции и визуальные решения. Жанры: drama, horror, family. Динамичный сюжет с акцентом на действия и приключения.",
+    "tags": [
+      "drama",
+      "horror",
+      "family"
+    ],
+    "type": "movie",
+    "year": 1956,
+    "creator": "James Кузнецов",
+    "rating": 7.8,
+    "cover_url": "https://example.com/covers/m0049.jpg"
+  },
+  {
+    "id": "m0100",
+    "title": "Синий мир",
+    "description": "Киноистория, сочетающая сильные эмоции и визуальные решения. Жанры: drama, action. Динамичный сюжет с акцентом на действия и приключения.",
+    "tags": [
+      "drama",
+      "action"
+    ],
+    "type": "movie",
+    "year": 2024,
+    "creator": "Olivia Rodriguez",
+    "rating": 5.9,
+    "cover_url": "https://example.com/covers/m0100.jpg"
+  },
+  {
+    "id": "m0020",
+    "title": "Безмолвный город. В поисках смысла",
+    "description": "Киноистория, сочетающая сильные эмоции и визуальные решения. Жанры: drama, adventure, romance. Содержит философские размышления о будущем и памяти.",
+    "tags": [
+      "drama",
+      "adventure",
+      "romance"
+    ],
+    "type": "movie",
+    "year": 1977,
+    "creator": "John Lopez",
+    "rating": 4.3,
+    "cover_url": "https://example.com/covers/m0020.jpg"
+  },
+  {
+    "id": "m0112",
+    "title": "Скрытый легенда",
+    "description": "Киноистория, сочетающая сильные эмоции и визуальные решения. Жанры: historical, drama, noir.",
+    "tags": [
+      "historical",
+      "drama",
+      "noir"
+    ],
+    "type": "movie",
+    "year": 1955,
+    "creator": "David Иванов",
+    "rating": 6.7,
+    "cover_url": "https://example.com/covers/m0112.jpg"
+  },
+  {
+    "id": "m0098",
+    "title": "Светлый одинокий",
+    "description": "Киноистория, сочетающая сильные эмоции и визуальные решения. Жанры: drama, family, animation.",
+    "tags": [
+      "drama",
+      "family",
+      "animation"
+    ],
+    "type": "movie",
+    "year": 2015,
+    "creator": "Liam Петров",
+    "rating": 6.6,
+    "cover_url": "https://example.com/covers/m0098.jpg"
+  }
+]

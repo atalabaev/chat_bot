@@ -1,0 +1,267 @@
+[
+  {
+    "id": "m0023",
+    "title": "Дикий мир",
+    "description": "Киноистория, сочетающая сильные эмоции и визуальные решения. Жанры: epic, drama.",
+    "tags": [
+      "epic",
+      "drama"
+    ],
+    "type": "movie",
+    "year": 2001,
+    "creator": "Сергей Lopez",
+    "rating": 7.3,
+    "cover_url": "https://example.com/covers/m0023.jpg"
+  },
+  {
+    "id": "m0039",
+    "title": "Звёздный мир",
+    "description": "Киноистория, сочетающая сильные эмоции и визуальные решения. Жанры: epic, mystery, romance.",
+    "tags": [
+      "epic",
+      "mystery",
+      "romance"
+    ],
+    "type": "movie",
+    "year": 1968,
+    "creator": "Алексей Иванов",
+    "rating": 5.4,
+    "cover_url": "https://example.com/covers/m0039.jpg"
+  },
+  {
+    "id": "m0007",
+    "title": "Синий машина. Борьба за выживание",
+    "description": "Киноистория, сочетающая сильные эмоции и визуальные решения. Жанры: epic, crime, romance.",
+    "tags": [
+      "epic",
+      "crime",
+      "romance"
+    ],
+    "type": "movie",
+    "year": 1957,
+    "creator": "Мария Hernandez",
+    "rating": 4.2,
+    "cover_url": "https://example.com/covers/m0007.jpg"
+  },
+  {
+    "id": "m0083",
+    "title": "Секретный прыжок. В поисках смысла",
+    "description": "Киноистория, сочетающая сильные эмоции и визуальные решения. Жанры: epic, family, psychological.",
+    "tags": [
+      "epic",
+      "family",
+      "psychological",
+      "romance"
+    ],
+    "type": "movie",
+    "year": 1968,
+    "creator": "Мария Brown",
+    "rating": 7.7,
+    "cover_url": "https://example.com/covers/m0083.jpg"
+  },
+  {
+    "id": "m0006",
+    "title": "Ночной прыжок",
+    "description": "Киноистория, сочетающая сильные эмоции и визуальные решения. Жанры: epic, horror.",
+    "tags": [
+      "epic",
+      "horror"
+    ],
+    "type": "movie",
+    "year": 1971,
+    "creator": "Olivia Rodriguez",
+    "rating": 5.4,
+    "cover_url": "https://example.com/covers/m0006.jpg"
+  },
+  {
+    "id": "m0084",
+    "title": "Синий судьба",
+    "description": "Киноистория, сочетающая сильные эмоции и визуальные решения. Жанры: epic, animation, biopic. Содержит философские размышления о будущем и памяти.",
+    "tags": [
+      "epic",
+      "animation",
+      "biopic",
+      "mystery"
+    ],
+    "type": "movie",
+    "year": 1994,
+    "creator": "Liam Smirnov",
+    "rating": 7.7,
+    "cover_url": "https://example.com/covers/m0084.jpg"
+  },
+  {
+    "id": "m0106",
+    "title": "Далекий хроники. Тайна, которую никто не ожидал",
+    "description": "Киноистория, сочетающая сильные эмоции и визуальные решения. Жанры: epic, space, psychological. Динамичный сюжет с акцентом на действия и приключения.",
+    "tags": [
+      "epic",
+      "space",
+      "psychological"
+    ],
+    "type": "movie",
+    "year": 1984,
+    "creator": "Алексей Сидоров",
+    "rating": 5.6,
+    "cover_url": "https://example.com/covers/m0106.jpg"
+  },
+  {
+    "id": "m0053",
+    "title": "Последний хроники",
+    "description": "Киноистория, сочетающая сильные эмоции и визуальные решения. Жанры: epic, war. Динамичный сюжет с акцентом на действия и приключения.",
+    "tags": [
+      "epic",
+      "war"
+    ],
+    "type": "movie",
+    "year": 1993,
+    "creator": "Алексей Hernandez",
+    "rating": 6.4,
+    "cover_url": "https://example.com/covers/m0053.jpg"
+  },
+  {
+    "id": "m0066",
+    "title": "Ближайший игра. Путешествие сквозь время",
+    "description": "Киноистория, сочетающая сильные эмоции и визуальные решения. Жанры: documentary, space, fantasy. Динамичный сюжет с акцентом на действия и приключения.",
+    "tags": [
+      "documentary",
+      "space",
+      "fantasy",
+      "epic"
+    ],
+    "type": "movie",
+    "year": 1978,
+    "creator": "Андрей Lopez",
+    "rating": 5.5,
+    "cover_url": "https://example.com/covers/m0066.jpg"
+  },
+  {
+    "id": "m0110",
+    "title": "Вечный легенда. Тайна, которую никто не ожидал",
+    "description": "Киноистория, сочетающая сильные эмоции и визуальные решения. Жанры: epic, documentary. Сильная эмоциональная линия и колоритные персонажи.",
+    "tags": [
+      "epic",
+      "documentary"
+    ],
+    "type": "movie",
+    "year": 1955,
+    "creator": "Мария Williams",
+    "rating": 9.7,
+    "cover_url": "https://example.com/covers/m0110.jpg"
+  },
+  {
+    "id": "m0035",
+    "title": "Вечный судьба. Тайна, которую никто не ожидал",
+    "description": "Киноистория, сочетающая сильные эмоции и визуальные решения. Жанры: epic, biopic.",
+    "tags": [
+      "epic",
+      "biopic"
+    ],
+    "type": "movie",
+    "year": 1975,
+    "creator": "James Williams",
+    "rating": 4.4,
+    "cover_url": "https://example.com/covers/m0035.jpg"
+  },
+  {
+    "id": "m0078",
+    "title": "Красный мгновение. Тайна, которую никто не ожидал",
+    "description": "Киноистория, сочетающая сильные эмоции и визуальные решения. Жанры: historical, space, epic.",
+    "tags": [
+      "historical",
+      "space",
+      "epic"
+    ],
+    "type": "movie",
+    "year": 2013,
+    "creator": "Иван Сидоров",
+    "rating": 6.9,
+    "cover_url": "https://example.com/covers/m0078.jpg"
+  },
+  {
+    "id": "m0014",
+    "title": "Забытый мир",
+    "description": "Киноистория, сочетающая сильные эмоции и визуальные решения. Жанры: epic, biopic, action. Динамичный сюжет с акцентом на действия и приключения.",
+    "tags": [
+      "epic",
+      "biopic",
+      "action"
+    ],
+    "type": "movie",
+    "year": 1971,
+    "creator": "Наталья Jones",
+    "rating": 9.1,
+    "cover_url": "https://example.com/covers/m0014.jpg"
+  },
+  {
+    "id": "m0036",
+    "title": "Звёздный тропа. Эпическая история о выборе",
+    "description": "Киноистория, сочетающая сильные эмоции и визуальные решения. Жанры: epic, musical, mystery. Содержит философские размышления о будущем и памяти.",
+    "tags": [
+      "epic",
+      "musical",
+      "mystery"
+    ],
+    "type": "movie",
+    "year": 1987,
+    "creator": "Olivia Сидоров",
+    "rating": 5.1,
+    "cover_url": "https://example.com/covers/m0036.jpg"
+  },
+  {
+    "id": "m0081",
+    "title": "Таинственный письмо. Эпическая история о выборе",
+    "description": "Киноистория, сочетающая сильные эмоции и визуальные решения. Жанры: epic, mystery.",
+    "tags": [
+      "epic",
+      "mystery"
+    ],
+    "type": "movie",
+    "year": 1961,
+    "creator": "David Петров",
+    "rating": 8.4,
+    "cover_url": "https://example.com/covers/m0081.jpg"
+  },
+  {
+    "id": "m0070",
+    "title": "Таинственный мир",
+    "description": "Киноистория, сочетающая сильные эмоции и визуальные решения. Жанры: epic, crime. Полна неожиданных поворотов и напряжённых сцен.",
+    "tags": [
+      "epic",
+      "crime"
+    ],
+    "type": "movie",
+    "year": 1992,
+    "creator": "David Rodriguez",
+    "rating": 6.9,
+    "cover_url": "https://example.com/covers/m0070.jpg"
+  },
+  {
+    "id": "m0104",
+    "title": "Безмолвный врата",
+    "description": "Киноистория, сочетающая сильные эмоции и визуальные решения. Жанры: epic, war.",
+    "tags": [
+      "epic",
+      "war"
+    ],
+    "type": "movie",
+    "year": 1956,
+    "creator": "Анна Miller",
+    "rating": 5.8,
+    "cover_url": "https://example.com/covers/m0104.jpg"
+  },
+  {
+    "id": "m0091",
+    "title": "Ночной судьба",
+    "description": "Киноистория, сочетающая сильные эмоции и визуальные решения. Жанры: epic, noir, comedy. Исследует человеческую природу и моральные дилеммы.",
+    "tags": [
+      "epic",
+      "noir",
+      "comedy"
+    ],
+    "type": "movie",
+    "year": 2021,
+    "creator": "Michael Lopez",
+    "rating": 7.5,
+    "cover_url": "https://example.com/covers/m0091.jpg"
+  }
+]

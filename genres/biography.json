@@ -1,0 +1,252 @@
+[
+  {
+    "id": "b0127",
+    "title": "Синий память",
+    "description": "Книга, затрагивающая важные темы и показывающая глубокие персонажи. Жанры: history, biography. Динамичный сюжет с акцентом на действия и приключения.",
+    "tags": [
+      "history",
+      "biography"
+    ],
+    "type": "book",
+    "year": 2006,
+    "creator": "Robert Martinez",
+    "rating": 4.5,
+    "cover_url": "https://example.com/covers/b0127.jpg"
+  },
+  {
+    "id": "b0199",
+    "title": "Синий океан. Анализ эпохи перемен",
+    "description": "Книга, затрагивающая важные темы и показывающая глубокие персонажи. Жанры: fiction, adventure, biography. Исследует человеческую природу и моральные дилеммы.",
+    "tags": [
+      "fiction",
+      "adventure",
+      "biography"
+    ],
+    "type": "book",
+    "year": 1952,
+    "creator": "Emma Rodriguez",
+    "rating": 4.5,
+    "cover_url": "https://example.com/covers/b0199.jpg"
+  },
+  {
+    "id": "b0173",
+    "title": "Секретный мгновение",
+    "description": "Книга, затрагивающая важные темы и показывающая глубокие персонажи. Жанры: classic, biography.",
+    "tags": [
+      "classic",
+      "biography"
+    ],
+    "type": "book",
+    "year": 1987,
+    "creator": "Иван Иванов",
+    "rating": 4.6,
+    "cover_url": "https://example.com/covers/b0173.jpg"
+  },
+  {
+    "id": "b0197",
+    "title": "Безмолвный врата. Путеводитель по неизведанному",
+    "description": "Книга, затрагивающая важные темы и показывающая глубокие персонажи. Жанры: popular-science, biography. Сильная эмоциональная линия и колоритные персонажи.",
+    "tags": [
+      "popular-science",
+      "biography"
+    ],
+    "type": "book",
+    "year": 1971,
+    "creator": "Андрей Rodriguez",
+    "rating": 6.4,
+    "cover_url": "https://example.com/covers/b0197.jpg"
+  },
+  {
+    "id": "b0148",
+    "title": "Первый тропа",
+    "description": "Книга, затрагивающая важные темы и показывающая глубокие персонажи. Жанры: biography, self-help. Содержит философские размышления о будущем и памяти.",
+    "tags": [
+      "biography",
+      "self-help"
+    ],
+    "type": "book",
+    "year": 2023,
+    "creator": "Дмитрий Сидоров",
+    "rating": 9.4,
+    "cover_url": "https://example.com/covers/b0148.jpg"
+  },
+  {
+    "id": "b0174",
+    "title": "Последний врата. Анализ эпохи перемен",
+    "description": "Книга, затрагивающая важные темы и показывающая глубокие персонажи. Жанры: horror, biography, sci-fi. Полна неожиданных поворотов и напряжённых сцен.",
+    "tags": [
+      "horror",
+      "biography",
+      "sci-fi"
+    ],
+    "type": "book",
+    "year": 1964,
+    "creator": "Michael Сидоров",
+    "rating": 7.7,
+    "cover_url": "https://example.com/covers/b0174.jpg"
+  },
+  {
+    "id": "b0161",
+    "title": "Светлый мгновение. Анализ эпохи перемен",
+    "description": "Книга, затрагивающая важные темы и показывающая глубокие персонажи. Жанры: horror, biography. Динамичный сюжет с акцентом на действия и приключения.",
+    "tags": [
+      "horror",
+      "biography"
+    ],
+    "type": "book",
+    "year": 2015,
+    "creator": "Андрей Johnson",
+    "rating": 9.1,
+    "cover_url": "https://example.com/covers/b0161.jpg"
+  },
+  {
+    "id": "b0178",
+    "title": "Ближайший океан",
+    "description": "Книга, затрагивающая важные темы и показывающая глубокие персонажи. Жанры: biography, sci-fi. Динамичный сюжет с акцентом на действия и приключения.",
+    "tags": [
+      "biography",
+      "sci-fi"
+    ],
+    "type": "book",
+    "year": 1997,
+    "creator": "David Rodriguez",
+    "rating": 6.4,
+    "cover_url": "https://example.com/covers/b0178.jpg"
+  },
+  {
+    "id": "b0147",
+    "title": "Скрытый город",
+    "description": "Книга, затрагивающая важные темы и показывающая глубокие персонажи. Жанры: fiction, philosophical, biography. Динамичный сюжет с акцентом на действия и приключения.",
+    "tags": [
+      "fiction",
+      "philosophical",
+      "biography"
+    ],
+    "type": "book",
+    "year": 1997,
+    "creator": "Robert Martinez",
+    "rating": 9.5,
+    "cover_url": "https://example.com/covers/b0147.jpg"
+  },
+  {
+    "id": "b0131",
+    "title": "Последний врата",
+    "description": "Книга, затрагивающая важные темы и показывающая глубокие персонажи. Жанры: biography, thriller.",
+    "tags": [
+      "biography",
+      "thriller"
+    ],
+    "type": "book",
+    "year": 1967,
+    "creator": "Emily Brown",
+    "rating": 6.9,
+    "cover_url": "https://example.com/covers/b0131.jpg"
+  },
+  {
+    "id": "b0133",
+    "title": "Красный тропа",
+    "description": "Книга, затрагивающая важные темы и показывающая глубокие персонажи. Жанры: adventure, biography. Динамичный сюжет с акцентом на действия и приключения.",
+    "tags": [
+      "adventure",
+      "biography"
+    ],
+    "type": "book",
+    "year": 2023,
+    "creator": "Мария Rodriguez",
+    "rating": 3.5,
+    "cover_url": "https://example.com/covers/b0133.jpg"
+  },
+  {
+    "id": "b0189",
+    "title": "Светлый письмо",
+    "description": "Книга, затрагивающая важные темы и показывающая глубокие персонажи. Жанры: adventure, classic, business. Сильная эмоциональная линия и колоритные персонажи.",
+    "tags": [
+      "adventure",
+      "classic",
+      "business",
+      "biography"
+    ],
+    "type": "book",
+    "year": 1998,
+    "creator": "Emma Johnson",
+    "rating": 7.4,
+    "cover_url": "https://example.com/covers/b0189.jpg"
+  },
+  {
+    "id": "b0190",
+    "title": "Красный одинокий. Рассказ о любви и потере",
+    "description": "Книга, затрагивающая важные темы и показывающая глубокие персонажи. Жанры: philosophical, biography, thriller.",
+    "tags": [
+      "philosophical",
+      "biography",
+      "thriller"
+    ],
+    "type": "book",
+    "year": 1968,
+    "creator": "Robert Lopez",
+    "rating": 2.9,
+    "cover_url": "https://example.com/covers/b0190.jpg"
+  },
+  {
+    "id": "b0139",
+    "title": "Красный машина",
+    "description": "Книга, затрагивающая важные темы и показывающая глубокие персонажи. Жанры: classic, biography, romance.",
+    "tags": [
+      "classic",
+      "biography",
+      "romance",
+      "self-help"
+    ],
+    "type": "book",
+    "year": 1997,
+    "creator": "Emma Smirnov",
+    "rating": 8.2,
+    "cover_url": "https://example.com/covers/b0139.jpg"
+  },
+  {
+    "id": "b0156",
+    "title": "Секретный врата",
+    "description": "Книга, затрагивающая важные темы и показывающая глубокие персонажи. Жанры: classic, history, biography.",
+    "tags": [
+      "classic",
+      "history",
+      "biography"
+    ],
+    "type": "book",
+    "year": 2009,
+    "creator": "Emily Lopez",
+    "rating": 4.7,
+    "cover_url": "https://example.com/covers/b0156.jpg"
+  },
+  {
+    "id": "b0145",
+    "title": "Безмолвный город. Руководство для начинающих",
+    "description": "Книга, затрагивающая важные темы и показывающая глубокие персонажи. Жанры: history, biography, thriller. Полна неожиданных поворотов и напряжённых сцен.",
+    "tags": [
+      "history",
+      "biography",
+      "thriller"
+    ],
+    "type": "book",
+    "year": 1959,
+    "creator": "Robert Сидоров",
+    "rating": 8.9,
+    "cover_url": "https://example.com/covers/b0145.jpg"
+  },
+  {
+    "id": "b0135",
+    "title": "Дикий письмо",
+    "description": "Книга, затрагивающая важные темы и показывающая глубокие персонажи. Жанры: fiction, adventure, biography. Содержит философские размышления о будущем и памяти.",
+    "tags": [
+      "fiction",
+      "adventure",
+      "biography",
+      "self-help"
+    ],
+    "type": "book",
+    "year": 1997,
+    "creator": "Наталья Rodriguez",
+    "rating": 2.6,
+    "cover_url": "https://example.com/covers/b0135.jpg"
+  }
+]

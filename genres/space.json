@@ -1,0 +1,255 @@
+[
+  {
+    "id": "m0002",
+    "title": "Тёмный мир. В поисках смысла",
+    "description": "Киноистория, сочетающая сильные эмоции и визуальные решения. Жанры: space, fantasy, biopic.",
+    "tags": [
+      "space",
+      "fantasy",
+      "biopic"
+    ],
+    "type": "movie",
+    "year": 2003,
+    "creator": "Мария Brown",
+    "rating": 7.4,
+    "cover_url": "https://example.com/covers/m0002.jpg"
+  },
+  {
+    "id": "m0113",
+    "title": "Забытый врата",
+    "description": "Киноистория, сочетающая сильные эмоции и визуальные решения. Жанры: space, war, mystery. Исследует человеческую природу и моральные дилеммы.",
+    "tags": [
+      "space",
+      "war",
+      "mystery"
+    ],
+    "type": "movie",
+    "year": 1991,
+    "creator": "Ольга Martinez",
+    "rating": 9.5,
+    "cover_url": "https://example.com/covers/m0113.jpg"
+  },
+  {
+    "id": "m0033",
+    "title": "Звёздный судьба",
+    "description": "Киноистория, сочетающая сильные эмоции и визуальные решения. Жанры: space, horror, musical. Динамичный сюжет с акцентом на действия и приключения.",
+    "tags": [
+      "space",
+      "horror",
+      "musical",
+      "noir"
+    ],
+    "type": "movie",
+    "year": 1992,
+    "creator": "Алексей Петров",
+    "rating": 9.1,
+    "cover_url": "https://example.com/covers/m0033.jpg"
+  },
+  {
+    "id": "m0008",
+    "title": "Звёздный машина. Путешествие сквозь время",
+    "description": "Киноистория, сочетающая сильные эмоции и визуальные решения. Жанры: documentary, crime, fantasy. Содержит философские размышления о будущем и памяти.",
+    "tags": [
+      "documentary",
+      "crime",
+      "fantasy",
+      "space"
+    ],
+    "type": "movie",
+    "year": 1968,
+    "creator": "Наталья Сидоров",
+    "rating": 5.4,
+    "cover_url": "https://example.com/covers/m0008.jpg"
+  },
+  {
+    "id": "m0074",
+    "title": "Безмолвный эксперимент. Эпическая история о выборе",
+    "description": "Киноистория, сочетающая сильные эмоции и визуальные решения. Жанры: space, comedy.",
+    "tags": [
+      "space",
+      "comedy"
+    ],
+    "type": "movie",
+    "year": 2013,
+    "creator": "Анна Jones",
+    "rating": 8.1,
+    "cover_url": "https://example.com/covers/m0074.jpg"
+  },
+  {
+    "id": "m0106",
+    "title": "Далекий хроники. Тайна, которую никто не ожидал",
+    "description": "Киноистория, сочетающая сильные эмоции и визуальные решения. Жанры: epic, space, psychological. Динамичный сюжет с акцентом на действия и приключения.",
+    "tags": [
+      "epic",
+      "space",
+      "psychological"
+    ],
+    "type": "movie",
+    "year": 1984,
+    "creator": "Алексей Сидоров",
+    "rating": 5.6,
+    "cover_url": "https://example.com/covers/m0106.jpg"
+  },
+  {
+    "id": "m0066",
+    "title": "Ближайший игра. Путешествие сквозь время",
+    "description": "Киноистория, сочетающая сильные эмоции и визуальные решения. Жанры: documentary, space, fantasy. Динамичный сюжет с акцентом на действия и приключения.",
+    "tags": [
+      "documentary",
+      "space",
+      "fantasy",
+      "epic"
+    ],
+    "type": "movie",
+    "year": 1978,
+    "creator": "Андрей Lopez",
+    "rating": 5.5,
+    "cover_url": "https://example.com/covers/m0066.jpg"
+  },
+  {
+    "id": "m0073",
+    "title": "Первый предел",
+    "description": "Киноистория, сочетающая сильные эмоции и визуальные решения. Жанры: space, comedy, sci-fi.",
+    "tags": [
+      "space",
+      "comedy",
+      "sci-fi"
+    ],
+    "type": "movie",
+    "year": 1980,
+    "creator": "Ольга Smirnov",
+    "rating": 7.2,
+    "cover_url": "https://example.com/covers/m0073.jpg"
+  },
+  {
+    "id": "m0087",
+    "title": "Ближайший память",
+    "description": "Киноистория, сочетающая сильные эмоции и визуальные решения. Жанры: space, fantasy.",
+    "tags": [
+      "space",
+      "fantasy"
+    ],
+    "type": "movie",
+    "year": 1967,
+    "creator": "Сергей Lopez",
+    "rating": 7.6,
+    "cover_url": "https://example.com/covers/m0087.jpg"
+  },
+  {
+    "id": "m0040",
+    "title": "Таинственный тропа",
+    "description": "Киноистория, сочетающая сильные эмоции и визуальные решения. Жанры: space, war. Содержит философские размышления о будущем и памяти.",
+    "tags": [
+      "space",
+      "war"
+    ],
+    "type": "movie",
+    "year": 2013,
+    "creator": "John Кузнецов",
+    "rating": 4.9,
+    "cover_url": "https://example.com/covers/m0040.jpg"
+  },
+  {
+    "id": "m0117",
+    "title": "Синий хроники",
+    "description": "Киноистория, сочетающая сильные эмоции и визуальные решения. Жанры: documentary, space.",
+    "tags": [
+      "documentary",
+      "space"
+    ],
+    "type": "movie",
+    "year": 1991,
+    "creator": "Michael Сидоров",
+    "rating": 6.6,
+    "cover_url": "https://example.com/covers/m0117.jpg"
+  },
+  {
+    "id": "m0101",
+    "title": "Дикий предел",
+    "description": "Киноистория, сочетающая сильные эмоции и визуальные решения. Жанры: space, biopic, comedy.",
+    "tags": [
+      "space",
+      "biopic",
+      "comedy"
+    ],
+    "type": "movie",
+    "year": 1977,
+    "creator": "David Brown",
+    "rating": 9.2,
+    "cover_url": "https://example.com/covers/m0101.jpg"
+  },
+  {
+    "id": "m0078",
+    "title": "Красный мгновение. Тайна, которую никто не ожидал",
+    "description": "Киноистория, сочетающая сильные эмоции и визуальные решения. Жанры: historical, space, epic.",
+    "tags": [
+      "historical",
+      "space",
+      "epic"
+    ],
+    "type": "movie",
+    "year": 2013,
+    "creator": "Иван Сидоров",
+    "rating": 6.9,
+    "cover_url": "https://example.com/covers/m0078.jpg"
+  },
+  {
+    "id": "m0099",
+    "title": "Скрытый тропа. Борьба за выживание",
+    "description": "Киноистория, сочетающая сильные эмоции и визуальные решения. Жанры: space, animation, sci-fi. Содержит философские размышления о будущем и памяти.",
+    "tags": [
+      "space",
+      "animation",
+      "sci-fi"
+    ],
+    "type": "movie",
+    "year": 2001,
+    "creator": "David Garcia",
+    "rating": 4.6,
+    "cover_url": "https://example.com/covers/m0099.jpg"
+  },
+  {
+    "id": "m0012",
+    "title": "Далекий легенда",
+    "description": "Киноистория, сочетающая сильные эмоции и визуальные решения. Жанры: space, mystery, comedy.",
+    "tags": [
+      "space",
+      "mystery",
+      "comedy"
+    ],
+    "type": "movie",
+    "year": 2014,
+    "creator": "Noah Кузнецов",
+    "rating": 4.9,
+    "cover_url": "https://example.com/covers/m0012.jpg"
+  },
+  {
+    "id": "m0011",
+    "title": "Тёмный город",
+    "description": "Киноистория, сочетающая сильные эмоции и визуальные решения. Жанры: space, crime, horror. Содержит философские размышления о будущем и памяти.",
+    "tags": [
+      "space",
+      "crime",
+      "horror"
+    ],
+    "type": "movie",
+    "year": 1970,
+    "creator": "Robert Иванов",
+    "rating": 9.5,
+    "cover_url": "https://example.com/covers/m0011.jpg"
+  },
+  {
+    "id": "m0069",
+    "title": "Далекий хроники. Путешествие сквозь время",
+    "description": "Киноистория, сочетающая сильные эмоции и визуальные решения. Жанры: space, animation.",
+    "tags": [
+      "space",
+      "animation"
+    ],
+    "type": "movie",
+    "year": 1973,
+    "creator": "Liam Williams",
+    "rating": 7.7,
+    "cover_url": "https://example.com/covers/m0069.jpg"
+  }
+]

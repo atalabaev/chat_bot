@@ -1,0 +1,220 @@
+[
+  {
+    "id": "m0074",
+    "title": "Безмолвный эксперимент. Эпическая история о выборе",
+    "description": "Киноистория, сочетающая сильные эмоции и визуальные решения. Жанры: space, comedy.",
+    "tags": [
+      "space",
+      "comedy"
+    ],
+    "type": "movie",
+    "year": 2013,
+    "creator": "Анна Jones",
+    "rating": 8.1,
+    "cover_url": "https://example.com/covers/m0074.jpg"
+  },
+  {
+    "id": "m0034",
+    "title": "Далекий прыжок",
+    "description": "Киноистория, сочетающая сильные эмоции и визуальные решения. Жанры: comedy, war, psychological. Сильная эмоциональная линия и колоритные персонажи.",
+    "tags": [
+      "comedy",
+      "war",
+      "psychological",
+      "thriller"
+    ],
+    "type": "movie",
+    "year": 2005,
+    "creator": "Noah Jones",
+    "rating": 4.7,
+    "cover_url": "https://example.com/covers/m0034.jpg"
+  },
+  {
+    "id": "m0120",
+    "title": "Вечный врата",
+    "description": "Киноистория, сочетающая сильные эмоции и визуальные решения. Жанры: animation, comedy, thriller.",
+    "tags": [
+      "animation",
+      "comedy",
+      "thriller"
+    ],
+    "type": "movie",
+    "year": 1993,
+    "creator": "Дмитрий Jones",
+    "rating": 7.7,
+    "cover_url": "https://example.com/covers/m0120.jpg"
+  },
+  {
+    "id": "m0073",
+    "title": "Первый предел",
+    "description": "Киноистория, сочетающая сильные эмоции и визуальные решения. Жанры: space, comedy, sci-fi.",
+    "tags": [
+      "space",
+      "comedy",
+      "sci-fi"
+    ],
+    "type": "movie",
+    "year": 1980,
+    "creator": "Ольга Smirnov",
+    "rating": 7.2,
+    "cover_url": "https://example.com/covers/m0073.jpg"
+  },
+  {
+    "id": "m0095",
+    "title": "Ночной мгновение",
+    "description": "Киноистория, сочетающая сильные эмоции и визуальные решения. Жанры: animation, comedy. Полна неожиданных поворотов и напряжённых сцен.",
+    "tags": [
+      "animation",
+      "comedy"
+    ],
+    "type": "movie",
+    "year": 1952,
+    "creator": "Иван Martinez",
+    "rating": 5.9,
+    "cover_url": "https://example.com/covers/m0095.jpg"
+  },
+  {
+    "id": "m0001",
+    "title": "Последний путь",
+    "description": "Киноистория, сочетающая сильные эмоции и визуальные решения. Жанры: comedy, action.",
+    "tags": [
+      "comedy",
+      "action"
+    ],
+    "type": "movie",
+    "year": 2019,
+    "creator": "Дмитрий Miller",
+    "rating": 6.4,
+    "cover_url": "https://example.com/covers/m0001.jpg"
+  },
+  {
+    "id": "m0103",
+    "title": "Забытый мир",
+    "description": "Киноистория, сочетающая сильные эмоции и визуальные решения. Жанры: noir, comedy.",
+    "tags": [
+      "noir",
+      "comedy"
+    ],
+    "type": "movie",
+    "year": 2021,
+    "creator": "Иван Miller",
+    "rating": 9.5,
+    "cover_url": "https://example.com/covers/m0103.jpg"
+  },
+  {
+    "id": "m0092",
+    "title": "Забытый игра",
+    "description": "Киноистория, сочетающая сильные эмоции и визуальные решения. Жанры: war, comedy. Исследует человеческую природу и моральные дилеммы.",
+    "tags": [
+      "war",
+      "comedy"
+    ],
+    "type": "movie",
+    "year": 1988,
+    "creator": "Emily Петров",
+    "rating": 4.6,
+    "cover_url": "https://example.com/covers/m0092.jpg"
+  },
+  {
+    "id": "m0071",
+    "title": "Дневной письмо. Эпическая история о выборе",
+    "description": "Киноистория, сочетающая сильные эмоции и визуальные решения. Жанры: crime, comedy.",
+    "tags": [
+      "crime",
+      "comedy"
+    ],
+    "type": "movie",
+    "year": 2001,
+    "creator": "Emma Hernandez",
+    "rating": 9.7,
+    "cover_url": "https://example.com/covers/m0071.jpg"
+  },
+  {
+    "id": "m0101",
+    "title": "Дикий предел",
+    "description": "Киноистория, сочетающая сильные эмоции и визуальные решения. Жанры: space, biopic, comedy.",
+    "tags": [
+      "space",
+      "biopic",
+      "comedy"
+    ],
+    "type": "movie",
+    "year": 1977,
+    "creator": "David Brown",
+    "rating": 9.2,
+    "cover_url": "https://example.com/covers/m0101.jpg"
+  },
+  {
+    "id": "m0004",
+    "title": "Ночной океан",
+    "description": "Киноистория, сочетающая сильные эмоции и визуальные решения. Жанры: animation, biopic, comedy.",
+    "tags": [
+      "animation",
+      "biopic",
+      "comedy"
+    ],
+    "type": "movie",
+    "year": 1998,
+    "creator": "Дмитрий Jones",
+    "rating": 5.7,
+    "cover_url": "https://example.com/covers/m0004.jpg"
+  },
+  {
+    "id": "m0051",
+    "title": "Синий судьба",
+    "description": "Киноистория, сочетающая сильные эмоции и визуальные решения. Жанры: psychological, comedy.",
+    "tags": [
+      "psychological",
+      "comedy"
+    ],
+    "type": "movie",
+    "year": 1970,
+    "creator": "Анна Петров",
+    "rating": 7.4,
+    "cover_url": "https://example.com/covers/m0051.jpg"
+  },
+  {
+    "id": "m0012",
+    "title": "Далекий легенда",
+    "description": "Киноистория, сочетающая сильные эмоции и визуальные решения. Жанры: space, mystery, comedy.",
+    "tags": [
+      "space",
+      "mystery",
+      "comedy"
+    ],
+    "type": "movie",
+    "year": 2014,
+    "creator": "Noah Кузнецов",
+    "rating": 4.9,
+    "cover_url": "https://example.com/covers/m0012.jpg"
+  },
+  {
+    "id": "m0102",
+    "title": "Красный врата",
+    "description": "Киноистория, сочетающая сильные эмоции и визуальные решения. Жанры: crime, comedy. Сильная эмоциональная линия и колоритные персонажи.",
+    "tags": [
+      "crime",
+      "comedy"
+    ],
+    "type": "movie",
+    "year": 1997,
+    "creator": "Андрей Garcia",
+    "rating": 9.4,
+    "cover_url": "https://example.com/covers/m0102.jpg"
+  },
+  {
+    "id": "m0091",
+    "title": "Ночной судьба",
+    "description": "Киноистория, сочетающая сильные эмоции и визуальные решения. Жанры: epic, noir, comedy. Исследует человеческую природу и моральные дилеммы.",
+    "tags": [
+      "epic",
+      "noir",
+      "comedy"
+    ],
+    "type": "movie",
+    "year": 2021,
+    "creator": "Michael Lopez",
+    "rating": 7.5,
+    "cover_url": "https://example.com/covers/m0091.jpg"
+  }
+]

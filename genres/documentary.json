@@ -1,0 +1,225 @@
+[
+  {
+    "id": "m0114",
+    "title": "Синий океан. Эпическая история о выборе",
+    "description": "Киноистория, сочетающая сильные эмоции и визуальные решения. Жанры: documentary, historical. Содержит философские размышления о будущем и памяти.",
+    "tags": [
+      "documentary",
+      "historical"
+    ],
+    "type": "movie",
+    "year": 1989,
+    "creator": "Michael Кузнецов",
+    "rating": 5.9,
+    "cover_url": "https://example.com/covers/m0114.jpg"
+  },
+  {
+    "id": "m0052",
+    "title": "Ближайший хроники",
+    "description": "Киноистория, сочетающая сильные эмоции и визуальные решения. Жанры: historical, drama, fantasy.",
+    "tags": [
+      "historical",
+      "drama",
+      "fantasy",
+      "documentary"
+    ],
+    "type": "movie",
+    "year": 1981,
+    "creator": "Сергей Rodriguez",
+    "rating": 8.5,
+    "cover_url": "https://example.com/covers/m0052.jpg"
+  },
+  {
+    "id": "m0107",
+    "title": "Ближайший врата",
+    "description": "Киноистория, сочетающая сильные эмоции и визуальные решения. Жанры: documentary, action.",
+    "tags": [
+      "documentary",
+      "action"
+    ],
+    "type": "movie",
+    "year": 1958,
+    "creator": "Андрей Rodriguez",
+    "rating": 7.7,
+    "cover_url": "https://example.com/covers/m0107.jpg"
+  },
+  {
+    "id": "m0064",
+    "title": "Скрытый легенда",
+    "description": "Киноистория, сочетающая сильные эмоции и визуальные решения. Жанры: documentary, war, psychological. Исследует человеческую природу и моральные дилеммы.",
+    "tags": [
+      "documentary",
+      "war",
+      "psychological",
+      "mystery"
+    ],
+    "type": "movie",
+    "year": 1976,
+    "creator": "Екатерина Smirnov",
+    "rating": 7.8,
+    "cover_url": "https://example.com/covers/m0064.jpg"
+  },
+  {
+    "id": "m0008",
+    "title": "Звёздный машина. Путешествие сквозь время",
+    "description": "Киноистория, сочетающая сильные эмоции и визуальные решения. Жанры: documentary, crime, fantasy. Содержит философские размышления о будущем и памяти.",
+    "tags": [
+      "documentary",
+      "crime",
+      "fantasy",
+      "space"
+    ],
+    "type": "movie",
+    "year": 1968,
+    "creator": "Наталья Сидоров",
+    "rating": 5.4,
+    "cover_url": "https://example.com/covers/m0008.jpg"
+  },
+  {
+    "id": "m0076",
+    "title": "Красный врата",
+    "description": "Киноистория, сочетающая сильные эмоции и визуальные решения. Жанры: documentary, mystery, sci-fi. Содержит философские размышления о будущем и памяти.",
+    "tags": [
+      "documentary",
+      "mystery",
+      "sci-fi"
+    ],
+    "type": "movie",
+    "year": 1969,
+    "creator": "Robert Jones",
+    "rating": 6.8,
+    "cover_url": "https://example.com/covers/m0076.jpg"
+  },
+  {
+    "id": "m0067",
+    "title": "Первый мир. Битва за правду",
+    "description": "Киноистория, сочетающая сильные эмоции и визуальные решения. Жанры: documentary, animation, mystery. Сильная эмоциональная линия и колоритные персонажи.",
+    "tags": [
+      "documentary",
+      "animation",
+      "mystery"
+    ],
+    "type": "movie",
+    "year": 2001,
+    "creator": "Наталья Jones",
+    "rating": 7.1,
+    "cover_url": "https://example.com/covers/m0067.jpg"
+  },
+  {
+    "id": "m0066",
+    "title": "Ближайший игра. Путешествие сквозь время",
+    "description": "Киноистория, сочетающая сильные эмоции и визуальные решения. Жанры: documentary, space, fantasy. Динамичный сюжет с акцентом на действия и приключения.",
+    "tags": [
+      "documentary",
+      "space",
+      "fantasy",
+      "epic"
+    ],
+    "type": "movie",
+    "year": 1978,
+    "creator": "Андрей Lopez",
+    "rating": 5.5,
+    "cover_url": "https://example.com/covers/m0066.jpg"
+  },
+  {
+    "id": "m0086",
+    "title": "Ближайший путь",
+    "description": "Киноистория, сочетающая сильные эмоции и визуальные решения. Жанры: documentary, horror, sci-fi.",
+    "tags": [
+      "documentary",
+      "horror",
+      "sci-fi"
+    ],
+    "type": "movie",
+    "year": 1956,
+    "creator": "Noah Rodriguez",
+    "rating": 6.9,
+    "cover_url": "https://example.com/covers/m0086.jpg"
+  },
+  {
+    "id": "m0117",
+    "title": "Синий хроники",
+    "description": "Киноистория, сочетающая сильные эмоции и визуальные решения. Жанры: documentary, space.",
+    "tags": [
+      "documentary",
+      "space"
+    ],
+    "type": "movie",
+    "year": 1991,
+    "creator": "Michael Сидоров",
+    "rating": 6.6,
+    "cover_url": "https://example.com/covers/m0117.jpg"
+  },
+  {
+    "id": "m0110",
+    "title": "Вечный легенда. Тайна, которую никто не ожидал",
+    "description": "Киноистория, сочетающая сильные эмоции и визуальные решения. Жанры: epic, documentary. Сильная эмоциональная линия и колоритные персонажи.",
+    "tags": [
+      "epic",
+      "documentary"
+    ],
+    "type": "movie",
+    "year": 1955,
+    "creator": "Мария Williams",
+    "rating": 9.7,
+    "cover_url": "https://example.com/covers/m0110.jpg"
+  },
+  {
+    "id": "m0025",
+    "title": "Ближайший игра. Эпическая история о выборе",
+    "description": "Киноистория, сочетающая сильные эмоции и визуальные решения. Жанры: documentary, psychological.",
+    "tags": [
+      "documentary",
+      "psychological"
+    ],
+    "type": "movie",
+    "year": 1959,
+    "creator": "Olivia Кузнецов",
+    "rating": 6.9,
+    "cover_url": "https://example.com/covers/m0025.jpg"
+  },
+  {
+    "id": "m0009",
+    "title": "Безмолвный письмо. В поисках смысла",
+    "description": "Киноистория, сочетающая сильные эмоции и визуальные решения. Жанры: documentary, historical. Полна неожиданных поворотов и напряжённых сцен.",
+    "tags": [
+      "documentary",
+      "historical"
+    ],
+    "type": "movie",
+    "year": 2015,
+    "creator": "Emily Петров",
+    "rating": 8.4,
+    "cover_url": "https://example.com/covers/m0009.jpg"
+  },
+  {
+    "id": "m0063",
+    "title": "Дневной страж. Борьба за выживание",
+    "description": "Киноистория, сочетающая сильные эмоции и визуальные решения. Жанры: documentary, mystery, action. Полна неожиданных поворотов и напряжённых сцен.",
+    "tags": [
+      "documentary",
+      "mystery",
+      "action"
+    ],
+    "type": "movie",
+    "year": 1965,
+    "creator": "Olivia Martinez",
+    "rating": 6.4,
+    "cover_url": "https://example.com/covers/m0063.jpg"
+  },
+  {
+    "id": "m0118",
+    "title": "Таинственный игра",
+    "description": "Киноистория, сочетающая сильные эмоции и визуальные решения. Жанры: documentary, noir, thriller. Сильная эмоциональная линия и колоритные персонажи.",
+    "tags": [
+      "documentary",
+      "noir",
+      "thriller"
+    ],
+    "type": "movie",
+    "year": 2009,
+    "creator": "Robert Иванов",
+    "rating": 4.3,
+    "cover_url": "https://example.com/covers/m0118.jpg"
+  }
+]

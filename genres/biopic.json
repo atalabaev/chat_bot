@@ -1,0 +1,221 @@
+[
+  {
+    "id": "m0002",
+    "title": "Тёмный мир. В поисках смысла",
+    "description": "Киноистория, сочетающая сильные эмоции и визуальные решения. Жанры: space, fantasy, biopic.",
+    "tags": [
+      "space",
+      "fantasy",
+      "biopic"
+    ],
+    "type": "movie",
+    "year": 2003,
+    "creator": "Мария Brown",
+    "rating": 7.4,
+    "cover_url": "https://example.com/covers/m0002.jpg"
+  },
+  {
+    "id": "m0029",
+    "title": "Первый судьба. Тайна, которую никто не ожидал",
+    "description": "Киноистория, сочетающая сильные эмоции и визуальные решения. Жанры: war, biopic, sci-fi. Полна неожиданных поворотов и напряжённых сцен.",
+    "tags": [
+      "war",
+      "biopic",
+      "sci-fi"
+    ],
+    "type": "movie",
+    "year": 2019,
+    "creator": "Иван Hernandez",
+    "rating": 6.1,
+    "cover_url": "https://example.com/covers/m0029.jpg"
+  },
+  {
+    "id": "m0061",
+    "title": "Вечный предел. Путешествие сквозь время",
+    "description": "Киноистория, сочетающая сильные эмоции и визуальные решения. Жанры: biopic, action. Исследует человеческую природу и моральные дилеммы.",
+    "tags": [
+      "biopic",
+      "action"
+    ],
+    "type": "movie",
+    "year": 2020,
+    "creator": "Анна Rodriguez",
+    "rating": 9.5,
+    "cover_url": "https://example.com/covers/m0061.jpg"
+  },
+  {
+    "id": "m0093",
+    "title": "Безмолвный одинокий",
+    "description": "Киноистория, сочетающая сильные эмоции и визуальные решения. Жанры: war, biopic. Полна неожиданных поворотов и напряжённых сцен.",
+    "tags": [
+      "war",
+      "biopic"
+    ],
+    "type": "movie",
+    "year": 2003,
+    "creator": "Сергей Hernandez",
+    "rating": 6.8,
+    "cover_url": "https://example.com/covers/m0093.jpg"
+  },
+  {
+    "id": "m0090",
+    "title": "Первый память",
+    "description": "Киноистория, сочетающая сильные эмоции и визуальные решения. Жанры: historical, biopic, noir. Содержит философские размышления о будущем и памяти.",
+    "tags": [
+      "historical",
+      "biopic",
+      "noir"
+    ],
+    "type": "movie",
+    "year": 1951,
+    "creator": "Наталья Jones",
+    "rating": 4.7,
+    "cover_url": "https://example.com/covers/m0090.jpg"
+  },
+  {
+    "id": "m0016",
+    "title": "Последний память. Битва за правду",
+    "description": "Киноистория, сочетающая сильные эмоции и визуальные решения. Жанры: biopic, romance. Исследует человеческую природу и моральные дилеммы.",
+    "tags": [
+      "biopic",
+      "romance"
+    ],
+    "type": "movie",
+    "year": 1959,
+    "creator": "Иван Кузнецов",
+    "rating": 4.4,
+    "cover_url": "https://example.com/covers/m0016.jpg"
+  },
+  {
+    "id": "m0084",
+    "title": "Синий судьба",
+    "description": "Киноистория, сочетающая сильные эмоции и визуальные решения. Жанры: epic, animation, biopic. Содержит философские размышления о будущем и памяти.",
+    "tags": [
+      "epic",
+      "animation",
+      "biopic",
+      "mystery"
+    ],
+    "type": "movie",
+    "year": 1994,
+    "creator": "Liam Smirnov",
+    "rating": 7.7,
+    "cover_url": "https://example.com/covers/m0084.jpg"
+  },
+  {
+    "id": "m0057",
+    "title": "Далекий врата. В поисках смысла",
+    "description": "Киноистория, сочетающая сильные эмоции и визуальные решения. Жанры: horror, biopic, sci-fi. Полна неожиданных поворотов и напряжённых сцен.",
+    "tags": [
+      "horror",
+      "biopic",
+      "sci-fi"
+    ],
+    "type": "movie",
+    "year": 1960,
+    "creator": "Мария Rodriguez",
+    "rating": 6.4,
+    "cover_url": "https://example.com/covers/m0057.jpg"
+  },
+  {
+    "id": "m0075",
+    "title": "Красный страж",
+    "description": "Киноистория, сочетающая сильные эмоции и визуальные решения. Жанры: biopic, action. Динамичный сюжет с акцентом на действия и приключения.",
+    "tags": [
+      "biopic",
+      "action"
+    ],
+    "type": "movie",
+    "year": 2015,
+    "creator": "Андрей Hernandez",
+    "rating": 4.4,
+    "cover_url": "https://example.com/covers/m0075.jpg"
+  },
+  {
+    "id": "m0101",
+    "title": "Дикий предел",
+    "description": "Киноистория, сочетающая сильные эмоции и визуальные решения. Жанры: space, biopic, comedy.",
+    "tags": [
+      "space",
+      "biopic",
+      "comedy"
+    ],
+    "type": "movie",
+    "year": 1977,
+    "creator": "David Brown",
+    "rating": 9.2,
+    "cover_url": "https://example.com/covers/m0101.jpg"
+  },
+  {
+    "id": "m0035",
+    "title": "Вечный судьба. Тайна, которую никто не ожидал",
+    "description": "Киноистория, сочетающая сильные эмоции и визуальные решения. Жанры: epic, biopic.",
+    "tags": [
+      "epic",
+      "biopic"
+    ],
+    "type": "movie",
+    "year": 1975,
+    "creator": "James Williams",
+    "rating": 4.4,
+    "cover_url": "https://example.com/covers/m0035.jpg"
+  },
+  {
+    "id": "m0004",
+    "title": "Ночной океан",
+    "description": "Киноистория, сочетающая сильные эмоции и визуальные решения. Жанры: animation, biopic, comedy.",
+    "tags": [
+      "animation",
+      "biopic",
+      "comedy"
+    ],
+    "type": "movie",
+    "year": 1998,
+    "creator": "Дмитрий Jones",
+    "rating": 5.7,
+    "cover_url": "https://example.com/covers/m0004.jpg"
+  },
+  {
+    "id": "m0014",
+    "title": "Забытый мир",
+    "description": "Киноистория, сочетающая сильные эмоции и визуальные решения. Жанры: epic, biopic, action. Динамичный сюжет с акцентом на действия и приключения.",
+    "tags": [
+      "epic",
+      "biopic",
+      "action"
+    ],
+    "type": "movie",
+    "year": 1971,
+    "creator": "Наталья Jones",
+    "rating": 9.1,
+    "cover_url": "https://example.com/covers/m0014.jpg"
+  },
+  {
+    "id": "m0037",
+    "title": "Дневной прыжок",
+    "description": "Киноистория, сочетающая сильные эмоции и визуальные решения. Жанры: biopic, sci-fi. Полна неожиданных поворотов и напряжённых сцен.",
+    "tags": [
+      "biopic",
+      "sci-fi"
+    ],
+    "type": "movie",
+    "year": 2005,
+    "creator": "Liam Miller",
+    "rating": 7.8,
+    "cover_url": "https://example.com/covers/m0037.jpg"
+  },
+  {
+    "id": "m0059",
+    "title": "Ночной страж",
+    "description": "Киноистория, сочетающая сильные эмоции и визуальные решения. Жанры: crime, biopic. Содержит философские размышления о будущем и памяти.",
+    "tags": [
+      "crime",
+      "biopic"
+    ],
+    "type": "movie",
+    "year": 1984,
+    "creator": "Анна Smirnov",
+    "rating": 5.3,
+    "cover_url": "https://example.com/covers/m0059.jpg"
+  }
+]

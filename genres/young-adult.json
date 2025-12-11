@@ -1,0 +1,136 @@
+[
+  {
+    "id": "b0130",
+    "title": "Ночной путь",
+    "description": "Книга, затрагивающая важные темы и показывающая глубокие персонажи. Жанры: philosophical, young-adult. Исследует человеческую природу и моральные дилеммы.",
+    "tags": [
+      "philosophical",
+      "young-adult"
+    ],
+    "type": "book",
+    "year": 1997,
+    "creator": "Мария Иванов",
+    "rating": 4.8,
+    "cover_url": "https://example.com/covers/b0130.jpg"
+  },
+  {
+    "id": "b0121",
+    "title": "Светлый память",
+    "description": "Книга, затрагивающая важные темы и показывающая глубокие персонажи. Жанры: classic, horror, young-adult. Сильная эмоциональная линия и колоритные персонажи.",
+    "tags": [
+      "classic",
+      "horror",
+      "young-adult",
+      "thriller"
+    ],
+    "type": "book",
+    "year": 1956,
+    "creator": "Michael Петров",
+    "rating": 4.8,
+    "cover_url": "https://example.com/covers/b0121.jpg"
+  },
+  {
+    "id": "b0160",
+    "title": "Первый город",
+    "description": "Книга, затрагивающая важные темы и показывающая глубокие персонажи. Жанры: adventure, young-adult, romance.",
+    "tags": [
+      "adventure",
+      "young-adult",
+      "romance"
+    ],
+    "type": "book",
+    "year": 1975,
+    "creator": "Noah Jones",
+    "rating": 5.3,
+    "cover_url": "https://example.com/covers/b0160.jpg"
+  },
+  {
+    "id": "b0150",
+    "title": "Последний легенда. Рассказ о любви и потере",
+    "description": "Книга, затрагивающая важные темы и показывающая глубокие персонажи. Жанры: philosophical, young-adult.",
+    "tags": [
+      "philosophical",
+      "young-adult"
+    ],
+    "type": "book",
+    "year": 2016,
+    "creator": "Анна Hernandez",
+    "rating": 3.1,
+    "cover_url": "https://example.com/covers/b0150.jpg"
+  },
+  {
+    "id": "b0154",
+    "title": "Вечный врата",
+    "description": "Книга, затрагивающая важные темы и показывающая глубокие персонажи. Жанры: young-adult, romance.",
+    "tags": [
+      "young-adult",
+      "romance"
+    ],
+    "type": "book",
+    "year": 1966,
+    "creator": "James Jones",
+    "rating": 6.5,
+    "cover_url": "https://example.com/covers/b0154.jpg"
+  },
+  {
+    "id": "b0143",
+    "title": "Светлый одинокий. Путеводитель по неизведанному",
+    "description": "Книга, затрагивающая важные темы и показывающая глубокие персонажи. Жанры: poetry, young-adult, self-help. Полна неожиданных поворотов и напряжённых сцен.",
+    "tags": [
+      "poetry",
+      "young-adult",
+      "self-help"
+    ],
+    "type": "book",
+    "year": 2007,
+    "creator": "James Johnson",
+    "rating": 5.7,
+    "cover_url": "https://example.com/covers/b0143.jpg"
+  },
+  {
+    "id": "b0141",
+    "title": "Красный прыжок",
+    "description": "Книга, затрагивающая важные темы и показывающая глубокие персонажи. Жанры: young-adult, non-fiction.",
+    "tags": [
+      "young-adult",
+      "non-fiction"
+    ],
+    "type": "book",
+    "year": 2005,
+    "creator": "Наталья Garcia",
+    "rating": 9.5,
+    "cover_url": "https://example.com/covers/b0141.jpg"
+  },
+  {
+    "id": "b0183",
+    "title": "Секретный одинокий",
+    "description": "Книга, затрагивающая важные темы и показывающая глубокие персонажи. Жанры: young-adult, business, popular-science.",
+    "tags": [
+      "young-adult",
+      "business",
+      "popular-science",
+      "self-help"
+    ],
+    "type": "book",
+    "year": 1998,
+    "creator": "John Петров",
+    "rating": 7.3,
+    "cover_url": "https://example.com/covers/b0183.jpg"
+  },
+  {
+    "id": "b0146",
+    "title": "Синий мир",
+    "description": "Книга, затрагивающая важные темы и показывающая глубокие персонажи. Жанры: adventure, young-adult, dystopia. Сильная эмоциональная линия и колоритные персонажи.",
+    "tags": [
+      "adventure",
+      "young-adult",
+      "dystopia",
+      "romance"
+    ],
+    "type": "book",
+    "year": 1970,
+    "creator": "Ольга Martinez",
+    "rating": 5.1,
+    "cover_url": "https://example.com/covers/b0146.jpg"
+  }
+]

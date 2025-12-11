@@ -1,0 +1,178 @@
+[
+  {
+    "id": "b0127",
+    "title": "Синий память",
+    "description": "Книга, затрагивающая важные темы и показывающая глубокие персонажи. Жанры: history, biography. Динамичный сюжет с акцентом на действия и приключения.",
+    "tags": [
+      "history",
+      "biography"
+    ],
+    "type": "book",
+    "year": 2006,
+    "creator": "Robert Martinez",
+    "rating": 4.5,
+    "cover_url": "https://example.com/covers/b0127.jpg"
+  },
+  {
+    "id": "b0175",
+    "title": "Далекий прыжок. Руководство для начинающих",
+    "description": "Книга, затрагивающая важные темы и показывающая глубокие персонажи. Жанры: poetry, classic, history.",
+    "tags": [
+      "poetry",
+      "classic",
+      "history"
+    ],
+    "type": "book",
+    "year": 2001,
+    "creator": "David Jones",
+    "rating": 4.8,
+    "cover_url": "https://example.com/covers/b0175.jpg"
+  },
+  {
+    "id": "b0165",
+    "title": "Последний порядок. Руководство для начинающих",
+    "description": "Книга, затрагивающая важные темы и показывающая глубокие персонажи. Жанры: history, business. Динамичный сюжет с акцентом на действия и приключения.",
+    "tags": [
+      "history",
+      "business"
+    ],
+    "type": "book",
+    "year": 2010,
+    "creator": "Иван Rodriguez",
+    "rating": 3.5,
+    "cover_url": "https://example.com/covers/b0165.jpg"
+  },
+  {
+    "id": "b0124",
+    "title": "Дикий океан. Руководство для начинающих",
+    "description": "Книга, затрагивающая важные темы и показывающая глубокие персонажи. Жанры: history, romance.",
+    "tags": [
+      "history",
+      "romance"
+    ],
+    "type": "book",
+    "year": 2012,
+    "creator": "Екатерина Кузнецов",
+    "rating": 9.6,
+    "cover_url": "https://example.com/covers/b0124.jpg"
+  },
+  {
+    "id": "b0157",
+    "title": "Тёмный мир",
+    "description": "Книга, затрагивающая важные темы и показывающая глубокие персонажи. Жанры: poetry, philosophical, history. Исследует человеческую природу и моральные дилеммы.",
+    "tags": [
+      "poetry",
+      "philosophical",
+      "history"
+    ],
+    "type": "book",
+    "year": 1986,
+    "creator": "Emily Miller",
+    "rating": 8.8,
+    "cover_url": "https://example.com/covers/b0157.jpg"
+  },
+  {
+    "id": "b0192",
+    "title": "Вечный мгновение. Анализ эпохи перемен",
+    "description": "Книга, затрагивающая важные темы и показывающая глубокие персонажи. Жанры: history, non-fiction, dystopia.",
+    "tags": [
+      "history",
+      "non-fiction",
+      "dystopia"
+    ],
+    "type": "book",
+    "year": 2025,
+    "creator": "Olivia Кузнецов",
+    "rating": 5.9,
+    "cover_url": "https://example.com/covers/b0192.jpg"
+  },
+  {
+    "id": "b0138",
+    "title": "Дикий машина",
+    "description": "Книга, затрагивающая важные темы и показывающая глубокие персонажи. Жанры: history, non-fiction, mystery. Исследует человеческую природу и моральные дилеммы.",
+    "tags": [
+      "history",
+      "non-fiction",
+      "mystery"
+    ],
+    "type": "book",
+    "year": 1992,
+    "creator": "Наталья Петров",
+    "rating": 8.2,
+    "cover_url": "https://example.com/covers/b0138.jpg"
+  },
+  {
+    "id": "b0156",
+    "title": "Секретный врата",
+    "description": "Книга, затрагивающая важные темы и показывающая глубокие персонажи. Жанры: classic, history, biography.",
+    "tags": [
+      "classic",
+      "history",
+      "biography"
+    ],
+    "type": "book",
+    "year": 2009,
+    "creator": "Emily Lopez",
+    "rating": 4.7,
+    "cover_url": "https://example.com/covers/b0156.jpg"
+  },
+  {
+    "id": "b0128",
+    "title": "Дневной легенда",
+    "description": "Книга, затрагивающая важные темы и показывающая глубокие персонажи. Жанры: history, non-fiction, mystery.",
+    "tags": [
+      "history",
+      "non-fiction",
+      "mystery",
+      "sci-fi"
+    ],
+    "type": "book",
+    "year": 1997,
+    "creator": "Olivia Lopez",
+    "rating": 3.2,
+    "cover_url": "https://example.com/covers/b0128.jpg"
+  },
+  {
+    "id": "b0193",
+    "title": "Звёздный предел",
+    "description": "Книга, затрагивающая важные темы и показывающая глубокие персонажи. Жанры: fantasy, history.",
+    "tags": [
+      "fantasy",
+      "history"
+    ],
+    "type": "book",
+    "year": 2011,
+    "creator": "Мария Rodriguez",
+    "rating": 6.8,
+    "cover_url": "https://example.com/covers/b0193.jpg"
+  },
+  {
+    "id": "b0195",
+    "title": "Таинственный игра. Анализ эпохи перемен",
+    "description": "Книга, затрагивающая важные темы и показывающая глубокие персонажи. Жанры: history, romance. Содержит философские размышления о будущем и памяти.",
+    "tags": [
+      "history",
+      "romance"
+    ],
+    "type": "book",
+    "year": 1955,
+    "creator": "Liam Hernandez",
+    "rating": 4.1,
+    "cover_url": "https://example.com/covers/b0195.jpg"
+  },
+  {
+    "id": "b0145",
+    "title": "Безмолвный город. Руководство для начинающих",
+    "description": "Книга, затрагивающая важные темы и показывающая глубокие персонажи. Жанры: history, biography, thriller. Полна неожиданных поворотов и напряжённых сцен.",
+    "tags": [
+      "history",
+      "biography",
+      "thriller"
+    ],
+    "type": "book",
+    "year": 1959,
+    "creator": "Robert Сидоров",
+    "rating": 8.9,
+    "cover_url": "https://example.com/covers/b0145.jpg"
+  }
+]

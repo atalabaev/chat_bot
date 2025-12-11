@@ -1,0 +1,254 @@
+[
+  {
+    "id": "m0013",
+    "title": "Секретный письмо",
+    "description": "Киноистория, сочетающая сильные эмоции и визуальные решения. Жанры: family, crime, psychological. Сильная эмоциональная линия и колоритные персонажи.",
+    "tags": [
+      "family",
+      "crime",
+      "psychological",
+      "sci-fi"
+    ],
+    "type": "movie",
+    "year": 1989,
+    "creator": "Мария Иванов",
+    "rating": 5.4,
+    "cover_url": "https://example.com/covers/m0013.jpg"
+  },
+  {
+    "id": "m0068",
+    "title": "Синий мир",
+    "description": "Киноистория, сочетающая сильные эмоции и визуальные решения. Жанры: crime, horror, psychological. Динамичный сюжет с акцентом на действия и приключения.",
+    "tags": [
+      "crime",
+      "horror",
+      "psychological",
+      "sci-fi"
+    ],
+    "type": "movie",
+    "year": 2025,
+    "creator": "Алексей Martinez",
+    "rating": 7.9,
+    "cover_url": "https://example.com/covers/m0068.jpg"
+  },
+  {
+    "id": "m0007",
+    "title": "Синий машина. Борьба за выживание",
+    "description": "Киноистория, сочетающая сильные эмоции и визуальные решения. Жанры: epic, crime, romance.",
+    "tags": [
+      "epic",
+      "crime",
+      "romance"
+    ],
+    "type": "movie",
+    "year": 1957,
+    "creator": "Мария Hernandez",
+    "rating": 4.2,
+    "cover_url": "https://example.com/covers/m0007.jpg"
+  },
+  {
+    "id": "m0008",
+    "title": "Звёздный машина. Путешествие сквозь время",
+    "description": "Киноистория, сочетающая сильные эмоции и визуальные решения. Жанры: documentary, crime, fantasy. Содержит философские размышления о будущем и памяти.",
+    "tags": [
+      "documentary",
+      "crime",
+      "fantasy",
+      "space"
+    ],
+    "type": "movie",
+    "year": 1968,
+    "creator": "Наталья Сидоров",
+    "rating": 5.4,
+    "cover_url": "https://example.com/covers/m0008.jpg"
+  },
+  {
+    "id": "m0111",
+    "title": "Светлый путь. Путешествие сквозь время",
+    "description": "Киноистория, сочетающая сильные эмоции и визуальные решения. Жанры: crime, horror, mystery. Содержит философские размышления о будущем и памяти.",
+    "tags": [
+      "crime",
+      "horror",
+      "mystery"
+    ],
+    "type": "movie",
+    "year": 2005,
+    "creator": "Ольга Сидоров",
+    "rating": 6.2,
+    "cover_url": "https://example.com/covers/m0111.jpg"
+  },
+  {
+    "id": "m0080",
+    "title": "Далекий врата",
+    "description": "Киноистория, сочетающая сильные эмоции и визуальные решения. Жанры: drama, crime.",
+    "tags": [
+      "drama",
+      "crime"
+    ],
+    "type": "movie",
+    "year": 2018,
+    "creator": "John Johnson",
+    "rating": 7.6,
+    "cover_url": "https://example.com/covers/m0080.jpg"
+  },
+  {
+    "id": "m0071",
+    "title": "Дневной письмо. Эпическая история о выборе",
+    "description": "Киноистория, сочетающая сильные эмоции и визуальные решения. Жанры: crime, comedy.",
+    "tags": [
+      "crime",
+      "comedy"
+    ],
+    "type": "movie",
+    "year": 2001,
+    "creator": "Emma Hernandez",
+    "rating": 9.7,
+    "cover_url": "https://example.com/covers/m0071.jpg"
+  },
+  {
+    "id": "m0082",
+    "title": "Последний игра. Битва за правду",
+    "description": "Киноистория, сочетающая сильные эмоции и визуальные решения. Жанры: crime, mystery, thriller. Полна неожиданных поворотов и напряжённых сцен.",
+    "tags": [
+      "crime",
+      "mystery",
+      "thriller",
+      "noir"
+    ],
+    "type": "movie",
+    "year": 1981,
+    "creator": "Emma Williams",
+    "rating": 7.3,
+    "cover_url": "https://example.com/covers/m0082.jpg"
+  },
+  {
+    "id": "m0062",
+    "title": "Таинственный город",
+    "description": "Киноистория, сочетающая сильные эмоции и визуальные решения. Жанры: animation, crime, family. Исследует человеческую природу и моральные дилеммы.",
+    "tags": [
+      "animation",
+      "crime",
+      "family"
+    ],
+    "type": "movie",
+    "year": 1982,
+    "creator": "Emily Петров",
+    "rating": 8.8,
+    "cover_url": "https://example.com/covers/m0062.jpg"
+  },
+  {
+    "id": "m0070",
+    "title": "Таинственный мир",
+    "description": "Киноистория, сочетающая сильные эмоции и визуальные решения. Жанры: epic, crime. Полна неожиданных поворотов и напряжённых сцен.",
+    "tags": [
+      "epic",
+      "crime"
+    ],
+    "type": "movie",
+    "year": 1992,
+    "creator": "David Rodriguez",
+    "rating": 6.9,
+    "cover_url": "https://example.com/covers/m0070.jpg"
+  },
+  {
+    "id": "m0055",
+    "title": "Таинственный игра",
+    "description": "Киноистория, сочетающая сильные эмоции и визуальные решения. Жанры: crime, horror, romance.",
+    "tags": [
+      "crime",
+      "horror",
+      "romance"
+    ],
+    "type": "movie",
+    "year": 1961,
+    "creator": "Наталья Lopez",
+    "rating": 6.6,
+    "cover_url": "https://example.com/covers/m0055.jpg"
+  },
+  {
+    "id": "m0059",
+    "title": "Ночной страж",
+    "description": "Киноистория, сочетающая сильные эмоции и визуальные решения. Жанры: crime, biopic. Содержит философские размышления о будущем и памяти.",
+    "tags": [
+      "crime",
+      "biopic"
+    ],
+    "type": "movie",
+    "year": 1984,
+    "creator": "Анна Smirnov",
+    "rating": 5.3,
+    "cover_url": "https://example.com/covers/m0059.jpg"
+  },
+  {
+    "id": "m0011",
+    "title": "Тёмный город",
+    "description": "Киноистория, сочетающая сильные эмоции и визуальные решения. Жанры: space, crime, horror. Содержит философские размышления о будущем и памяти.",
+    "tags": [
+      "space",
+      "crime",
+      "horror"
+    ],
+    "type": "movie",
+    "year": 1970,
+    "creator": "Robert Иванов",
+    "rating": 9.5,
+    "cover_url": "https://example.com/covers/m0011.jpg"
+  },
+  {
+    "id": "m0022",
+    "title": "Светлый хроники",
+    "description": "Киноистория, сочетающая сильные эмоции и визуальные решения. Жанры: crime, thriller. Содержит философские размышления о будущем и памяти.",
+    "tags": [
+      "crime",
+      "thriller"
+    ],
+    "type": "movie",
+    "year": 2014,
+    "creator": "Emma Сидоров",
+    "rating": 4.3,
+    "cover_url": "https://example.com/covers/m0022.jpg"
+  },
+  {
+    "id": "m0024",
+    "title": "Светлый тропа. Борьба за выживание",
+    "description": "Киноистория, сочетающая сильные эмоции и визуальные решения. Жанры: crime, horror, musical. Сильная эмоциональная линия и колоритные персонажи.",
+    "tags": [
+      "crime",
+      "horror",
+      "musical"
+    ],
+    "type": "movie",
+    "year": 1980,
+    "creator": "Наталья Williams",
+    "rating": 4.8,
+    "cover_url": "https://example.com/covers/m0024.jpg"
+  },
+  {
+    "id": "m0077",
+    "title": "Звёздный письмо",
+    "description": "Киноистория, сочетающая сильные эмоции и визуальные решения. Жанры: crime, fantasy.",
+    "tags": [
+      "crime",
+      "fantasy"
+    ],
+    "type": "movie",
+    "year": 1980,
+    "creator": "Liam Williams",
+    "rating": 5.4,
+    "cover_url": "https://example.com/covers/m0077.jpg"
+  },
+  {
+    "id": "m0102",
+    "title": "Красный врата",
+    "description": "Киноистория, сочетающая сильные эмоции и визуальные решения. Жанры: crime, comedy. Сильная эмоциональная линия и колоритные персонажи.",
+    "tags": [
+      "crime",
+      "comedy"
+    ],
+    "type": "movie",
+    "year": 1997,
+    "creator": "Андрей Garcia",
+    "rating": 9.4,
+    "cover_url": "https://example.com/covers/m0102.jpg"
+  }
+]

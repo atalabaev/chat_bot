@@ -1,0 +1,182 @@
+[
+  {
+    "id": "m0033",
+    "title": "Звёздный судьба",
+    "description": "Киноистория, сочетающая сильные эмоции и визуальные решения. Жанры: space, horror, musical. Динамичный сюжет с акцентом на действия и приключения.",
+    "tags": [
+      "space",
+      "horror",
+      "musical",
+      "noir"
+    ],
+    "type": "movie",
+    "year": 1992,
+    "creator": "Алексей Петров",
+    "rating": 9.1,
+    "cover_url": "https://example.com/covers/m0033.jpg"
+  },
+  {
+    "id": "m0090",
+    "title": "Первый память",
+    "description": "Киноистория, сочетающая сильные эмоции и визуальные решения. Жанры: historical, biopic, noir. Содержит философские размышления о будущем и памяти.",
+    "tags": [
+      "historical",
+      "biopic",
+      "noir"
+    ],
+    "type": "movie",
+    "year": 1951,
+    "creator": "Наталья Jones",
+    "rating": 4.7,
+    "cover_url": "https://example.com/covers/m0090.jpg"
+  },
+  {
+    "id": "m0103",
+    "title": "Забытый мир",
+    "description": "Киноистория, сочетающая сильные эмоции и визуальные решения. Жанры: noir, comedy.",
+    "tags": [
+      "noir",
+      "comedy"
+    ],
+    "type": "movie",
+    "year": 2021,
+    "creator": "Иван Miller",
+    "rating": 9.5,
+    "cover_url": "https://example.com/covers/m0103.jpg"
+  },
+  {
+    "id": "m0032",
+    "title": "Последний машина",
+    "description": "Киноистория, сочетающая сильные эмоции и визуальные решения. Жанры: animation, fantasy, noir. Полна неожиданных поворотов и напряжённых сцен.",
+    "tags": [
+      "animation",
+      "fantasy",
+      "noir",
+      "romance"
+    ],
+    "type": "movie",
+    "year": 1978,
+    "creator": "Алексей Garcia",
+    "rating": 5.1,
+    "cover_url": "https://example.com/covers/m0032.jpg"
+  },
+  {
+    "id": "m0030",
+    "title": "Безмолвный одинокий",
+    "description": "Киноистория, сочетающая сильные эмоции и визуальные решения. Жанры: noir, thriller.",
+    "tags": [
+      "noir",
+      "thriller"
+    ],
+    "type": "movie",
+    "year": 1976,
+    "creator": "Мария Garcia",
+    "rating": 4.6,
+    "cover_url": "https://example.com/covers/m0030.jpg"
+  },
+  {
+    "id": "m0082",
+    "title": "Последний игра. Битва за правду",
+    "description": "Киноистория, сочетающая сильные эмоции и визуальные решения. Жанры: crime, mystery, thriller. Полна неожиданных поворотов и напряжённых сцен.",
+    "tags": [
+      "crime",
+      "mystery",
+      "thriller",
+      "noir"
+    ],
+    "type": "movie",
+    "year": 1981,
+    "creator": "Emma Williams",
+    "rating": 7.3,
+    "cover_url": "https://example.com/covers/m0082.jpg"
+  },
+  {
+    "id": "m0088",
+    "title": "Светлый предел",
+    "description": "Киноистория, сочетающая сильные эмоции и визуальные решения. Жанры: noir, action. Сильная эмоциональная линия и колоритные персонажи.",
+    "tags": [
+      "noir",
+      "action"
+    ],
+    "type": "movie",
+    "year": 1991,
+    "creator": "David Сидоров",
+    "rating": 5.2,
+    "cover_url": "https://example.com/covers/m0088.jpg"
+  },
+  {
+    "id": "m0026",
+    "title": "Первый океан",
+    "description": "Киноистория, сочетающая сильные эмоции и визуальные решения. Жанры: animation, mystery, noir.",
+    "tags": [
+      "animation",
+      "mystery",
+      "noir",
+      "adventure"
+    ],
+    "type": "movie",
+    "year": 1988,
+    "creator": "Noah Martinez",
+    "rating": 7.8,
+    "cover_url": "https://example.com/covers/m0026.jpg"
+  },
+  {
+    "id": "m0072",
+    "title": "Безмолвный игра",
+    "description": "Киноистория, сочетающая сильные эмоции и визуальные решения. Жанры: psychological, noir.",
+    "tags": [
+      "psychological",
+      "noir"
+    ],
+    "type": "movie",
+    "year": 2006,
+    "creator": "Иван Кузнецов",
+    "rating": 5.5,
+    "cover_url": "https://example.com/covers/m0072.jpg"
+  },
+  {
+    "id": "m0112",
+    "title": "Скрытый легенда",
+    "description": "Киноистория, сочетающая сильные эмоции и визуальные решения. Жанры: historical, drama, noir.",
+    "tags": [
+      "historical",
+      "drama",
+      "noir"
+    ],
+    "type": "movie",
+    "year": 1955,
+    "creator": "David Иванов",
+    "rating": 6.7,
+    "cover_url": "https://example.com/covers/m0112.jpg"
+  },
+  {
+    "id": "m0118",
+    "title": "Таинственный игра",
+    "description": "Киноистория, сочетающая сильные эмоции и визуальные решения. Жанры: documentary, noir, thriller. Сильная эмоциональная линия и колоритные персонажи.",
+    "tags": [
+      "documentary",
+      "noir",
+      "thriller"
+    ],
+    "type": "movie",
+    "year": 2009,
+    "creator": "Robert Иванов",
+    "rating": 4.3,
+    "cover_url": "https://example.com/covers/m0118.jpg"
+  },
+  {
+    "id": "m0091",
+    "title": "Ночной судьба",
+    "description": "Киноистория, сочетающая сильные эмоции и визуальные решения. Жанры: epic, noir, comedy. Исследует человеческую природу и моральные дилеммы.",
+    "tags": [
+      "epic",
+      "noir",
+      "comedy"
+    ],
+    "type": "movie",
+    "year": 2021,
+    "creator": "Michael Lopez",
+    "rating": 7.5,
+    "cover_url": "https://example.com/covers/m0091.jpg"
+  }
+]

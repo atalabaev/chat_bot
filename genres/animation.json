@@ -1,0 +1,340 @@
+[
+  {
+    "id": "m0048",
+    "title": "Тёмный мир",
+    "description": "Киноистория, сочетающая сильные эмоции и визуальные решения. Жанры: animation, adventure. Содержит философские размышления о будущем и памяти.",
+    "tags": [
+      "animation",
+      "adventure"
+    ],
+    "type": "movie",
+    "year": 1991,
+    "creator": "Екатерина Brown",
+    "rating": 5.9,
+    "cover_url": "https://example.com/covers/m0048.jpg"
+  },
+  {
+    "id": "m0018",
+    "title": "Красный порядок. Борьба за выживание",
+    "description": "Киноистория, сочетающая сильные эмоции и визуальные решения. Жанры: animation, war.",
+    "tags": [
+      "animation",
+      "war"
+    ],
+    "type": "movie",
+    "year": 1956,
+    "creator": "Сергей Иванов",
+    "rating": 6.3,
+    "cover_url": "https://example.com/covers/m0018.jpg"
+  },
+  {
+    "id": "m0084",
+    "title": "Синий судьба",
+    "description": "Киноистория, сочетающая сильные эмоции и визуальные решения. Жанры: epic, animation, biopic. Содержит философские размышления о будущем и памяти.",
+    "tags": [
+      "epic",
+      "animation",
+      "biopic",
+      "mystery"
+    ],
+    "type": "movie",
+    "year": 1994,
+    "creator": "Liam Smirnov",
+    "rating": 7.7,
+    "cover_url": "https://example.com/covers/m0084.jpg"
+  },
+  {
+    "id": "m0120",
+    "title": "Вечный врата",
+    "description": "Киноистория, сочетающая сильные эмоции и визуальные решения. Жанры: animation, comedy, thriller.",
+    "tags": [
+      "animation",
+      "comedy",
+      "thriller"
+    ],
+    "type": "movie",
+    "year": 1993,
+    "creator": "Дмитрий Jones",
+    "rating": 7.7,
+    "cover_url": "https://example.com/covers/m0120.jpg"
+  },
+  {
+    "id": "m0067",
+    "title": "Первый мир. Битва за правду",
+    "description": "Киноистория, сочетающая сильные эмоции и визуальные решения. Жанры: documentary, animation, mystery. Сильная эмоциональная линия и колоритные персонажи.",
+    "tags": [
+      "documentary",
+      "animation",
+      "mystery"
+    ],
+    "type": "movie",
+    "year": 2001,
+    "creator": "Наталья Jones",
+    "rating": 7.1,
+    "cover_url": "https://example.com/covers/m0067.jpg"
+  },
+  {
+    "id": "m0108",
+    "title": "Тёмный мир",
+    "description": "Киноистория, сочетающая сильные эмоции и визуальные решения. Жанры: animation, war. Сильная эмоциональная линия и колоритные персонажи.",
+    "tags": [
+      "animation",
+      "war"
+    ],
+    "type": "movie",
+    "year": 1989,
+    "creator": "Michael Martinez",
+    "rating": 9.5,
+    "cover_url": "https://example.com/covers/m0108.jpg"
+  },
+  {
+    "id": "m0095",
+    "title": "Ночной мгновение",
+    "description": "Киноистория, сочетающая сильные эмоции и визуальные решения. Жанры: animation, comedy. Полна неожиданных поворотов и напряжённых сцен.",
+    "tags": [
+      "animation",
+      "comedy"
+    ],
+    "type": "movie",
+    "year": 1952,
+    "creator": "Иван Martinez",
+    "rating": 5.9,
+    "cover_url": "https://example.com/covers/m0095.jpg"
+  },
+  {
+    "id": "m0047",
+    "title": "Таинственный путь",
+    "description": "Киноистория, сочетающая сильные эмоции и визуальные решения. Жанры: historical, animation, adventure.",
+    "tags": [
+      "historical",
+      "animation",
+      "adventure"
+    ],
+    "type": "movie",
+    "year": 2018,
+    "creator": "Алексей Lopez",
+    "rating": 6.3,
+    "cover_url": "https://example.com/covers/m0047.jpg"
+  },
+  {
+    "id": "m0041",
+    "title": "Тёмный город",
+    "description": "Киноистория, сочетающая сильные эмоции и визуальные решения. Жанры: animation, musical. Полна неожиданных поворотов и напряжённых сцен.",
+    "tags": [
+      "animation",
+      "musical"
+    ],
+    "type": "movie",
+    "year": 1965,
+    "creator": "Robert Сидоров",
+    "rating": 8.6,
+    "cover_url": "https://example.com/covers/m0041.jpg"
+  },
+  {
+    "id": "m0094",
+    "title": "Красный судьба. Битва за правду",
+    "description": "Киноистория, сочетающая сильные эмоции и визуальные решения. Жанры: animation, romance.",
+    "tags": [
+      "animation",
+      "romance"
+    ],
+    "type": "movie",
+    "year": 1962,
+    "creator": "James Jones",
+    "rating": 9.2,
+    "cover_url": "https://example.com/covers/m0094.jpg"
+  },
+  {
+    "id": "m0032",
+    "title": "Последний машина",
+    "description": "Киноистория, сочетающая сильные эмоции и визуальные решения. Жанры: animation, fantasy, noir. Полна неожиданных поворотов и напряжённых сцен.",
+    "tags": [
+      "animation",
+      "fantasy",
+      "noir",
+      "romance"
+    ],
+    "type": "movie",
+    "year": 1978,
+    "creator": "Алексей Garcia",
+    "rating": 5.1,
+    "cover_url": "https://example.com/covers/m0032.jpg"
+  },
+  {
+    "id": "m0004",
+    "title": "Ночной океан",
+    "description": "Киноистория, сочетающая сильные эмоции и визуальные решения. Жанры: animation, biopic, comedy.",
+    "tags": [
+      "animation",
+      "biopic",
+      "comedy"
+    ],
+    "type": "movie",
+    "year": 1998,
+    "creator": "Дмитрий Jones",
+    "rating": 5.7,
+    "cover_url": "https://example.com/covers/m0004.jpg"
+  },
+  {
+    "id": "m0079",
+    "title": "Звёздный город",
+    "description": "Киноистория, сочетающая сильные эмоции и визуальные решения. Жанры: animation, musical. Полна неожиданных поворотов и напряжённых сцен.",
+    "tags": [
+      "animation",
+      "musical"
+    ],
+    "type": "movie",
+    "year": 2002,
+    "creator": "Андрей Петров",
+    "rating": 6.7,
+    "cover_url": "https://example.com/covers/m0079.jpg"
+  },
+  {
+    "id": "m0026",
+    "title": "Первый океан",
+    "description": "Киноистория, сочетающая сильные эмоции и визуальные решения. Жанры: animation, mystery, noir.",
+    "tags": [
+      "animation",
+      "mystery",
+      "noir",
+      "adventure"
+    ],
+    "type": "movie",
+    "year": 1988,
+    "creator": "Noah Martinez",
+    "rating": 7.8,
+    "cover_url": "https://example.com/covers/m0026.jpg"
+  },
+  {
+    "id": "m0099",
+    "title": "Скрытый тропа. Борьба за выживание",
+    "description": "Киноистория, сочетающая сильные эмоции и визуальные решения. Жанры: space, animation, sci-fi. Содержит философские размышления о будущем и памяти.",
+    "tags": [
+      "space",
+      "animation",
+      "sci-fi"
+    ],
+    "type": "movie",
+    "year": 2001,
+    "creator": "David Garcia",
+    "rating": 4.6,
+    "cover_url": "https://example.com/covers/m0099.jpg"
+  },
+  {
+    "id": "m0062",
+    "title": "Таинственный город",
+    "description": "Киноистория, сочетающая сильные эмоции и визуальные решения. Жанры: animation, crime, family. Исследует человеческую природу и моральные дилеммы.",
+    "tags": [
+      "animation",
+      "crime",
+      "family"
+    ],
+    "type": "movie",
+    "year": 1982,
+    "creator": "Emily Петров",
+    "rating": 8.8,
+    "cover_url": "https://example.com/covers/m0062.jpg"
+  },
+  {
+    "id": "m0042",
+    "title": "Дикий письмо",
+    "description": "Киноистория, сочетающая сильные эмоции и визуальные решения. Жанры: animation, war, psychological.",
+    "tags": [
+      "animation",
+      "war",
+      "psychological",
+      "musical"
+    ],
+    "type": "movie",
+    "year": 2020,
+    "creator": "Robert Lopez",
+    "rating": 4.9,
+    "cover_url": "https://example.com/covers/m0042.jpg"
+  },
+  {
+    "id": "m0054",
+    "title": "Таинственный город",
+    "description": "Киноистория, сочетающая сильные эмоции и визуальные решения. Жанры: animation, action. Динамичный сюжет с акцентом на действия и приключения.",
+    "tags": [
+      "animation",
+      "action"
+    ],
+    "type": "movie",
+    "year": 1984,
+    "creator": "Noah Martinez",
+    "rating": 9.3,
+    "cover_url": "https://example.com/covers/m0054.jpg"
+  },
+  {
+    "id": "m0098",
+    "title": "Светлый одинокий",
+    "description": "Киноистория, сочетающая сильные эмоции и визуальные решения. Жанры: drama, family, animation.",
+    "tags": [
+      "drama",
+      "family",
+      "animation"
+    ],
+    "type": "movie",
+    "year": 2015,
+    "creator": "Liam Петров",
+    "rating": 6.6,
+    "cover_url": "https://example.com/covers/m0098.jpg"
+  },
+  {
+    "id": "m0058",
+    "title": "Безмолвный память",
+    "description": "Киноистория, сочетающая сильные эмоции и визуальные решения. Жанры: animation, family, sci-fi. Полна неожиданных поворотов и напряжённых сцен.",
+    "tags": [
+      "animation",
+      "family",
+      "sci-fi"
+    ],
+    "type": "movie",
+    "year": 2001,
+    "creator": "Мария Smirnov",
+    "rating": 7.9,
+    "cover_url": "https://example.com/covers/m0058.jpg"
+  },
+  {
+    "id": "m0021",
+    "title": "Дневной путь",
+    "description": "Киноистория, сочетающая сильные эмоции и визуальные решения. Жанры: animation, mystery. Динамичный сюжет с акцентом на действия и приключения.",
+    "tags": [
+      "animation",
+      "mystery"
+    ],
+    "type": "movie",
+    "year": 2012,
+    "creator": "Андрей Кузнецов",
+    "rating": 5.7,
+    "cover_url": "https://example.com/covers/m0021.jpg"
+  },
+  {
+    "id": "m0069",
+    "title": "Далекий хроники. Путешествие сквозь время",
+    "description": "Киноистория, сочетающая сильные эмоции и визуальные решения. Жанры: space, animation.",
+    "tags": [
+      "space",
+      "animation"
+    ],
+    "type": "movie",
+    "year": 1973,
+    "creator": "Liam Williams",
+    "rating": 7.7,
+    "cover_url": "https://example.com/covers/m0069.jpg"
+  },
+  {
+    "id": "m0065",
+    "title": "Секретный память. Эпическая история о выборе",
+    "description": "Киноистория, сочетающая сильные эмоции и визуальные решения. Жанры: animation, war.",
+    "tags": [
+      "animation",
+      "war"
+    ],
+    "type": "movie",
+    "year": 2010,
+    "creator": "Анна Иванов",
+    "rating": 5.3,
+    "cover_url": "https://example.com/covers/m0065.jpg"
+  }
+]

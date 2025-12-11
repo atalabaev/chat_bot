@@ -1,0 +1,139 @@
+[
+  {
+    "id": "b0198",
+    "title": "Секретный письмо",
+    "description": "Книга, затрагивающая важные темы и показывающая глубокие персонажи. Жанры: fiction, horror, non-fiction. Полна неожиданных поворотов и напряжённых сцен.",
+    "tags": [
+      "fiction",
+      "horror",
+      "non-fiction",
+      "dystopia"
+    ],
+    "type": "book",
+    "year": 1958,
+    "creator": "Андрей Иванов",
+    "rating": 4.1,
+    "cover_url": "https://example.com/covers/b0198.jpg"
+  },
+  {
+    "id": "b0172",
+    "title": "Звёздный предел",
+    "description": "Книга, затрагивающая важные темы и показывающая глубокие персонажи. Жанры: poetry, philosophical, adventure.",
+    "tags": [
+      "poetry",
+      "philosophical",
+      "adventure",
+      "dystopia"
+    ],
+    "type": "book",
+    "year": 1954,
+    "creator": "Ольга Williams",
+    "rating": 8.8,
+    "cover_url": "https://example.com/covers/b0172.jpg"
+  },
+  {
+    "id": "b0137",
+    "title": "Синий страж",
+    "description": "Книга, затрагивающая важные темы и показывающая глубокие персонажи. Жанры: popular-science, non-fiction, dystopia. Исследует человеческую природу и моральные дилеммы.",
+    "tags": [
+      "popular-science",
+      "non-fiction",
+      "dystopia"
+    ],
+    "type": "book",
+    "year": 1975,
+    "creator": "Иван Johnson",
+    "rating": 9.1,
+    "cover_url": "https://example.com/covers/b0137.jpg"
+  },
+  {
+    "id": "b0192",
+    "title": "Вечный мгновение. Анализ эпохи перемен",
+    "description": "Книга, затрагивающая важные темы и показывающая глубокие персонажи. Жанры: history, non-fiction, dystopia.",
+    "tags": [
+      "history",
+      "non-fiction",
+      "dystopia"
+    ],
+    "type": "book",
+    "year": 2025,
+    "creator": "Olivia Кузнецов",
+    "rating": 5.9,
+    "cover_url": "https://example.com/covers/b0192.jpg"
+  },
+  {
+    "id": "b0151",
+    "title": "Вечный письмо. Анализ эпохи перемен",
+    "description": "Книга, затрагивающая важные темы и показывающая глубокие персонажи. Жанры: adventure, dystopia. Полна неожиданных поворотов и напряжённых сцен.",
+    "tags": [
+      "adventure",
+      "dystopia"
+    ],
+    "type": "book",
+    "year": 2025,
+    "creator": "Liam Сидоров",
+    "rating": 3.7,
+    "cover_url": "https://example.com/covers/b0151.jpg"
+  },
+  {
+    "id": "b0182",
+    "title": "Вечный хроники. Очерк о будущем человечества",
+    "description": "Книга, затрагивающая важные темы и показывающая глубокие персонажи. Жанры: adventure, dystopia.",
+    "tags": [
+      "adventure",
+      "dystopia"
+    ],
+    "type": "book",
+    "year": 1958,
+    "creator": "Emily Иванов",
+    "rating": 4.5,
+    "cover_url": "https://example.com/covers/b0182.jpg"
+  },
+  {
+    "id": "b0146",
+    "title": "Синий мир",
+    "description": "Книга, затрагивающая важные темы и показывающая глубокие персонажи. Жанры: adventure, young-adult, dystopia. Сильная эмоциональная линия и колоритные персонажи.",
+    "tags": [
+      "adventure",
+      "young-adult",
+      "dystopia",
+      "romance"
+    ],
+    "type": "book",
+    "year": 1970,
+    "creator": "Ольга Martinez",
+    "rating": 5.1,
+    "cover_url": "https://example.com/covers/b0146.jpg"
+  },
+  {
+    "id": "b0122",
+    "title": "Безмолвный машина. Анализ эпохи перемен",
+    "description": "Книга, затрагивающая важные темы и показывающая глубокие персонажи. Жанры: poetry, dystopia, romance.",
+    "tags": [
+      "poetry",
+      "dystopia",
+      "romance",
+      "sci-fi"
+    ],
+    "type": "book",
+    "year": 1994,
+    "creator": "Анна Garcia",
+    "rating": 7.5,
+    "cover_url": "https://example.com/covers/b0122.jpg"
+  },
+  {
+    "id": "b0179",
+    "title": "Таинственный письмо",
+    "description": "Книга, затрагивающая важные темы и показывающая глубокие персонажи. Жанры: philosophical, horror, dystopia. Сильная эмоциональная линия и колоритные персонажи.",
+    "tags": [
+      "philosophical",
+      "horror",
+      "dystopia"
+    ],
+    "type": "book",
+    "year": 1959,
+    "creator": "Liam Петров",
+    "rating": 2.9,
+    "cover_url": "https://example.com/covers/b0179.jpg"
+  }
+]

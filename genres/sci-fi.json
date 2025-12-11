@@ -1,0 +1,344 @@
+[
+  {
+    "id": "m0029",
+    "title": "Первый судьба. Тайна, которую никто не ожидал",
+    "description": "Киноистория, сочетающая сильные эмоции и визуальные решения. Жанры: war, biopic, sci-fi. Полна неожиданных поворотов и напряжённых сцен.",
+    "tags": [
+      "war",
+      "biopic",
+      "sci-fi"
+    ],
+    "type": "movie",
+    "year": 2019,
+    "creator": "Иван Hernandez",
+    "rating": 6.1,
+    "cover_url": "https://example.com/covers/m0029.jpg"
+  },
+  {
+    "id": "m0013",
+    "title": "Секретный письмо",
+    "description": "Киноистория, сочетающая сильные эмоции и визуальные решения. Жанры: family, crime, psychological. Сильная эмоциональная линия и колоритные персонажи.",
+    "tags": [
+      "family",
+      "crime",
+      "psychological",
+      "sci-fi"
+    ],
+    "type": "movie",
+    "year": 1989,
+    "creator": "Мария Иванов",
+    "rating": 5.4,
+    "cover_url": "https://example.com/covers/m0013.jpg"
+  },
+  {
+    "id": "m0068",
+    "title": "Синий мир",
+    "description": "Киноистория, сочетающая сильные эмоции и визуальные решения. Жанры: crime, horror, psychological. Динамичный сюжет с акцентом на действия и приключения.",
+    "tags": [
+      "crime",
+      "horror",
+      "psychological",
+      "sci-fi"
+    ],
+    "type": "movie",
+    "year": 2025,
+    "creator": "Алексей Martinez",
+    "rating": 7.9,
+    "cover_url": "https://example.com/covers/m0068.jpg"
+  },
+  {
+    "id": "b0158",
+    "title": "Таинственный предел",
+    "description": "Книга, затрагивающая важные темы и показывающая глубокие персонажи. Жанры: business, mystery, sci-fi.",
+    "tags": [
+      "business",
+      "mystery",
+      "sci-fi"
+    ],
+    "type": "book",
+    "year": 2001,
+    "creator": "James Иванов",
+    "rating": 5.3,
+    "cover_url": "https://example.com/covers/b0158.jpg"
+  },
+  {
+    "id": "b0174",
+    "title": "Последний врата. Анализ эпохи перемен",
+    "description": "Книга, затрагивающая важные темы и показывающая глубокие персонажи. Жанры: horror, biography, sci-fi. Полна неожиданных поворотов и напряжённых сцен.",
+    "tags": [
+      "horror",
+      "biography",
+      "sci-fi"
+    ],
+    "type": "book",
+    "year": 1964,
+    "creator": "Michael Сидоров",
+    "rating": 7.7,
+    "cover_url": "https://example.com/covers/b0174.jpg"
+  },
+  {
+    "id": "m0076",
+    "title": "Красный врата",
+    "description": "Киноистория, сочетающая сильные эмоции и визуальные решения. Жанры: documentary, mystery, sci-fi. Содержит философские размышления о будущем и памяти.",
+    "tags": [
+      "documentary",
+      "mystery",
+      "sci-fi"
+    ],
+    "type": "movie",
+    "year": 1969,
+    "creator": "Robert Jones",
+    "rating": 6.8,
+    "cover_url": "https://example.com/covers/m0076.jpg"
+  },
+  {
+    "id": "b0149",
+    "title": "Забытый игра",
+    "description": "Книга, затрагивающая важные темы и показывающая глубокие персонажи. Жанры: poetry, adventure, sci-fi. Полна неожиданных поворотов и напряжённых сцен.",
+    "tags": [
+      "poetry",
+      "adventure",
+      "sci-fi"
+    ],
+    "type": "book",
+    "year": 2005,
+    "creator": "Emma Lopez",
+    "rating": 8.7,
+    "cover_url": "https://example.com/covers/b0149.jpg"
+  },
+  {
+    "id": "b0178",
+    "title": "Ближайший океан",
+    "description": "Книга, затрагивающая важные темы и показывающая глубокие персонажи. Жанры: biography, sci-fi. Динамичный сюжет с акцентом на действия и приключения.",
+    "tags": [
+      "biography",
+      "sci-fi"
+    ],
+    "type": "book",
+    "year": 1997,
+    "creator": "David Rodriguez",
+    "rating": 6.4,
+    "cover_url": "https://example.com/covers/b0178.jpg"
+  },
+  {
+    "id": "m0073",
+    "title": "Первый предел",
+    "description": "Киноистория, сочетающая сильные эмоции и визуальные решения. Жанры: space, comedy, sci-fi.",
+    "tags": [
+      "space",
+      "comedy",
+      "sci-fi"
+    ],
+    "type": "movie",
+    "year": 1980,
+    "creator": "Ольга Smirnov",
+    "rating": 7.2,
+    "cover_url": "https://example.com/covers/m0073.jpg"
+  },
+  {
+    "id": "b0155",
+    "title": "Звёздный память",
+    "description": "Книга, затрагивающая важные темы и показывающая глубокие персонажи. Жанры: philosophical, sci-fi. Сильная эмоциональная линия и колоритные персонажи.",
+    "tags": [
+      "philosophical",
+      "sci-fi"
+    ],
+    "type": "book",
+    "year": 1999,
+    "creator": "Noah Williams",
+    "rating": 4.3,
+    "cover_url": "https://example.com/covers/b0155.jpg"
+  },
+  {
+    "id": "m0086",
+    "title": "Ближайший путь",
+    "description": "Киноистория, сочетающая сильные эмоции и визуальные решения. Жанры: documentary, horror, sci-fi.",
+    "tags": [
+      "documentary",
+      "horror",
+      "sci-fi"
+    ],
+    "type": "movie",
+    "year": 1956,
+    "creator": "Noah Rodriguez",
+    "rating": 6.9,
+    "cover_url": "https://example.com/covers/m0086.jpg"
+  },
+  {
+    "id": "m0057",
+    "title": "Далекий врата. В поисках смысла",
+    "description": "Киноистория, сочетающая сильные эмоции и визуальные решения. Жанры: horror, biopic, sci-fi. Полна неожиданных поворотов и напряжённых сцен.",
+    "tags": [
+      "horror",
+      "biopic",
+      "sci-fi"
+    ],
+    "type": "movie",
+    "year": 1960,
+    "creator": "Мария Rodriguez",
+    "rating": 6.4,
+    "cover_url": "https://example.com/covers/m0057.jpg"
+  },
+  {
+    "id": "m0050",
+    "title": "Светлый путь",
+    "description": "Киноистория, сочетающая сильные эмоции и визуальные решения. Жанры: psychological, sci-fi. Полна неожиданных поворотов и напряжённых сцен.",
+    "tags": [
+      "psychological",
+      "sci-fi"
+    ],
+    "type": "movie",
+    "year": 2010,
+    "creator": "Сергей Miller",
+    "rating": 9.5,
+    "cover_url": "https://example.com/covers/m0050.jpg"
+  },
+  {
+    "id": "m0056",
+    "title": "Синий хроники",
+    "description": "Киноистория, сочетающая сильные эмоции и визуальные решения. Жанры: family, sci-fi.",
+    "tags": [
+      "family",
+      "sci-fi"
+    ],
+    "type": "movie",
+    "year": 1973,
+    "creator": "Emily Кузнецов",
+    "rating": 6.1,
+    "cover_url": "https://example.com/covers/m0056.jpg"
+  },
+  {
+    "id": "m0099",
+    "title": "Скрытый тропа. Борьба за выживание",
+    "description": "Киноистория, сочетающая сильные эмоции и визуальные решения. Жанры: space, animation, sci-fi. Содержит философские размышления о будущем и памяти.",
+    "tags": [
+      "space",
+      "animation",
+      "sci-fi"
+    ],
+    "type": "movie",
+    "year": 2001,
+    "creator": "David Garcia",
+    "rating": 4.6,
+    "cover_url": "https://example.com/covers/m0099.jpg"
+  },
+  {
+    "id": "b0196",
+    "title": "Первый путь. Повесть о дружбе и предательстве",
+    "description": "Книга, затрагивающая важные темы и показывающая глубокие персонажи. Жанры: business, thriller, sci-fi. Полна неожиданных поворотов и напряжённых сцен.",
+    "tags": [
+      "business",
+      "thriller",
+      "sci-fi"
+    ],
+    "type": "book",
+    "year": 1998,
+    "creator": "Liam Hernandez",
+    "rating": 4.2,
+    "cover_url": "https://example.com/covers/b0196.jpg"
+  },
+  {
+    "id": "m0037",
+    "title": "Дневной прыжок",
+    "description": "Киноистория, сочетающая сильные эмоции и визуальные решения. Жанры: biopic, sci-fi. Полна неожиданных поворотов и напряжённых сцен.",
+    "tags": [
+      "biopic",
+      "sci-fi"
+    ],
+    "type": "movie",
+    "year": 2005,
+    "creator": "Liam Miller",
+    "rating": 7.8,
+    "cover_url": "https://example.com/covers/m0037.jpg"
+  },
+  {
+    "id": "b0136",
+    "title": "Забытый океан. Анализ эпохи перемен",
+    "description": "Книга, затрагивающая важные темы и показывающая глубокие персонажи. Жанры: poetry, romance, sci-fi. Динамичный сюжет с акцентом на действия и приключения.",
+    "tags": [
+      "poetry",
+      "romance",
+      "sci-fi"
+    ],
+    "type": "book",
+    "year": 1993,
+    "creator": "Ольга Hernandez",
+    "rating": 8.0,
+    "cover_url": "https://example.com/covers/b0136.jpg"
+  },
+  {
+    "id": "b0128",
+    "title": "Дневной легенда",
+    "description": "Книга, затрагивающая важные темы и показывающая глубокие персонажи. Жанры: history, non-fiction, mystery.",
+    "tags": [
+      "history",
+      "non-fiction",
+      "mystery",
+      "sci-fi"
+    ],
+    "type": "book",
+    "year": 1997,
+    "creator": "Olivia Lopez",
+    "rating": 3.2,
+    "cover_url": "https://example.com/covers/b0128.jpg"
+  },
+  {
+    "id": "b0164",
+    "title": "Скрытый мгновение",
+    "description": "Книга, затрагивающая важные темы и показывающая глубокие персонажи. Жанры: sci-fi, self-help.",
+    "tags": [
+      "sci-fi",
+      "self-help"
+    ],
+    "type": "book",
+    "year": 1981,
+    "creator": "Иван Miller",
+    "rating": 9.2,
+    "cover_url": "https://example.com/covers/b0164.jpg"
+  },
+  {
+    "id": "b0122",
+    "title": "Безмолвный машина. Анализ эпохи перемен",
+    "description": "Книга, затрагивающая важные темы и показывающая глубокие персонажи. Жанры: poetry, dystopia, romance.",
+    "tags": [
+      "poetry",
+      "dystopia",
+      "romance",
+      "sci-fi"
+    ],
+    "type": "book",
+    "year": 1994,
+    "creator": "Анна Garcia",
+    "rating": 7.5,
+    "cover_url": "https://example.com/covers/b0122.jpg"
+  },
+  {
+    "id": "m0097",
+    "title": "Первый письмо. Путешествие сквозь время",
+    "description": "Киноистория, сочетающая сильные эмоции и визуальные решения. Жанры: action, sci-fi. Полна неожиданных поворотов и напряжённых сцен.",
+    "tags": [
+      "action",
+      "sci-fi"
+    ],
+    "type": "movie",
+    "year": 2025,
+    "creator": "Michael Иванов",
+    "rating": 5.0,
+    "cover_url": "https://example.com/covers/m0097.jpg"
+  },
+  {
+    "id": "m0058",
+    "title": "Безмолвный память",
+    "description": "Киноистория, сочетающая сильные эмоции и визуальные решения. Жанры: animation, family, sci-fi. Полна неожиданных поворотов и напряжённых сцен.",
+    "tags": [
+      "animation",
+      "family",
+      "sci-fi"
+    ],
+    "type": "movie",
+    "year": 2001,
+    "creator": "Мария Smirnov",
+    "rating": 7.9,
+    "cover_url": "https://example.com/covers/m0058.jpg"
+  }
+]

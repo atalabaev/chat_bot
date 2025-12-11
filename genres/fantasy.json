@@ -1,0 +1,255 @@
+[
+  {
+    "id": "m0002",
+    "title": "Тёмный мир. В поисках смысла",
+    "description": "Киноистория, сочетающая сильные эмоции и визуальные решения. Жанры: space, fantasy, biopic.",
+    "tags": [
+      "space",
+      "fantasy",
+      "biopic"
+    ],
+    "type": "movie",
+    "year": 2003,
+    "creator": "Мария Brown",
+    "rating": 7.4,
+    "cover_url": "https://example.com/covers/m0002.jpg"
+  },
+  {
+    "id": "m0052",
+    "title": "Ближайший хроники",
+    "description": "Киноистория, сочетающая сильные эмоции и визуальные решения. Жанры: historical, drama, fantasy.",
+    "tags": [
+      "historical",
+      "drama",
+      "fantasy",
+      "documentary"
+    ],
+    "type": "movie",
+    "year": 1981,
+    "creator": "Сергей Rodriguez",
+    "rating": 8.5,
+    "cover_url": "https://example.com/covers/m0052.jpg"
+  },
+  {
+    "id": "m0008",
+    "title": "Звёздный машина. Путешествие сквозь время",
+    "description": "Киноистория, сочетающая сильные эмоции и визуальные решения. Жанры: documentary, crime, fantasy. Содержит философские размышления о будущем и памяти.",
+    "tags": [
+      "documentary",
+      "crime",
+      "fantasy",
+      "space"
+    ],
+    "type": "movie",
+    "year": 1968,
+    "creator": "Наталья Сидоров",
+    "rating": 5.4,
+    "cover_url": "https://example.com/covers/m0008.jpg"
+  },
+  {
+    "id": "b0177",
+    "title": "Тёмный судьба",
+    "description": "Книга, затрагивающая важные темы и показывающая глубокие персонажи. Жанры: fantasy, non-fiction, popular-science. Содержит философские размышления о будущем и памяти.",
+    "tags": [
+      "fantasy",
+      "non-fiction",
+      "popular-science"
+    ],
+    "type": "book",
+    "year": 2014,
+    "creator": "Анна Rodriguez",
+    "rating": 3.3,
+    "cover_url": "https://example.com/covers/b0177.jpg"
+  },
+  {
+    "id": "m0066",
+    "title": "Ближайший игра. Путешествие сквозь время",
+    "description": "Киноистория, сочетающая сильные эмоции и визуальные решения. Жанры: documentary, space, fantasy. Динамичный сюжет с акцентом на действия и приключения.",
+    "tags": [
+      "documentary",
+      "space",
+      "fantasy",
+      "epic"
+    ],
+    "type": "movie",
+    "year": 1978,
+    "creator": "Андрей Lopez",
+    "rating": 5.5,
+    "cover_url": "https://example.com/covers/m0066.jpg"
+  },
+  {
+    "id": "m0115",
+    "title": "Секретный мир",
+    "description": "Киноистория, сочетающая сильные эмоции и визуальные решения. Жанры: fantasy, musical.",
+    "tags": [
+      "fantasy",
+      "musical"
+    ],
+    "type": "movie",
+    "year": 1994,
+    "creator": "James Rodriguez",
+    "rating": 9.6,
+    "cover_url": "https://example.com/covers/m0115.jpg"
+  },
+  {
+    "id": "m0017",
+    "title": "Светлый врата. Путешествие сквозь время",
+    "description": "Киноистория, сочетающая сильные эмоции и визуальные решения. Жанры: fantasy, family. Динамичный сюжет с акцентом на действия и приключения.",
+    "tags": [
+      "fantasy",
+      "family"
+    ],
+    "type": "movie",
+    "year": 2023,
+    "creator": "Emily Кузнецов",
+    "rating": 8.6,
+    "cover_url": "https://example.com/covers/m0017.jpg"
+  },
+  {
+    "id": "m0087",
+    "title": "Ближайший память",
+    "description": "Киноистория, сочетающая сильные эмоции и визуальные решения. Жанры: space, fantasy.",
+    "tags": [
+      "space",
+      "fantasy"
+    ],
+    "type": "movie",
+    "year": 1967,
+    "creator": "Сергей Lopez",
+    "rating": 7.6,
+    "cover_url": "https://example.com/covers/m0087.jpg"
+  },
+  {
+    "id": "b0200",
+    "title": "Ближайший путь",
+    "description": "Книга, затрагивающая важные темы и показывающая глубокие персонажи. Жанры: fantasy, classic, business.",
+    "tags": [
+      "fantasy",
+      "classic",
+      "business"
+    ],
+    "type": "book",
+    "year": 2017,
+    "creator": "Андрей Кузнецов",
+    "rating": 3.9,
+    "cover_url": "https://example.com/covers/b0200.jpg"
+  },
+  {
+    "id": "m0032",
+    "title": "Последний машина",
+    "description": "Киноистория, сочетающая сильные эмоции и визуальные решения. Жанры: animation, fantasy, noir. Полна неожиданных поворотов и напряжённых сцен.",
+    "tags": [
+      "animation",
+      "fantasy",
+      "noir",
+      "romance"
+    ],
+    "type": "movie",
+    "year": 1978,
+    "creator": "Алексей Garcia",
+    "rating": 5.1,
+    "cover_url": "https://example.com/covers/m0032.jpg"
+  },
+  {
+    "id": "m0060",
+    "title": "Вечный врата. В поисках смысла",
+    "description": "Киноистория, сочетающая сильные эмоции и визуальные решения. Жанры: adventure, horror, family.",
+    "tags": [
+      "adventure",
+      "horror",
+      "family",
+      "fantasy"
+    ],
+    "type": "movie",
+    "year": 2017,
+    "creator": "Noah Smirnov",
+    "rating": 9.7,
+    "cover_url": "https://example.com/covers/m0060.jpg"
+  },
+  {
+    "id": "m0003",
+    "title": "Тёмный прыжок",
+    "description": "Киноистория, сочетающая сильные эмоции и визуальные решения. Жанры: fantasy, action.",
+    "tags": [
+      "fantasy",
+      "action"
+    ],
+    "type": "movie",
+    "year": 1993,
+    "creator": "Сергей Петров",
+    "rating": 6.2,
+    "cover_url": "https://example.com/covers/m0003.jpg"
+  },
+  {
+    "id": "m0015",
+    "title": "Красный порядок",
+    "description": "Киноистория, сочетающая сильные эмоции и визуальные решения. Жанры: historical, fantasy, mystery.",
+    "tags": [
+      "historical",
+      "fantasy",
+      "mystery"
+    ],
+    "type": "movie",
+    "year": 1997,
+    "creator": "Robert Lopez",
+    "rating": 7.0,
+    "cover_url": "https://example.com/covers/m0015.jpg"
+  },
+  {
+    "id": "b0193",
+    "title": "Звёздный предел",
+    "description": "Книга, затрагивающая важные темы и показывающая глубокие персонажи. Жанры: fantasy, history.",
+    "tags": [
+      "fantasy",
+      "history"
+    ],
+    "type": "book",
+    "year": 2011,
+    "creator": "Мария Rodriguez",
+    "rating": 6.8,
+    "cover_url": "https://example.com/covers/b0193.jpg"
+  },
+  {
+    "id": "b0168",
+    "title": "Таинственный врата",
+    "description": "Книга, затрагивающая важные темы и показывающая глубокие персонажи. Жанры: fantasy, mystery, thriller. Динамичный сюжет с акцентом на действия и приключения.",
+    "tags": [
+      "fantasy",
+      "mystery",
+      "thriller"
+    ],
+    "type": "book",
+    "year": 1998,
+    "creator": "John Hernandez",
+    "rating": 5.0,
+    "cover_url": "https://example.com/covers/b0168.jpg"
+  },
+  {
+    "id": "m0077",
+    "title": "Звёздный письмо",
+    "description": "Киноистория, сочетающая сильные эмоции и визуальные решения. Жанры: crime, fantasy.",
+    "tags": [
+      "crime",
+      "fantasy"
+    ],
+    "type": "movie",
+    "year": 1980,
+    "creator": "Liam Williams",
+    "rating": 5.4,
+    "cover_url": "https://example.com/covers/m0077.jpg"
+  },
+  {
+    "id": "m0096",
+    "title": "Первый хроники. В поисках смысла",
+    "description": "Киноистория, сочетающая сильные эмоции и визуальные решения. Жанры: fantasy, romance. Полна неожиданных поворотов и напряжённых сцен.",
+    "tags": [
+      "fantasy",
+      "romance"
+    ],
+    "type": "movie",
+    "year": 1950,
+    "creator": "Наталья Hernandez",
+    "rating": 9.7,
+    "cover_url": "https://example.com/covers/m0096.jpg"
+  }
+]

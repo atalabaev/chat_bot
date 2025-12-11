@@ -1,0 +1,214 @@
+[
+  {
+    "id": "m0013",
+    "title": "Секретный письмо",
+    "description": "Киноистория, сочетающая сильные эмоции и визуальные решения. Жанры: family, crime, psychological. Сильная эмоциональная линия и колоритные персонажи.",
+    "tags": [
+      "family",
+      "crime",
+      "psychological",
+      "sci-fi"
+    ],
+    "type": "movie",
+    "year": 1989,
+    "creator": "Мария Иванов",
+    "rating": 5.4,
+    "cover_url": "https://example.com/covers/m0013.jpg"
+  },
+  {
+    "id": "m0068",
+    "title": "Синий мир",
+    "description": "Киноистория, сочетающая сильные эмоции и визуальные решения. Жанры: crime, horror, psychological. Динамичный сюжет с акцентом на действия и приключения.",
+    "tags": [
+      "crime",
+      "horror",
+      "psychological",
+      "sci-fi"
+    ],
+    "type": "movie",
+    "year": 2025,
+    "creator": "Алексей Martinez",
+    "rating": 7.9,
+    "cover_url": "https://example.com/covers/m0068.jpg"
+  },
+  {
+    "id": "m0116",
+    "title": "Первый память. Битва за правду",
+    "description": "Киноистория, сочетающая сильные эмоции и визуальные решения. Жанры: psychological, action.",
+    "tags": [
+      "psychological",
+      "action"
+    ],
+    "type": "movie",
+    "year": 1959,
+    "creator": "Ольга Martinez",
+    "rating": 7.6,
+    "cover_url": "https://example.com/covers/m0116.jpg"
+  },
+  {
+    "id": "m0064",
+    "title": "Скрытый легенда",
+    "description": "Киноистория, сочетающая сильные эмоции и визуальные решения. Жанры: documentary, war, psychological. Исследует человеческую природу и моральные дилеммы.",
+    "tags": [
+      "documentary",
+      "war",
+      "psychological",
+      "mystery"
+    ],
+    "type": "movie",
+    "year": 1976,
+    "creator": "Екатерина Smirnov",
+    "rating": 7.8,
+    "cover_url": "https://example.com/covers/m0064.jpg"
+  },
+  {
+    "id": "m0083",
+    "title": "Секретный прыжок. В поисках смысла",
+    "description": "Киноистория, сочетающая сильные эмоции и визуальные решения. Жанры: epic, family, psychological.",
+    "tags": [
+      "epic",
+      "family",
+      "psychological",
+      "romance"
+    ],
+    "type": "movie",
+    "year": 1968,
+    "creator": "Мария Brown",
+    "rating": 7.7,
+    "cover_url": "https://example.com/covers/m0083.jpg"
+  },
+  {
+    "id": "m0034",
+    "title": "Далекий прыжок",
+    "description": "Киноистория, сочетающая сильные эмоции и визуальные решения. Жанры: comedy, war, psychological. Сильная эмоциональная линия и колоритные персонажи.",
+    "tags": [
+      "comedy",
+      "war",
+      "psychological",
+      "thriller"
+    ],
+    "type": "movie",
+    "year": 2005,
+    "creator": "Noah Jones",
+    "rating": 4.7,
+    "cover_url": "https://example.com/covers/m0034.jpg"
+  },
+  {
+    "id": "m0106",
+    "title": "Далекий хроники. Тайна, которую никто не ожидал",
+    "description": "Киноистория, сочетающая сильные эмоции и визуальные решения. Жанры: epic, space, psychological. Динамичный сюжет с акцентом на действия и приключения.",
+    "tags": [
+      "epic",
+      "space",
+      "psychological"
+    ],
+    "type": "movie",
+    "year": 1984,
+    "creator": "Алексей Сидоров",
+    "rating": 5.6,
+    "cover_url": "https://example.com/covers/m0106.jpg"
+  },
+  {
+    "id": "m0119",
+    "title": "Ближайший мир",
+    "description": "Киноистория, сочетающая сильные эмоции и визуальные решения. Жанры: historical, drama, psychological. Динамичный сюжет с акцентом на действия и приключения.",
+    "tags": [
+      "historical",
+      "drama",
+      "psychological",
+      "musical"
+    ],
+    "type": "movie",
+    "year": 1955,
+    "creator": "Robert Lopez",
+    "rating": 8.7,
+    "cover_url": "https://example.com/covers/m0119.jpg"
+  },
+  {
+    "id": "m0050",
+    "title": "Светлый путь",
+    "description": "Киноистория, сочетающая сильные эмоции и визуальные решения. Жанры: psychological, sci-fi. Полна неожиданных поворотов и напряжённых сцен.",
+    "tags": [
+      "psychological",
+      "sci-fi"
+    ],
+    "type": "movie",
+    "year": 2010,
+    "creator": "Сергей Miller",
+    "rating": 9.5,
+    "cover_url": "https://example.com/covers/m0050.jpg"
+  },
+  {
+    "id": "m0010",
+    "title": "Последний одинокий",
+    "description": "Киноистория, сочетающая сильные эмоции и визуальные решения. Жанры: drama, war, psychological. Динамичный сюжет с акцентом на действия и приключения.",
+    "tags": [
+      "drama",
+      "war",
+      "psychological"
+    ],
+    "type": "movie",
+    "year": 2009,
+    "creator": "Emma Smirnov",
+    "rating": 9.6,
+    "cover_url": "https://example.com/covers/m0010.jpg"
+  },
+  {
+    "id": "m0051",
+    "title": "Синий судьба",
+    "description": "Киноистория, сочетающая сильные эмоции и визуальные решения. Жанры: psychological, comedy.",
+    "tags": [
+      "psychological",
+      "comedy"
+    ],
+    "type": "movie",
+    "year": 1970,
+    "creator": "Анна Петров",
+    "rating": 7.4,
+    "cover_url": "https://example.com/covers/m0051.jpg"
+  },
+  {
+    "id": "m0042",
+    "title": "Дикий письмо",
+    "description": "Киноистория, сочетающая сильные эмоции и визуальные решения. Жанры: animation, war, psychological.",
+    "tags": [
+      "animation",
+      "war",
+      "psychological",
+      "musical"
+    ],
+    "type": "movie",
+    "year": 2020,
+    "creator": "Robert Lopez",
+    "rating": 4.9,
+    "cover_url": "https://example.com/covers/m0042.jpg"
+  },
+  {
+    "id": "m0072",
+    "title": "Безмолвный игра",
+    "description": "Киноистория, сочетающая сильные эмоции и визуальные решения. Жанры: psychological, noir.",
+    "tags": [
+      "psychological",
+      "noir"
+    ],
+    "type": "movie",
+    "year": 2006,
+    "creator": "Иван Кузнецов",
+    "rating": 5.5,
+    "cover_url": "https://example.com/covers/m0072.jpg"
+  },
+  {
+    "id": "m0025",
+    "title": "Ближайший игра. Эпическая история о выборе",
+    "description": "Киноистория, сочетающая сильные эмоции и визуальные решения. Жанры: documentary, psychological.",
+    "tags": [
+      "documentary",
+      "psychological"
+    ],
+    "type": "movie",
+    "year": 1959,
+    "creator": "Olivia Кузнецов",
+    "rating": 6.9,
+    "cover_url": "https://example.com/covers/m0025.jpg"
+  }
+]

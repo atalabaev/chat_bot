@@ -1,0 +1,403 @@
+[
+  {
+    "id": "m0039",
+    "title": "Звёздный мир",
+    "description": "Киноистория, сочетающая сильные эмоции и визуальные решения. Жанры: epic, mystery, romance.",
+    "tags": [
+      "epic",
+      "mystery",
+      "romance"
+    ],
+    "type": "movie",
+    "year": 1968,
+    "creator": "Алексей Иванов",
+    "rating": 5.4,
+    "cover_url": "https://example.com/covers/m0039.jpg"
+  },
+  {
+    "id": "m0007",
+    "title": "Синий машина. Борьба за выживание",
+    "description": "Киноистория, сочетающая сильные эмоции и визуальные решения. Жанры: epic, crime, romance.",
+    "tags": [
+      "epic",
+      "crime",
+      "romance"
+    ],
+    "type": "movie",
+    "year": 1957,
+    "creator": "Мария Hernandez",
+    "rating": 4.2,
+    "cover_url": "https://example.com/covers/m0007.jpg"
+  },
+  {
+    "id": "m0083",
+    "title": "Секретный прыжок. В поисках смысла",
+    "description": "Киноистория, сочетающая сильные эмоции и визуальные решения. Жанры: epic, family, psychological.",
+    "tags": [
+      "epic",
+      "family",
+      "psychological",
+      "romance"
+    ],
+    "type": "movie",
+    "year": 1968,
+    "creator": "Мария Brown",
+    "rating": 7.7,
+    "cover_url": "https://example.com/covers/m0083.jpg"
+  },
+  {
+    "id": "m0031",
+    "title": "Безмолвный эксперимент",
+    "description": "Киноистория, сочетающая сильные эмоции и визуальные решения. Жанры: adventure, war, romance. Сильная эмоциональная линия и колоритные персонажи.",
+    "tags": [
+      "adventure",
+      "war",
+      "romance"
+    ],
+    "type": "movie",
+    "year": 2002,
+    "creator": "Мария Smirnov",
+    "rating": 4.9,
+    "cover_url": "https://example.com/covers/m0031.jpg"
+  },
+  {
+    "id": "b0162",
+    "title": "Звёздный прыжок",
+    "description": "Книга, затрагивающая важные темы и показывающая глубокие персонажи. Жанры: poetry, thriller, romance. Динамичный сюжет с акцентом на действия и приключения.",
+    "tags": [
+      "poetry",
+      "thriller",
+      "romance"
+    ],
+    "type": "book",
+    "year": 2018,
+    "creator": "Emily Rodriguez",
+    "rating": 6.5,
+    "cover_url": "https://example.com/covers/b0162.jpg"
+  },
+  {
+    "id": "b0160",
+    "title": "Первый город",
+    "description": "Книга, затрагивающая важные темы и показывающая глубокие персонажи. Жанры: adventure, young-adult, romance.",
+    "tags": [
+      "adventure",
+      "young-adult",
+      "romance"
+    ],
+    "type": "book",
+    "year": 1975,
+    "creator": "Noah Jones",
+    "rating": 5.3,
+    "cover_url": "https://example.com/covers/b0160.jpg"
+  },
+  {
+    "id": "m0016",
+    "title": "Последний память. Битва за правду",
+    "description": "Киноистория, сочетающая сильные эмоции и визуальные решения. Жанры: biopic, romance. Исследует человеческую природу и моральные дилеммы.",
+    "tags": [
+      "biopic",
+      "romance"
+    ],
+    "type": "movie",
+    "year": 1959,
+    "creator": "Иван Кузнецов",
+    "rating": 4.4,
+    "cover_url": "https://example.com/covers/m0016.jpg"
+  },
+  {
+    "id": "b0124",
+    "title": "Дикий океан. Руководство для начинающих",
+    "description": "Книга, затрагивающая важные темы и показывающая глубокие персонажи. Жанры: history, romance.",
+    "tags": [
+      "history",
+      "romance"
+    ],
+    "type": "book",
+    "year": 2012,
+    "creator": "Екатерина Кузнецов",
+    "rating": 9.6,
+    "cover_url": "https://example.com/covers/b0124.jpg"
+  },
+  {
+    "id": "m0105",
+    "title": "Последний хроники",
+    "description": "Киноистория, сочетающая сильные эмоции и визуальные решения. Жанры: family, romance.",
+    "tags": [
+      "family",
+      "romance"
+    ],
+    "type": "movie",
+    "year": 1994,
+    "creator": "Olivia Johnson",
+    "rating": 4.7,
+    "cover_url": "https://example.com/covers/m0105.jpg"
+  },
+  {
+    "id": "m0094",
+    "title": "Красный судьба. Битва за правду",
+    "description": "Киноистория, сочетающая сильные эмоции и визуальные решения. Жанры: animation, romance.",
+    "tags": [
+      "animation",
+      "romance"
+    ],
+    "type": "movie",
+    "year": 1962,
+    "creator": "James Jones",
+    "rating": 9.2,
+    "cover_url": "https://example.com/covers/m0094.jpg"
+  },
+  {
+    "id": "b0180",
+    "title": "Безмолвный легенда. Повесть о дружбе и предательстве",
+    "description": "Книга, затрагивающая важные темы и показывающая глубокие персонажи. Жанры: horror, romance. Полна неожиданных поворотов и напряжённых сцен.",
+    "tags": [
+      "horror",
+      "romance"
+    ],
+    "type": "book",
+    "year": 2024,
+    "creator": "Emily Петров",
+    "rating": 8.9,
+    "cover_url": "https://example.com/covers/b0180.jpg"
+  },
+  {
+    "id": "m0032",
+    "title": "Последний машина",
+    "description": "Киноистория, сочетающая сильные эмоции и визуальные решения. Жанры: animation, fantasy, noir. Полна неожиданных поворотов и напряжённых сцен.",
+    "tags": [
+      "animation",
+      "fantasy",
+      "noir",
+      "romance"
+    ],
+    "type": "movie",
+    "year": 1978,
+    "creator": "Алексей Garcia",
+    "rating": 5.1,
+    "cover_url": "https://example.com/covers/m0032.jpg"
+  },
+  {
+    "id": "b0154",
+    "title": "Вечный врата",
+    "description": "Книга, затрагивающая важные темы и показывающая глубокие персонажи. Жанры: young-adult, romance.",
+    "tags": [
+      "young-adult",
+      "romance"
+    ],
+    "type": "book",
+    "year": 1966,
+    "creator": "James Jones",
+    "rating": 6.5,
+    "cover_url": "https://example.com/covers/b0154.jpg"
+  },
+  {
+    "id": "b0188",
+    "title": "Звёздный хроники",
+    "description": "Книга, затрагивающая важные темы и показывающая глубокие персонажи. Жанры: thriller, philosophical, romance.",
+    "tags": [
+      "thriller",
+      "philosophical",
+      "romance"
+    ],
+    "type": "book",
+    "year": 2016,
+    "creator": "Мария Williams",
+    "rating": 4.6,
+    "cover_url": "https://example.com/covers/b0188.jpg"
+  },
+  {
+    "id": "b0123",
+    "title": "Дневной одинокий",
+    "description": "Книга, затрагивающая важные темы и показывающая глубокие персонажи. Жанры: adventure, romance, thriller.",
+    "tags": [
+      "adventure",
+      "romance",
+      "thriller",
+      "self-help"
+    ],
+    "type": "book",
+    "year": 2017,
+    "creator": "Дмитрий Garcia",
+    "rating": 7.3,
+    "cover_url": "https://example.com/covers/b0123.jpg"
+  },
+  {
+    "id": "b0139",
+    "title": "Красный машина",
+    "description": "Книга, затрагивающая важные темы и показывающая глубокие персонажи. Жанры: classic, biography, romance.",
+    "tags": [
+      "classic",
+      "biography",
+      "romance",
+      "self-help"
+    ],
+    "type": "book",
+    "year": 1997,
+    "creator": "Emma Smirnov",
+    "rating": 8.2,
+    "cover_url": "https://example.com/covers/b0139.jpg"
+  },
+  {
+    "id": "m0005",
+    "title": "Ночной хроники. Эпическая история о выборе",
+    "description": "Киноистория, сочетающая сильные эмоции и визуальные решения. Жанры: mystery, romance.",
+    "tags": [
+      "mystery",
+      "romance"
+    ],
+    "type": "movie",
+    "year": 1979,
+    "creator": "Сергей Williams",
+    "rating": 5.6,
+    "cover_url": "https://example.com/covers/m0005.jpg"
+  },
+  {
+    "id": "b0140",
+    "title": "Красный мир",
+    "description": "Книга, затрагивающая важные темы и показывающая глубокие персонажи. Жанры: adventure, classic, thriller. Сильная эмоциональная линия и колоритные персонажи.",
+    "tags": [
+      "adventure",
+      "classic",
+      "thriller",
+      "romance"
+    ],
+    "type": "book",
+    "year": 1987,
+    "creator": "Анна Brown",
+    "rating": 6.8,
+    "cover_url": "https://example.com/covers/b0140.jpg"
+  },
+  {
+    "id": "m0020",
+    "title": "Безмолвный город. В поисках смысла",
+    "description": "Киноистория, сочетающая сильные эмоции и визуальные решения. Жанры: drama, adventure, romance. Содержит философские размышления о будущем и памяти.",
+    "tags": [
+      "drama",
+      "adventure",
+      "romance"
+    ],
+    "type": "movie",
+    "year": 1977,
+    "creator": "John Lopez",
+    "rating": 4.3,
+    "cover_url": "https://example.com/covers/m0020.jpg"
+  },
+  {
+    "id": "b0146",
+    "title": "Синий мир",
+    "description": "Книга, затрагивающая важные темы и показывающая глубокие персонажи. Жанры: adventure, young-adult, dystopia. Сильная эмоциональная линия и колоритные персонажи.",
+    "tags": [
+      "adventure",
+      "young-adult",
+      "dystopia",
+      "romance"
+    ],
+    "type": "book",
+    "year": 1970,
+    "creator": "Ольга Martinez",
+    "rating": 5.1,
+    "cover_url": "https://example.com/covers/b0146.jpg"
+  },
+  {
+    "id": "m0055",
+    "title": "Таинственный игра",
+    "description": "Киноистория, сочетающая сильные эмоции и визуальные решения. Жанры: crime, horror, romance.",
+    "tags": [
+      "crime",
+      "horror",
+      "romance"
+    ],
+    "type": "movie",
+    "year": 1961,
+    "creator": "Наталья Lopez",
+    "rating": 6.6,
+    "cover_url": "https://example.com/covers/m0055.jpg"
+  },
+  {
+    "id": "b0136",
+    "title": "Забытый океан. Анализ эпохи перемен",
+    "description": "Книга, затрагивающая важные темы и показывающая глубокие персонажи. Жанры: poetry, romance, sci-fi. Динамичный сюжет с акцентом на действия и приключения.",
+    "tags": [
+      "poetry",
+      "romance",
+      "sci-fi"
+    ],
+    "type": "book",
+    "year": 1993,
+    "creator": "Ольга Hernandez",
+    "rating": 8.0,
+    "cover_url": "https://example.com/covers/b0136.jpg"
+  },
+  {
+    "id": "b0166",
+    "title": "Вечный письмо. Анализ эпохи перемен",
+    "description": "Книга, затрагивающая важные темы и показывающая глубокие персонажи. Жанры: romance, self-help.",
+    "tags": [
+      "romance",
+      "self-help"
+    ],
+    "type": "book",
+    "year": 2008,
+    "creator": "Olivia Johnson",
+    "rating": 6.4,
+    "cover_url": "https://example.com/covers/b0166.jpg"
+  },
+  {
+    "id": "m0044",
+    "title": "Скрытый судьба. В поисках смысла",
+    "description": "Киноистория, сочетающая сильные эмоции и визуальные решения. Жанры: romance, action. Полна неожиданных поворотов и напряжённых сцен.",
+    "tags": [
+      "romance",
+      "action"
+    ],
+    "type": "movie",
+    "year": 1977,
+    "creator": "Дмитрий Williams",
+    "rating": 6.4,
+    "cover_url": "https://example.com/covers/m0044.jpg"
+  },
+  {
+    "id": "b0122",
+    "title": "Безмолвный машина. Анализ эпохи перемен",
+    "description": "Книга, затрагивающая важные темы и показывающая глубокие персонажи. Жанры: poetry, dystopia, romance.",
+    "tags": [
+      "poetry",
+      "dystopia",
+      "romance",
+      "sci-fi"
+    ],
+    "type": "book",
+    "year": 1994,
+    "creator": "Анна Garcia",
+    "rating": 7.5,
+    "cover_url": "https://example.com/covers/b0122.jpg"
+  },
+  {
+    "id": "b0195",
+    "title": "Таинственный игра. Анализ эпохи перемен",
+    "description": "Книга, затрагивающая важные темы и показывающая глубокие персонажи. Жанры: history, romance. Содержит философские размышления о будущем и памяти.",
+    "tags": [
+      "history",
+      "romance"
+    ],
+    "type": "book",
+    "year": 1955,
+    "creator": "Liam Hernandez",
+    "rating": 4.1,
+    "cover_url": "https://example.com/covers/b0195.jpg"
+  },
+  {
+    "id": "m0096",
+    "title": "Первый хроники. В поисках смысла",
+    "description": "Киноистория, сочетающая сильные эмоции и визуальные решения. Жанры: fantasy, romance. Полна неожиданных поворотов и напряжённых сцен.",
+    "tags": [
+      "fantasy",
+      "romance"
+    ],
+    "type": "movie",
+    "year": 1950,
+    "creator": "Наталья Hernandez",
+    "rating": 9.7,
+    "cover_url": "https://example.com/covers/m0096.jpg"
+  }
+]

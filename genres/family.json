@@ -1,0 +1,227 @@
+[
+  {
+    "id": "m0013",
+    "title": "Секретный письмо",
+    "description": "Киноистория, сочетающая сильные эмоции и визуальные решения. Жанры: family, crime, psychological. Сильная эмоциональная линия и колоритные персонажи.",
+    "tags": [
+      "family",
+      "crime",
+      "psychological",
+      "sci-fi"
+    ],
+    "type": "movie",
+    "year": 1989,
+    "creator": "Мария Иванов",
+    "rating": 5.4,
+    "cover_url": "https://example.com/covers/m0013.jpg"
+  },
+  {
+    "id": "m0083",
+    "title": "Секретный прыжок. В поисках смысла",
+    "description": "Киноистория, сочетающая сильные эмоции и визуальные решения. Жанры: epic, family, psychological.",
+    "tags": [
+      "epic",
+      "family",
+      "psychological",
+      "romance"
+    ],
+    "type": "movie",
+    "year": 1968,
+    "creator": "Мария Brown",
+    "rating": 7.7,
+    "cover_url": "https://example.com/covers/m0083.jpg"
+  },
+  {
+    "id": "m0043",
+    "title": "Таинственный игра. Путешествие сквозь время",
+    "description": "Киноистория, сочетающая сильные эмоции и визуальные решения. Жанры: family, horror, musical.",
+    "tags": [
+      "family",
+      "horror",
+      "musical"
+    ],
+    "type": "movie",
+    "year": 1985,
+    "creator": "Robert Петров",
+    "rating": 8.1,
+    "cover_url": "https://example.com/covers/m0043.jpg"
+  },
+  {
+    "id": "m0028",
+    "title": "Вечный врата. Борьба за выживание",
+    "description": "Киноистория, сочетающая сильные эмоции и визуальные решения. Жанры: family, horror, musical. Содержит философские размышления о будущем и памяти.",
+    "tags": [
+      "family",
+      "horror",
+      "musical",
+      "thriller"
+    ],
+    "type": "movie",
+    "year": 1985,
+    "creator": "Иван Иванов",
+    "rating": 5.9,
+    "cover_url": "https://example.com/covers/m0028.jpg"
+  },
+  {
+    "id": "m0105",
+    "title": "Последний хроники",
+    "description": "Киноистория, сочетающая сильные эмоции и визуальные решения. Жанры: family, romance.",
+    "tags": [
+      "family",
+      "romance"
+    ],
+    "type": "movie",
+    "year": 1994,
+    "creator": "Olivia Johnson",
+    "rating": 4.7,
+    "cover_url": "https://example.com/covers/m0105.jpg"
+  },
+  {
+    "id": "m0017",
+    "title": "Светлый врата. Путешествие сквозь время",
+    "description": "Киноистория, сочетающая сильные эмоции и визуальные решения. Жанры: fantasy, family. Динамичный сюжет с акцентом на действия и приключения.",
+    "tags": [
+      "fantasy",
+      "family"
+    ],
+    "type": "movie",
+    "year": 2023,
+    "creator": "Emily Кузнецов",
+    "rating": 8.6,
+    "cover_url": "https://example.com/covers/m0017.jpg"
+  },
+  {
+    "id": "m0038",
+    "title": "Синий игра",
+    "description": "Киноистория, сочетающая сильные эмоции и визуальные решения. Жанры: adventure, family.",
+    "tags": [
+      "adventure",
+      "family"
+    ],
+    "type": "movie",
+    "year": 1986,
+    "creator": "Emma Garcia",
+    "rating": 7.7,
+    "cover_url": "https://example.com/covers/m0038.jpg"
+  },
+  {
+    "id": "m0056",
+    "title": "Синий хроники",
+    "description": "Киноистория, сочетающая сильные эмоции и визуальные решения. Жанры: family, sci-fi.",
+    "tags": [
+      "family",
+      "sci-fi"
+    ],
+    "type": "movie",
+    "year": 1973,
+    "creator": "Emily Кузнецов",
+    "rating": 6.1,
+    "cover_url": "https://example.com/covers/m0056.jpg"
+  },
+  {
+    "id": "m0049",
+    "title": "Дневной судьба",
+    "description": "Киноистория, сочетающая сильные эмоции и визуальные решения. Жанры: drama, horror, family. Динамичный сюжет с акцентом на действия и приключения.",
+    "tags": [
+      "drama",
+      "horror",
+      "family"
+    ],
+    "type": "movie",
+    "year": 1956,
+    "creator": "James Кузнецов",
+    "rating": 7.8,
+    "cover_url": "https://example.com/covers/m0049.jpg"
+  },
+  {
+    "id": "m0060",
+    "title": "Вечный врата. В поисках смысла",
+    "description": "Киноистория, сочетающая сильные эмоции и визуальные решения. Жанры: adventure, horror, family.",
+    "tags": [
+      "adventure",
+      "horror",
+      "family",
+      "fantasy"
+    ],
+    "type": "movie",
+    "year": 2017,
+    "creator": "Noah Smirnov",
+    "rating": 9.7,
+    "cover_url": "https://example.com/covers/m0060.jpg"
+  },
+  {
+    "id": "m0089",
+    "title": "Безмолвный океан",
+    "description": "Киноистория, сочетающая сильные эмоции и визуальные решения. Жанры: adventure, horror, family.",
+    "tags": [
+      "adventure",
+      "horror",
+      "family",
+      "mystery"
+    ],
+    "type": "movie",
+    "year": 1993,
+    "creator": "Сергей Brown",
+    "rating": 9.6,
+    "cover_url": "https://example.com/covers/m0089.jpg"
+  },
+  {
+    "id": "m0062",
+    "title": "Таинственный город",
+    "description": "Киноистория, сочетающая сильные эмоции и визуальные решения. Жанры: animation, crime, family. Исследует человеческую природу и моральные дилеммы.",
+    "tags": [
+      "animation",
+      "crime",
+      "family"
+    ],
+    "type": "movie",
+    "year": 1982,
+    "creator": "Emily Петров",
+    "rating": 8.8,
+    "cover_url": "https://example.com/covers/m0062.jpg"
+  },
+  {
+    "id": "m0085",
+    "title": "Красный судьба",
+    "description": "Киноистория, сочетающая сильные эмоции и визуальные решения. Жанры: historical, family. Содержит философские размышления о будущем и памяти.",
+    "tags": [
+      "historical",
+      "family"
+    ],
+    "type": "movie",
+    "year": 2023,
+    "creator": "James Miller",
+    "rating": 5.7,
+    "cover_url": "https://example.com/covers/m0085.jpg"
+  },
+  {
+    "id": "m0098",
+    "title": "Светлый одинокий",
+    "description": "Киноистория, сочетающая сильные эмоции и визуальные решения. Жанры: drama, family, animation.",
+    "tags": [
+      "drama",
+      "family",
+      "animation"
+    ],
+    "type": "movie",
+    "year": 2015,
+    "creator": "Liam Петров",
+    "rating": 6.6,
+    "cover_url": "https://example.com/covers/m0098.jpg"
+  },
+  {
+    "id": "m0058",
+    "title": "Безмолвный память",
+    "description": "Киноистория, сочетающая сильные эмоции и визуальные решения. Жанры: animation, family, sci-fi. Полна неожиданных поворотов и напряжённых сцен.",
+    "tags": [
+      "animation",
+      "family",
+      "sci-fi"
+    ],
+    "type": "movie",
+    "year": 2001,
+    "creator": "Мария Smirnov",
+    "rating": 7.9,
+    "cover_url": "https://example.com/covers/m0058.jpg"
+  }
+]

@@ -1,0 +1,215 @@
+[
+  {
+    "id": "m0061",
+    "title": "Вечный предел. Путешествие сквозь время",
+    "description": "Киноистория, сочетающая сильные эмоции и визуальные решения. Жанры: biopic, action. Исследует человеческую природу и моральные дилеммы.",
+    "tags": [
+      "biopic",
+      "action"
+    ],
+    "type": "movie",
+    "year": 2020,
+    "creator": "Анна Rodriguez",
+    "rating": 9.5,
+    "cover_url": "https://example.com/covers/m0061.jpg"
+  },
+  {
+    "id": "m0107",
+    "title": "Ближайший врата",
+    "description": "Киноистория, сочетающая сильные эмоции и визуальные решения. Жанры: documentary, action.",
+    "tags": [
+      "documentary",
+      "action"
+    ],
+    "type": "movie",
+    "year": 1958,
+    "creator": "Андрей Rodriguez",
+    "rating": 7.7,
+    "cover_url": "https://example.com/covers/m0107.jpg"
+  },
+  {
+    "id": "m0116",
+    "title": "Первый память. Битва за правду",
+    "description": "Киноистория, сочетающая сильные эмоции и визуальные решения. Жанры: psychological, action.",
+    "tags": [
+      "psychological",
+      "action"
+    ],
+    "type": "movie",
+    "year": 1959,
+    "creator": "Ольга Martinez",
+    "rating": 7.6,
+    "cover_url": "https://example.com/covers/m0116.jpg"
+  },
+  {
+    "id": "m0027",
+    "title": "Тёмный письмо. Борьба за выживание",
+    "description": "Киноистория, сочетающая сильные эмоции и визуальные решения. Жанры: horror, action. Исследует человеческую природу и моральные дилеммы.",
+    "tags": [
+      "horror",
+      "action"
+    ],
+    "type": "movie",
+    "year": 2020,
+    "creator": "Андрей Smirnov",
+    "rating": 5.6,
+    "cover_url": "https://example.com/covers/m0027.jpg"
+  },
+  {
+    "id": "m0019",
+    "title": "Звёздный город. Путешествие сквозь время",
+    "description": "Киноистория, сочетающая сильные эмоции и визуальные решения. Жанры: war, adventure, action. Полна неожиданных поворотов и напряжённых сцен.",
+    "tags": [
+      "war",
+      "adventure",
+      "action"
+    ],
+    "type": "movie",
+    "year": 1959,
+    "creator": "Robert Martinez",
+    "rating": 9.0,
+    "cover_url": "https://example.com/covers/m0019.jpg"
+  },
+  {
+    "id": "m0001",
+    "title": "Последний путь",
+    "description": "Киноистория, сочетающая сильные эмоции и визуальные решения. Жанры: comedy, action.",
+    "tags": [
+      "comedy",
+      "action"
+    ],
+    "type": "movie",
+    "year": 2019,
+    "creator": "Дмитрий Miller",
+    "rating": 6.4,
+    "cover_url": "https://example.com/covers/m0001.jpg"
+  },
+  {
+    "id": "m0075",
+    "title": "Красный страж",
+    "description": "Киноистория, сочетающая сильные эмоции и визуальные решения. Жанры: biopic, action. Динамичный сюжет с акцентом на действия и приключения.",
+    "tags": [
+      "biopic",
+      "action"
+    ],
+    "type": "movie",
+    "year": 2015,
+    "creator": "Андрей Hernandez",
+    "rating": 4.4,
+    "cover_url": "https://example.com/covers/m0075.jpg"
+  },
+  {
+    "id": "m0088",
+    "title": "Светлый предел",
+    "description": "Киноистория, сочетающая сильные эмоции и визуальные решения. Жанры: noir, action. Сильная эмоциональная линия и колоритные персонажи.",
+    "tags": [
+      "noir",
+      "action"
+    ],
+    "type": "movie",
+    "year": 1991,
+    "creator": "David Сидоров",
+    "rating": 5.2,
+    "cover_url": "https://example.com/covers/m0088.jpg"
+  },
+  {
+    "id": "m0014",
+    "title": "Забытый мир",
+    "description": "Киноистория, сочетающая сильные эмоции и визуальные решения. Жанры: epic, biopic, action. Динамичный сюжет с акцентом на действия и приключения.",
+    "tags": [
+      "epic",
+      "biopic",
+      "action"
+    ],
+    "type": "movie",
+    "year": 1971,
+    "creator": "Наталья Jones",
+    "rating": 9.1,
+    "cover_url": "https://example.com/covers/m0014.jpg"
+  },
+  {
+    "id": "m0100",
+    "title": "Синий мир",
+    "description": "Киноистория, сочетающая сильные эмоции и визуальные решения. Жанры: drama, action. Динамичный сюжет с акцентом на действия и приключения.",
+    "tags": [
+      "drama",
+      "action"
+    ],
+    "type": "movie",
+    "year": 2024,
+    "creator": "Olivia Rodriguez",
+    "rating": 5.9,
+    "cover_url": "https://example.com/covers/m0100.jpg"
+  },
+  {
+    "id": "m0054",
+    "title": "Таинственный город",
+    "description": "Киноистория, сочетающая сильные эмоции и визуальные решения. Жанры: animation, action. Динамичный сюжет с акцентом на действия и приключения.",
+    "tags": [
+      "animation",
+      "action"
+    ],
+    "type": "movie",
+    "year": 1984,
+    "creator": "Noah Martinez",
+    "rating": 9.3,
+    "cover_url": "https://example.com/covers/m0054.jpg"
+  },
+  {
+    "id": "m0044",
+    "title": "Скрытый судьба. В поисках смысла",
+    "description": "Киноистория, сочетающая сильные эмоции и визуальные решения. Жанры: romance, action. Полна неожиданных поворотов и напряжённых сцен.",
+    "tags": [
+      "romance",
+      "action"
+    ],
+    "type": "movie",
+    "year": 1977,
+    "creator": "Дмитрий Williams",
+    "rating": 6.4,
+    "cover_url": "https://example.com/covers/m0044.jpg"
+  },
+  {
+    "id": "m0003",
+    "title": "Тёмный прыжок",
+    "description": "Киноистория, сочетающая сильные эмоции и визуальные решения. Жанры: fantasy, action.",
+    "tags": [
+      "fantasy",
+      "action"
+    ],
+    "type": "movie",
+    "year": 1993,
+    "creator": "Сергей Петров",
+    "rating": 6.2,
+    "cover_url": "https://example.com/covers/m0003.jpg"
+  },
+  {
+    "id": "m0097",
+    "title": "Первый письмо. Путешествие сквозь время",
+    "description": "Киноистория, сочетающая сильные эмоции и визуальные решения. Жанры: action, sci-fi. Полна неожиданных поворотов и напряжённых сцен.",
+    "tags": [
+      "action",
+      "sci-fi"
+    ],
+    "type": "movie",
+    "year": 2025,
+    "creator": "Michael Иванов",
+    "rating": 5.0,
+    "cover_url": "https://example.com/covers/m0097.jpg"
+  },
+  {
+    "id": "m0063",
+    "title": "Дневной страж. Борьба за выживание",
+    "description": "Киноистория, сочетающая сильные эмоции и визуальные решения. Жанры: documentary, mystery, action. Полна неожиданных поворотов и напряжённых сцен.",
+    "tags": [
+      "documentary",
+      "mystery",
+      "action"
+    ],
+    "type": "movie",
+    "year": 1965,
+    "creator": "Olivia Martinez",
+    "rating": 6.4,
+    "cover_url": "https://example.com/covers/m0063.jpg"
+  }
+]

@@ -1,0 +1,181 @@
+[
+  {
+    "id": "b0171",
+    "title": "Таинственный город",
+    "description": "Книга, затрагивающая важные темы и показывающая глубокие персонажи. Жанры: adventure, classic. Содержит философские размышления о будущем и памяти.",
+    "tags": [
+      "adventure",
+      "classic"
+    ],
+    "type": "book",
+    "year": 2011,
+    "creator": "Екатерина Martinez",
+    "rating": 9.3,
+    "cover_url": "https://example.com/covers/b0171.jpg"
+  },
+  {
+    "id": "b0121",
+    "title": "Светлый память",
+    "description": "Книга, затрагивающая важные темы и показывающая глубокие персонажи. Жанры: classic, horror, young-adult. Сильная эмоциональная линия и колоритные персонажи.",
+    "tags": [
+      "classic",
+      "horror",
+      "young-adult",
+      "thriller"
+    ],
+    "type": "book",
+    "year": 1956,
+    "creator": "Michael Петров",
+    "rating": 4.8,
+    "cover_url": "https://example.com/covers/b0121.jpg"
+  },
+  {
+    "id": "b0173",
+    "title": "Секретный мгновение",
+    "description": "Книга, затрагивающая важные темы и показывающая глубокие персонажи. Жанры: classic, biography.",
+    "tags": [
+      "classic",
+      "biography"
+    ],
+    "type": "book",
+    "year": 1987,
+    "creator": "Иван Иванов",
+    "rating": 4.6,
+    "cover_url": "https://example.com/covers/b0173.jpg"
+  },
+  {
+    "id": "b0175",
+    "title": "Далекий прыжок. Руководство для начинающих",
+    "description": "Книга, затрагивающая важные темы и показывающая глубокие персонажи. Жанры: poetry, classic, history.",
+    "tags": [
+      "poetry",
+      "classic",
+      "history"
+    ],
+    "type": "book",
+    "year": 2001,
+    "creator": "David Jones",
+    "rating": 4.8,
+    "cover_url": "https://example.com/covers/b0175.jpg"
+  },
+  {
+    "id": "b0134",
+    "title": "Красный путь",
+    "description": "Книга, затрагивающая важные темы и показывающая глубокие персонажи. Жанры: classic, business.",
+    "tags": [
+      "classic",
+      "business"
+    ],
+    "type": "book",
+    "year": 1960,
+    "creator": "Emma Johnson",
+    "rating": 3.0,
+    "cover_url": "https://example.com/covers/b0134.jpg"
+  },
+  {
+    "id": "b0189",
+    "title": "Светлый письмо",
+    "description": "Книга, затрагивающая важные темы и показывающая глубокие персонажи. Жанры: adventure, classic, business. Сильная эмоциональная линия и колоритные персонажи.",
+    "tags": [
+      "adventure",
+      "classic",
+      "business",
+      "biography"
+    ],
+    "type": "book",
+    "year": 1998,
+    "creator": "Emma Johnson",
+    "rating": 7.4,
+    "cover_url": "https://example.com/covers/b0189.jpg"
+  },
+  {
+    "id": "b0200",
+    "title": "Ближайший путь",
+    "description": "Книга, затрагивающая важные темы и показывающая глубокие персонажи. Жанры: fantasy, classic, business.",
+    "tags": [
+      "fantasy",
+      "classic",
+      "business"
+    ],
+    "type": "book",
+    "year": 2017,
+    "creator": "Андрей Кузнецов",
+    "rating": 3.9,
+    "cover_url": "https://example.com/covers/b0200.jpg"
+  },
+  {
+    "id": "b0139",
+    "title": "Красный машина",
+    "description": "Книга, затрагивающая важные темы и показывающая глубокие персонажи. Жанры: classic, biography, romance.",
+    "tags": [
+      "classic",
+      "biography",
+      "romance",
+      "self-help"
+    ],
+    "type": "book",
+    "year": 1997,
+    "creator": "Emma Smirnov",
+    "rating": 8.2,
+    "cover_url": "https://example.com/covers/b0139.jpg"
+  },
+  {
+    "id": "b0156",
+    "title": "Секретный врата",
+    "description": "Книга, затрагивающая важные темы и показывающая глубокие персонажи. Жанры: classic, history, biography.",
+    "tags": [
+      "classic",
+      "history",
+      "biography"
+    ],
+    "type": "book",
+    "year": 2009,
+    "creator": "Emily Lopez",
+    "rating": 4.7,
+    "cover_url": "https://example.com/covers/b0156.jpg"
+  },
+  {
+    "id": "b0184",
+    "title": "Безмолвный одинокий",
+    "description": "Книга, затрагивающая важные темы и показывающая глубокие персонажи. Жанры: adventure, classic. Полна неожиданных поворотов и напряжённых сцен.",
+    "tags": [
+      "adventure",
+      "classic"
+    ],
+    "type": "book",
+    "year": 1978,
+    "creator": "Алексей Martinez",
+    "rating": 2.7,
+    "cover_url": "https://example.com/covers/b0184.jpg"
+  },
+  {
+    "id": "b0140",
+    "title": "Красный мир",
+    "description": "Книга, затрагивающая важные темы и показывающая глубокие персонажи. Жанры: adventure, classic, thriller. Сильная эмоциональная линия и колоритные персонажи.",
+    "tags": [
+      "adventure",
+      "classic",
+      "thriller",
+      "romance"
+    ],
+    "type": "book",
+    "year": 1987,
+    "creator": "Анна Brown",
+    "rating": 6.8,
+    "cover_url": "https://example.com/covers/b0140.jpg"
+  },
+  {
+    "id": "b0142",
+    "title": "Светлый мир",
+    "description": "Книга, затрагивающая важные темы и показывающая глубокие персонажи. Жанры: classic, horror.",
+    "tags": [
+      "classic",
+      "horror"
+    ],
+    "type": "book",
+    "year": 1968,
+    "creator": "Noah Garcia",
+    "rating": 8.0,
+    "cover_url": "https://example.com/covers/b0142.jpg"
+  }
+]
