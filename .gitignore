@@ -1,5 +1,34 @@
-.venv/
-models/
-bot.log
+# Python
 __pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+
+# Virtual environment
+.venv/
+venv/
+
+# Environment variables
+.env
+
+# Ollama / models
+.models/
+ollama/
+*.gguf
+
+# OS / editor
 .DS_Store
+.vscode/
+.idea/
+
+# Logs
+*.log
+# Ollama local files
+Ollama/
+
+# Local Ollama app / data
+Ollama/
+
+# Disabled legacy files
+*.disabled
+

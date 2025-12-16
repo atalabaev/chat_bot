@@ -1,112 +1,69 @@
 """
-bot.py — запуск Telegram-бота (polling).
+bot.py — Telegram-бот с локальным ИИ (Ollama)
 """
-import logging
-from telegram.ext import Updater, CommandHandler, MessageHandler, Filters
-from recommender import Recommender
-from generator import generate
-from utils_logging import logger, log_qa
-from config import TELEGRAM_TOKEN, TOP_K
-import os
 import time
+import logging
+import os
+from telegram.ext import Updater, CommandHandler, MessageHandler, Filters
+from dotenv import load_dotenv
+from ollama_client import ask_ollama
 
-if TELEGRAM_TOKEN is None:
-    raise RuntimeError("TELEGRAM_TOKEN не задан. Установите в .env или в окружении")
+# ===== ENV =====
+load_dotenv()
+TELEGRAM_TOKEN = os.getenv("TELEGRAM_TOKEN")
+if not TELEGRAM_TOKEN:
+    raise RuntimeError("TELEGRAM_TOKEN не задан")
 
-rec = Recommender()
+# ===== LOGGING =====
+logging.basicConfig(
+    level=logging.INFO,
+    format="%(asctime)s [%(levelname)s] %(message)s"
+)
+logger = logging.getLogger("bot")
 
+# ===== HANDLERS =====
 def start(update, context):
     update.message.reply_text(
-        "Привет! Я бот-рекомендатель. Напиши, например: «посоветуй фильм про космос»."
-    )
-
-def help_cmd(update, context):
-    update.message.reply_text(
-        "Примеры:\n- посоветуй фильм про космос\n- хочу книгу про антиутопии\nМожно указать 'movie' или 'book' в тексте."
+        "Привет \n"
+        "Я Telegram-бот с локальным ИИ.\n"
+        "Просто напиши сообщение."
     )
 
 def on_message(update, context):
     start_time = time.time()
-    try:
-        user_text = update.message.text.strip()
-    except Exception:
-        user_text = "<non-text message>"
-    chat_id = getattr(update.effective_user, "id", "unknown")
-    session_id = f"tg-{chat_id}"
-    logger.info("Received message from %s: %s", chat_id, user_text[:200])
+    text = update.message.text.strip()
+    chat_id = update.effective_user.id
 
-    filter_type = None
-    t = user_text.lower() if isinstance(user_text, str) else ""
-    if "movie" in t or "фильм" in t:
-        filter_type = "movie"
-    if "book" in t or "книга" in t:
-        filter_type = "book"
+    logger.info("Message from %s: %s", chat_id, text)
 
-    try:
-        logger.info("Calling recommender.recommend_candidates(query=%r, filter_type=%r)", user_text[:120], filter_type)
-        candidates = rec.recommend_candidates(user_text, top_k=TOP_K, filter_type=filter_type)
-        logger.info("Recommender returned %d candidates", len(candidates))
-    except Exception as e:
-        logger.exception("Error during retrieval: %s", e)
-        try:
-            update.message.reply_text("Ошибка при поиске рекомендаций. Попробуйте позже.")
-        except Exception as e2:
-            logger.exception("Failed to send error message to user: %s", e2)
-        log_qa(user_text=user_text, bot_text=f"ERROR_RETRIEVAL: {e}", session_id=session_id)
-        return
+    user_id = update.effective_user.id
+    reply = ask_ollama(text, user_id)
+ 
 
-    try:
-        logger.info("Calling generator.generate with %d candidates", min(len(candidates), TOP_K))
-        gen_out = generate(user_text, candidates, top_k=TOP_K)
-        reply_text = gen_out.get("text") or ""
-        logger.info("Generator backend=%s model=%s produced length=%d", gen_out.get("backend"), gen_out.get("model"), len(reply_text))
-    except Exception as e:
-        logger.exception("Error during generation: %s", e)
-        if candidates:
-            lines = [f"Рекомендации по запросу «{user_text}»:"]
-            for i, c in enumerate(candidates[:TOP_K], start=1):
-                lines.append(f"{i}. {c.get('title')} — {c.get('description')}")
-            reply_text = "\n\n".join(lines)
-        else:
-            reply_text = "Извините, ничего не нашёл."
+    if len(reply) > 3800:
+        reply = reply[:3800] + "\n\n(ответ сокращён)"
 
-    if len(reply_text) > 3800:
-        logger.info("Reply length %d > 3800, truncating", len(reply_text))
-        reply_text = reply_text[:3800] + "\n\n(Сокращено...)"
+    update.message.reply_text(reply)
 
-    try:
-        update.message.reply_text(reply_text)
-        logger.info("Reply sent to %s (len=%d)", chat_id, len(reply_text))
-    except Exception as e:
-        logger.exception("Failed to send reply to user: %s", e)
-        try:
-            update.message.reply_text("Извините, произошла ошибка при отправке ответа.")
-        except Exception:
-            logger.exception("Also failed to send fallback error message.")
-
-    latency_ms = int((time.time() - start_time) * 1000)
-    rec_ids = [c["id"] for c in candidates] if candidates else []
-    extra = {
-        "rec_ids": rec_ids,
-        "generator_backend": gen_out.get("backend") if 'gen_out' in locals() else None,
-        "generator_model": gen_out.get("model") if 'gen_out' in locals() else None,
-        "latency_ms": latency_ms
-    }
-    log_qa(user_text=user_text, bot_text=reply_text, session_id=session_id, extra=extra)
+    logger.info(
+        "Reply sent to %s in %d ms",
+        chat_id,
+        int((time.time() - start_time) * 1000)
+    )
 
 def error_handler(update, context):
-    logger.exception("Update caused error: %s", context.error)
+    logger.exception("Telegram error: %s", context.error)
 
+# ===== MAIN =====
 def main():
     updater = Updater(TELEGRAM_TOKEN, use_context=True)
     dp = updater.dispatcher
 
     dp.add_handler(CommandHandler("start", start))
-    dp.add_handler(CommandHandler("help", help_cmd))
     dp.add_handler(MessageHandler(Filters.text & ~Filters.command, on_message))
     dp.add_error_handler(error_handler)
 
-    logger.info("Starting bot (polling)...")
+    logger.info("Bot started")
     updater.start_polling()
     updater.idle()
 
