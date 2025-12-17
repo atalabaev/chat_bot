@@ -1,0 +1,48 @@
+2025-12-17 18:44:36,734 [INFO] Bot started
+2025-12-17 18:44:36,734 [INFO] Scheduler started
+2025-12-17 18:44:50,660 [INFO] Message from 1005495263: Фильмы на ночь
+2025-12-17 18:45:07,413 [INFO] Reply sent to 1005495263 in 16753 ms
+2025-12-17 18:45:15,175 [INFO] Message from 1005495263: Еще
+2025-12-17 18:45:23,214 [INFO] Reply sent to 1005495263 in 8038 ms
+2025-12-17 18:45:39,561 [INFO] Message from 1005495263: Комедии на вечер
+2025-12-17 18:45:43,726 [INFO] Reply sent to 1005495263 in 4165 ms
+2025-12-17 18:45:51,742 [INFO] Message from 1005495263: Фильм , комедия
+2025-12-17 18:45:59,653 [INFO] Reply sent to 1005495263 in 7910 ms
+2025-12-17 20:16:58,039 [INFO] Received signal 2 (SIGINT), stopping...
+2025-12-17 20:16:58,040 [INFO] Scheduler has been shut down
+2025-12-17 20:16:58,327 [WARNING] Exiting immediately!
+2025-12-17 20:19:34,626 [INFO] Bot started
+2025-12-17 20:19:34,626 [INFO] Scheduler started
+2025-12-17 20:20:15,113 [INFO] Message from 1005495263: Как провести вечер
+2025-12-17 20:20:31,097 [INFO] Reply sent to 1005495263 in 15984 ms
+2025-12-17 20:21:01,414 [INFO] Message from 1005495263: Фильм
+2025-12-17 20:21:11,857 [INFO] Reply sent to 1005495263 in 10443 ms
+2025-12-17 20:21:33,205 [INFO] Message from 1005495263: Хочу хороший фильм для людей за 35
+2025-12-17 20:21:38,826 [INFO] Reply sent to 1005495263 in 5621 ms
+2025-12-17 20:26:27,547 [INFO] Received signal 2 (SIGINT), stopping...
+2025-12-17 20:26:27,557 [INFO] Scheduler has been shut down
+2025-12-17 20:26:27,863 [WARNING] Exiting immediately!
+2025-12-17 20:26:40,115 [INFO] Bot started
+2025-12-17 20:26:40,115 [INFO] Scheduler started
+2025-12-17 20:27:03,804 [INFO] Message from 1005495263: Я могу загрузить свои предпочтения?
+2025-12-17 20:27:03,805 [ERROR] Telegram error: ask_ollama() takes 1 positional argument but 2 were given
+Traceback (most recent call last):
+  File "/Users/talabaev/Library/Python/3.9/lib/python/site-packages/telegram/ext/dispatcher.py", line 557, in process_update
+    handler.handle_update(update, self, check, context)
+  File "/Users/talabaev/Library/Python/3.9/lib/python/site-packages/telegram/ext/handler.py", line 199, in handle_update
+    return self.callback(update, context)
+  File "/Users/talabaev/Desktop/recommender-telegram-bot/bot.py", line 53, in on_message
+    reply = ask_ollama(text, user_id)
+TypeError: ask_ollama() takes 1 positional argument but 2 were given
+2025-12-17 20:31:57,177 [INFO] Received signal 2 (SIGINT), stopping...
+2025-12-17 20:31:57,177 [INFO] Scheduler has been shut down
+2025-12-17 20:31:57,430 [WARNING] Exiting immediately!
+2025-12-17 20:31:59,961 [INFO] Bot started
+2025-12-17 20:31:59,961 [INFO] Scheduler started
+2025-12-17 20:32:23,831 [INFO] Message from 1005495263 | stage=start | text=ты можешь предложить вариант основывающийся на моих предпочтениях?
+2025-12-17 20:32:46,462 [INFO] Message from 1005495263 | stage=start | text=я хочу фильм для людей 25 лет , желательно комедию и на вечер
+2025-12-17 20:33:21,385 [INFO] Message from 1005495263 | stage=followup | text=еще
+2025-12-17 20:33:34,352 [INFO] Message from 1005495263 | stage=followup | text=еще варианты в смысле
+2025-12-17 20:42:27,081 [INFO] Received signal 2 (SIGINT), stopping...
+2025-12-17 20:42:27,081 [INFO] Scheduler has been shut down
+2025-12-17 20:42:27,408 [WARNING] Exiting immediately!
